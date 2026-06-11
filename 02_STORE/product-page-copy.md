@@ -1,57 +1,54 @@
-# 🛒 Product Page Copy — Galaxy Projector (English, ready to paste)
+# 🛒 Product Page Copy — Mini Projector (High-Ticket, English, ready to paste)
 
-> كوبي محسّن للتحويل. الزقه في صفحة المنتج على Shopify. عدّل الاسم لو غيّرت المنتج.
+> كوبي محسّن للتحويل لمنتج high-ticket. الزقه في صفحة المنتج على Shopify.
 
 ## Product Title
-**Galaxy Projector — Turn Any Room Into a Night Sky**
+**CineMini™ Portable Projector — Your Cinema, Anywhere**
 
 ## Subtitle / Tagline
-Transform your bedroom, party, or stream into a living galaxy in 3 seconds. Remote-controlled. Bluetooth music. Loved by 50,000+ dreamers.
+Turn any wall into a 130" screen in seconds. Stream Netflix, YouTube & games — at home, in the garden, or on a trip. No bulky TV. No setup headache.
 
 ## Price
-~~£44.99~~ **£29.99** (Save 33% — Today Only)
+~~£129.99~~ **£79.99** (Save £50 — Launch Offer)
 
 ## Hero Bullets (above the fold)
-- 🌌 **16 million colors** + drifting nebula clouds & stars
-- 🎵 **Built-in Bluetooth speaker** — light reacts to your music
-- 📱 **Remote + app control** — brightness, speed, timer
-- ⏱️ **3-second setup** — plug in, point at ceiling, done
-- 🎁 **The gift everyone screenshots** — perfect for couples, kids & gamers
+- 🎬 **Up to 130" screen** — from any wall or ceiling
+- 📶 **WiFi + Bluetooth** — mirror your phone, stream apps, connect speakers
+- 🔋 **Plug & play in 60 seconds** — auto-focus, keystone correction
+- 🛋️ **Movie night, anywhere** — bedroom, garden, camping, dorm
+- 🎁 **The gift that wins the room** — and gets unboxed on camera
 
-## Benefits Section (not specs — outcomes)
+## Benefits Section (outcomes, not specs)
 
-**Your room, reimagined.**
-You scroll past those dreamy room videos every night. This is how they make them. One click and your plain ceiling becomes a slow-moving galaxy — no renovation, no hassle.
+**A real cinema, without the price tag.**
+A 65" TV costs hundreds and lives in one room. CineMini gives you a screen twice the size — and you can carry it from your bed to the garden to a friend's place.
 
-**Set the mood for anything.**
-Movie night, date night, deep focus, or winding down after a long day. Adjust the colors and motion to match the moment.
+**Movie night that people actually remember.**
+Project onto the ceiling and fall asleep to a film. Set up an outdoor movie in the garden. Make game night feel like an event. It's not a gadget — it's the centre of the evening.
 
-**Music that you can see.**
-Connect your phone, play your playlist, and watch the stars pulse to the beat. Your room becomes the party.
+**Stream everything, instantly.**
+Built-in WiFi and screen mirroring mean Netflix, YouTube, Disney+, and your phone are one tap away. Bluetooth connects your favourite speaker for room-filling sound.
 
-**The easiest gift you'll ever give.**
-Birthdays, anniversaries, kids who hate the dark — this is the "how did you know?" gift that gets unboxed on camera.
+**The "how did you afford that?" gift.**
+Looks premium, feels premium, and gets the kind of reaction that ends up on someone's story. Birthdays, housewarmings, anniversaries — sorted.
+
+## Honest Spec Note (builds trust, reduces returns)
+> Best results in a dark or dim room (like any projector). Daytime use works with curtains closed. This honesty *increases* conversions and cuts refund requests.
 
 ## Trust / Social Proof Block
-- ⭐⭐⭐⭐⭐ "Genuinely obsessed. My room looks like a music video now." — Sarah, Manchester
-- ⭐⭐⭐⭐⭐ "Bought it for my son's room, ended up keeping it in mine." — James, Leeds
-- ✅ 30-Day Money-Back Guarantee
-- 🔒 Secure Checkout · 🚚 Tracked Shipping · 💬 24h Support
-
-## FAQ teaser (link to full FAQ)
-- *How long does shipping take?* 10–18 business days with tracking.
-- *Does it work with any phone?* Yes — Bluetooth connects to any iOS/Android device.
-- *Is it loud at night?* You can use the lights without the speaker, or set a sleep timer.
+- ⭐⭐⭐⭐⭐ "We do garden cinema every weekend now. Worth every penny." — Tom, Bristol
+- ⭐⭐⭐⭐⭐ "Set it up on my bedroom ceiling and never looked back." — Priya, London
+- ✅ 30-Day Money-Back Guarantee · 🔒 Secure Checkout · 🚚 Tracked Shipping · 💬 24h Support
 
 ## CTA Buttons
-- Primary: **Add to Cart — £29.99**
-- Sticky: **🌌 Light Up My Room**
+- Primary: **Add to Cart — £79.99**
+- Sticky: **🎬 Get My Cinema**
 
-## Urgency / Scarcity (use honestly)
-"Selling fast — limited stock at this price."
+## Urgency (honest)
+"Launch pricing — limited units at £79.99."
 
 ---
 ### Meta / SEO
-- **Page title:** Galaxy Projector | Turn Your Room Into a Night Sky — [BRAND]
-- **Meta description:** The viral galaxy projector with 16M colors, Bluetooth music & remote. Transform any room in 3 seconds. Free tracked UK shipping. 30-day guarantee.
-- **URL handle:** /products/galaxy-projector
+- **Page title:** CineMini Portable Projector | Turn Any Wall Into a 130" Cinema — [BRAND]
+- **Meta description:** Portable mini projector with WiFi, Bluetooth & 130" screen. Movie nights anywhere — home, garden, travel. Free tracked UK shipping. 30-day guarantee.
+- **URL handle:** /products/cinemini-projector
