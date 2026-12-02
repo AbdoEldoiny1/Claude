@@ -1,0 +1,85 @@
+{
+  "design": {
+    "costs": {
+      "half_spread": 0.00035,
+      "swap_per_week": 0.001
+    },
+    "split": "2016-01-01",
+    "weeks_total": 1077,
+    "first": "2006-04-10",
+    "last": "2026-11-23"
+  },
+  "combo_rule": "keep signals with IS t >= 1.0, average positions",
+  "combo_selected": [
+    "DXY_against_dollar_4w",
+    "DXY_against_dollar_12w",
+    "CARRY_long_short",
+    "MOM_12w"
+  ],
+  "combo_IS": {
+    "weeks": 508,
+    "in_market": 0.78,
+    "ann_return": 0.1656,
+    "ann_vol": 0.2302,
+    "sharpe": 0.72,
+    "t": 2.25,
+    "maxdd": -0.395,
+    "hit": 0.557
+  },
+  "combo_OOS": {
+    "weeks": 569,
+    "in_market": 0.69,
+    "ann_return": 0.0823,
+    "ann_vol": 0.2659,
+    "sharpe": 0.31,
+    "t": 1.02,
+    "maxdd": -0.404,
+    "hit": 0.525
+  },
+  "combo_OOS_ex2020": {
+    "weeks": 551,
+    "in_market": 0.69,
+    "ann_return": 0.0435,
+    "ann_vol": 0.1958,
+    "sharpe": 0.22,
+    "t": 0.72,
+    "maxdd": -0.335,
+    "hit": 0.524
+  },
+  "combo_OOS_p_null": 0.068,
+  "combo_null_share_with_a_selection": 0.635,
+  "combo_voltarget25_IS": {
+    "weeks": 508,
+    "in_market": 0.77,
+    "ann_return": 0.1393,
+    "ann_vol": 0.1715,
+    "sharpe": 0.81,
+    "t": 2.54,
+    "maxdd": -0.223,
+    "hit": 0.559
+  },
+  "combo_voltarget25_OOS": {
+    "weeks": 569,
+    "in_market": 0.69,
+    "ann_return": 0.068,
+    "ann_vol": 0.1788,
+    "sharpe": 0.38,
+    "t": 1.26,
+    "maxdd": -0.279,
+    "hit": 0.52
+  },
+  "all_signals_average_OOS": {
+    "weeks": 569,
+    "in_market": 0.99,
+    "ann_return": 0.0193,
+    "ann_vol": 0.1349,
+    "sharpe": 0.14,
+    "t": 0.47,
+    "maxdd": -0.347,
+    "hit": 0.425
+  },
+  "null_max_t_quantiles": {
+    "p50": 1.38,
+    "p95": 2.36
+  }
+}
