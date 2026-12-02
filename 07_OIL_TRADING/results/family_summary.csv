@@ -1,0 +1,19 @@
+family,sets,oos_med,oos_pos,best_oos_t,group
+DONCHIAN,28,0.0206,0.5357,1.2884,daily classic
+DONCHIAN_MA200,28,0.0014,0.5,1.2746,daily classic
+EMA_CROSS,18,-0.0471,0.2222,0.1964,daily classic
+RSI2_MR,12,-0.0194,0.3333,1.3004,daily classic
+TSMOM,6,-0.0653,0.3333,0.9518,daily classic
+TSMOM_STOP3,6,-0.2051,0.0,-0.2168,daily classic
+DONCHIAN_H1,12,-0.2016,0.1667,0.128,hourly/intraday
+EIA_WED,8,-0.3816,0.0,-1.237,hourly/intraday
+ORB_LONDON_3am,4,-0.3188,0.0,-0.6803,hourly/intraday
+ORB_NY_9am,8,-0.3577,0.25,0.5385,hourly/intraday
+ORB_NY_9am_tp2,4,-0.3789,0.0,-1.9698,hourly/intraday
+PULLBACK_EMA (my earlier advice),6,-0.0685,0.0,-0.3083,hourly/intraday
+A_REGIME_SWITCH,6,-0.1075,0.0,-0.1753,invented
+B_WEEKEND_GAP,24,-0.0973,0.4167,1.432,invented
+C_COIL,12,-0.0286,0.25,0.4351,invented
+D_POST_EIA,8,-0.0288,0.125,0.2156,invented
+E_RUBBER_BAND,6,-0.0171,0.5,0.3787,invented
+F_TREND_DIP,8,-0.1113,0.125,0.253,invented
