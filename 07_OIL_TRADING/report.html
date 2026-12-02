@@ -1,0 +1,267 @@
+<title>مختبر استراتيجيات البترول</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a research memo with a hard verdict
+   IDEA a trading-desk risk memo: finding first, evidence after, rules last
+   PICTURE the account's median path over 10 years under four plans, against the $10,000 line
+   COLOUR white ground, near-black ink, signal green band for the headline figures, chart slots 1-4
+   TYPE IBM Plex Sans Arabic 700 for titles, 400 for text
+   LAYOUT title + figures row across, chart full width beneath; on phone: title, figures 2x2, chart */
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0c100e);--ink:light-dark(#0b0b10,#eef2ef);--mut:light-dark(#575d63,#a3aca8);
+--rule:light-dark(#e6e8e7,#26302b);--axis:light-dark(#c2c2c2,#474747);--mist:light-dark(#eafaf2,#0f2219);
+--acc:light-dark(#00875a,#3fd08f);--card:light-dark(#f7f8f8,#131a16);
+--s1:light-dark(#257de0,#338ced);--s2:light-dark(#f47230,#e76624);--s3:light-dark(#00b894,#00a888);--s4:light-dark(#f2a600,#d28e05);
+--pos:light-dark(#257de0,#338ced);--neg:light-dark(#ec4647,#eb6263)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.7 "IBM Plex Sans Arabic",system-ui,sans-serif;margin:0;overflow-x:clip}
+.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1180px;margin-inline:auto}
+h1{font-size:clamp(30px,4.6vw,50px);line-height:1.2;margin:0 0 12px;font-weight:700;letter-spacing:-.01em}
+h2{font-size:clamp(22px,2.6vw,30px);line-height:1.3;margin:0 0 8px;font-weight:700}
+h3{font-size:18px;margin:0 0 6px}
+p{margin:0 0 12px;max-width:70ch}
+.lead{font-size:18px;color:var(--mut)}
+.n{direction:ltr;unicode-bidi:isolate;white-space:nowrap}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(11em,1fr));gap:0;background:var(--mist);border-radius:14px;margin-top:22px}
+.fig1{padding:16px 18px;border-inline-start:1px solid var(--rule)}
+.fig1:first-child{border-inline-start:0}
+.fig1 b{display:block;font-size:clamp(28px,3.4vw,40px);line-height:1.1;font-weight:700}
+.fig1 span{font-size:14px;color:var(--mut)}
+.legend{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px;color:var(--mut);margin:20px 0 6px}
+.legend i{display:inline-block;width:18px;height:3px;border-radius:2px;vertical-align:middle;margin-inline-end:6px}
+.chart{position:relative;height:clamp(300px,42vw,440px)}
+.chart svg{position:absolute;inset:0;width:100%;height:100%;direction:ltr}
+.chart svg text{font:13px "IBM Plex Sans Arabic",system-ui,sans-serif;fill:var(--mut);paint-order:stroke;stroke:var(--bg);stroke-width:4px}
+.tip{position:absolute;pointer-events:none;background:var(--bg);border:1px solid var(--rule);border-radius:10px;padding:8px 10px;font-size:13px;line-height:1.5;box-shadow:0 2px 8px rgba(0,0,0,.08);min-width:170px}
+.tip div{display:flex;justify-content:space-between;gap:12px}
+.note{font-size:14px;color:var(--mut);margin-top:8px}
+.grid2{display:grid;gap:28px}
+@media(min-width:860px){.grid2{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr)}}
+.bars{margin-top:14px}
+.grp{font-size:14px;font-weight:700;color:var(--mut);margin:16px 0 4px}
+.row{display:grid;grid-template-columns:minmax(0,13em) minmax(0,1fr) 4.2em;align-items:center;gap:10px;padding:3px 0;font-size:14.5px}
+.track{position:relative;height:14px;direction:ltr}
+.track::before{content:"";position:absolute;left:50%;top:-3px;bottom:-3px;width:1px;background:var(--axis)}
+.bar{position:absolute;top:2px;height:10px;border-radius:3px}
+.val{direction:ltr;text-align:left;font-variant-numeric:tabular-nums;color:var(--mut);font-size:13.5px}
+.row.hl{font-weight:700}.row.hl .val{color:var(--ink)}
+.callout{border:1px solid var(--rule);border-inline-start:4px solid var(--neg);border-radius:10px;padding:14px 16px;background:var(--card);margin-top:18px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{padding:9px 8px;border-bottom:1px solid var(--rule);text-align:right;vertical-align:top}
+th{font-size:13.5px;color:var(--mut);font-weight:500}
+td.num{direction:ltr;text-align:left;font-variant-numeric:tabular-nums;white-space:nowrap}
+tr.bad td{color:var(--neg)}
+.stat2{display:flex;gap:28px;flex-wrap:wrap;margin:10px 0 4px}
+.stat2 b{font-size:34px;display:block;line-height:1.1}
+.cards{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,19em),1fr));margin-top:16px}
+.card{background:var(--card);border:1px solid var(--rule);border-radius:14px;padding:18px}
+.card h3{display:flex;justify-content:space-between;gap:10px;align-items:baseline}
+.card h3 small{font-size:13px;font-weight:500;color:var(--mut)}
+.card dl{margin:8px 0 0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 12px;font-size:15px}
+.card dt{color:var(--mut)}.card dd{margin:0}
+.steps{counter-reset:s;list-style:none;padding:0;margin:16px 0 0;display:grid;gap:14px}
+.steps li{position:relative;padding-inline-start:46px}
+.steps li::before{counter-increment:s;content:counter(s);position:absolute;inset-inline-start:0;top:0;width:32px;height:32px;border-radius:50%;background:var(--acc);color:var(--bg);font-weight:700;display:grid;place-items:center}
+.formula{background:var(--mist);border-radius:10px;padding:12px 14px;margin:10px 0;font-size:15px}
+footer{font-size:14px;color:var(--mut);border-top:1px solid var(--rule)}
+@media(max-width:600px){table{font-size:13px}th,td{padding:7px 4px}.row{grid-template-columns:minmax(0,9.5em) minmax(0,1fr) 3.6em;font-size:13.5px}.fig1{border-inline-start:0;border-top:1px solid var(--rule)}.fig1:nth-child(-n+2){border-top:0}.figs{grid-template-columns:1fr 1fr}}
+</style>
+
+<div dir="rtl" lang="ar">
+<section class="band"><div class="wrap">
+  <h1>التداول لوحده مش هيوصّل <span class="n">31$</span> لـ <span class="n">10,000$</span></h1>
+  <p class="lead">اختبرت أكتر من 14,000 نسخة استراتيجية على 26 سنة من بيانات البترول، ومحسوب فيها الاسبريد والسواب. أحسن نظام طلع ميزته صغيرة جداً ومش مثبتة. اللي بيوصّلك فعلاً هو الإيداع الشهري.</p>
+  <div class="figs">
+    <div class="fig1"><b class="n">14,200+</b><span>نسخة استراتيجية اتختبرت</span></div>
+    <div class="fig1"><b class="n">0%</b><span>فرصة الوصول لـ 10,000$ في 5 سنين بمخاطرة من 2% لـ 10%</span></div>
+    <div class="fig1"><b class="n">48%</b><span>فرصة إن الحساب يتصفّر باللوتات الكبيرة (مخاطرة 50%)</span></div>
+    <div class="fig1"><b>7.75 سنة</b><span>للوصول لـ 10,000$ بإيداع 100$ في الشهر</span></div>
+  </div>
+  <div class="legend" id="lg"></div>
+  <div class="chart" id="hero"><svg aria-label="رصيد الحساب المتوقع (الحالة المتوسطة) على 10 سنين في أربع خطط"></svg><div class="tip" id="tip" hidden></div></div>
+  <p class="note">الخطوط بتوضّح الحالة المتوسطة (Median) من آلاف المحاكاة، وكل واحدة فيها صفقات النظام الحقيقية على بيانات مشافهاش. خط التداول لوحده وخط اللوتات الكبيرة لازقين في الصفر تحت.</p>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap grid2">
+  <div>
+    <h2>كل عيلة استراتيجيات: ربحها على بيانات مشافهاش</h2>
+    <p>متوسط الربح في الصفقة بعد التكاليف، بوحدة <span class="n">R</span> (يعني المبلغ اللي بتخاطر بيه). الأزرق كسبان والأحمر خسران.</p>
+    <div class="bars" id="bars"></div>
+  </div>
+  <div>
+    <h2>الآلة بتحفظ الماضي، مش بتتوقّع المستقبل</h2>
+    <p>مولّد الاستراتيجيات بالخوارزمية الجينية جرّب حوالي 14,000 قاعدة. أحسن 30 قاعدة كانت شكلها ممتاز في سنين التدريب، وبعدين انهارت في السنين اللي مشافتهاش.</p>
+    <div class="stat2">
+      <div><b class="n">3.1 → 0.5</b><span class="note">قوة الإشارة الإحصائية (t): تدريب ← بيانات جديدة</span></div>
+      <div><b class="n">+0.15R → +0.03R</b><span class="note">متوسط الصفقة: تدريب ← بيانات جديدة</span></div>
+    </div>
+    <p>نماذج الذكاء الاصطناعي التلاتة (Logistic وGradient Boosting وRandom Forest) جابت دقة بين <span class="n">49%</span> و<span class="n">52%</span>، يعني زي رمي العملة، وخسرت بعد التكاليف.</p>
+    <div class="callout"><h3>الاستراتيجية اللي قلتلك عليها قبل كده طلعت غلط</h3><p style="margin:0">ترند EMA 50/200 مع الدخول في التصحيح وهدف 2R، اختبرتها على البترول الأمريكي وبرنت بالساعة، وطلعت خسرانة في كل النسخ: من <span class="n">−0.05R</span> لـ <span class="n">−0.35R</span> في الصفقة. متستخدمهاش.</p></div>
+  </div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap grid2">
+  <div>
+    <h2>اللوت الكبير بيصفّر الحساب، مش بيعوّض</h2>
+    <p>محاكاة 10,000 مستقبل محتمل للحساب اللي فيه <span class="n">31$</span>، على مدة 5 سنين، بصفقات النظام الحقيقية.</p>
+    <div class="scroll"><table>
+      <thead><tr><th>المخاطرة في الصفقة</th><th>فرصة الوصول لـ 10,000$</th><th>فرصة التصفير</th><th>الرصيد في الحالة المتوسطة</th></tr></thead>
+      <tbody>
+        <tr><td>2%</td><td class="num">0%</td><td class="num">0%</td><td class="num">34$</td></tr>
+        <tr><td>5%</td><td class="num">0%</td><td class="num">0%</td><td class="num">39$</td></tr>
+        <tr><td>10%</td><td class="num">0%</td><td class="num">0%</td><td class="num">44$</td></tr>
+        <tr><td>25%</td><td class="num">0.03%</td><td class="num">5%</td><td class="num">41$</td></tr>
+        <tr class="bad"><td>50% (لوتات كبيرة)</td><td class="num">1.2%</td><td class="num">48%</td><td class="num">4.5$</td></tr>
+        <tr><td>25%، وميزة خيالية أحسن 3 مرات (3 سنين)</td><td class="num">0.02%</td><td class="num">0%</td><td class="num">190$</td></tr>
+      </tbody></table></div>
+  </div>
+  <div>
+    <h2>الإيداع هو المحرّك الحقيقي</h2>
+    <p>الوقت اللي محتاجه عشان توصل لـ <span class="n">10,000$</span> (الحالة المتوسطة):</p>
+    <div class="scroll"><table>
+      <thead><tr><th>الخطة</th><th>مع النظام (مخاطرة 2%)</th><th>إيداع بس</th></tr></thead>
+      <tbody>
+        <tr><td>50$ في الشهر</td><td class="num">أكتر من 10 سنين</td><td class="num">16.7 سنة</td></tr>
+        <tr><td>100$ في الشهر</td><td class="num">7.75 سنة</td><td class="num">8.3 سنة</td></tr>
+        <tr><td>200$ في الشهر</td><td class="num">4.0 سنين</td><td class="num">4.2 سنين</td></tr>
+      </tbody></table></div>
+    <p class="note">النظام بيقصّر الطريق كام شهر بس. المبلغ اللي بتضيفه كل شهر هو اللي بيعمل الفرق كله.</p>
+  </div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+  <h2>أحسن مرشّح لقيته: 3 قواعد تتجرب على ديمو الأول</h2>
+  <p>القواعد دي اتّاخدت قبل الامتحان النهائي. على البيانات اللي مشافتهاش (2016–2026): <span class="n">351</span> صفقة، يعني حوالي <span class="n">32</span> صفقة في السنة، نسبة الربح <span class="n">42%</span>، ومتوسط <span class="n">+0.035R</span> في الصفقة (<span class="n">t = 1.28</span>). الميزة دي ضعيفة ومش مثبتة إحصائياً.</p>
+  <div class="cards">
+    <div class="card"><h3>1. شراء بعد قمة فاشلة <small>USOIL و UKOIL</small></h3>
+      <dl><dt>الشرط</dt><dd>شمعة اليوم (D1) عملت أعلى سعر في آخر 20 شمعة يومية، وقفلت في أدنى 20% من طولها.</dd>
+      <dt>الدخول</dt><dd>شراء مع افتتاح الشمعة اليومية الجديدة.</dd>
+      <dt>الخروج</dt><dd>مع افتتاح الشمعة اللي بعدها (يوم واحد)، ووقف حماية <span class="n">2 × ATR(20)</span>.</dd>
+      <dt>كل الفترة</dt><dd>الأمريكي <span class="n">+0.10R</span>، برنت <span class="n">+0.03R</span>، الجازولين <span class="n">+0.07R</span>، السولار <span class="n">−0.02R</span></dd></dl></div>
+    <div class="card"><h3>2. بيع ارتداد القط الميت <small>USOIL و UKOIL</small></h3>
+      <dl><dt>الشرط</dt><dd>RSI(14) على اليومي تحت 30، وشمعة اليوم قفلت خضرا (الإغلاق أعلى من الافتتاح).</dd>
+      <dt>الدخول</dt><dd>بيع مع افتتاح الشمعة اليومية الجديدة.</dd>
+      <dt>الخروج</dt><dd>بعد يوم واحد مع الافتتاح، ووقف حماية <span class="n">2 × ATR(20)</span>.</dd>
+      <dt>كل الفترة</dt><dd>الأمريكي <span class="n">+0.13R</span>، برنت <span class="n">+0.09R</span>، الجازولين <span class="n">+0.10R</span>، السولار <span class="n">0.00R</span></dd></dl></div>
+    <div class="card"><h3>3. كسر برنت المجمّع <small>UKOIL بس</small></h3>
+      <dl><dt>التركيبة</dt><dd>3 أنظمة شغالين مع بعض: <span class="n">20/10</span> و<span class="n">55/20</span> و<span class="n">100/50</span>، وكل واحد بتلت المخاطرة.</dd>
+      <dt>الدخول</dt><dd>أمر Buy Stop عند أعلى سعر في N يوم، وأمر Sell Stop عند أدنى سعر في N يوم.</dd>
+      <dt>الخروج</dt><dd>وقف أولي <span class="n">2 × ATR(20)</span>، وبعده وقف متحرك عند أدنى أو أعلى سعر في M يوم. بتحدّث الأوامر مرة واحدة في اليوم.</dd>
+      <dt>برنت</dt><dd>من 2007: <span class="n">+0.20R</span> و<span class="n">+0.44R</span> و<span class="n">+0.30R</span>. وعلى 2016–2026 بس: <span class="n">+0.21R</span> و<span class="n">+0.04R</span> و<span class="n">−0.24R</span>.</dd></dl></div>
+  </div>
+  <p class="note">أرقام البترول الأمريكي وبرنت في الكروت فيها السنين اللي اتكشفت فيها القواعد، فالحقيقي غالباً أقل. أرقام الجازولين والسولار امتحان نظيف لأن القواعد متشافتش عليهم.</p>
+  <div class="formula"><b>حجم اللوت:</b> اللوت = مبلغ المخاطرة (بالسنت) ÷ (مسافة الوقف بالدولار × حجم العقد).<br>مثال: حسابك <span class="n">3,100</span> سنت، والمخاطرة 2% يعني <span class="n">62</span> سنت. الـ ATR حالياً حوالي <span class="n">4.5$</span>، فالوقف <span class="n">9$</span>. لو حجم العقد عند الوسيط بتاعك <span class="n">100</span>، يبقى اللوت <span class="n">62 ÷ (9 × 100) ≈ 0.07</span>. حجم العقد بتلاقيه في MT5 من مواصفات الرمز (Specification).</div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap grid2">
+  <div>
+    <h2>الخطة</h2>
+    <ol class="steps">
+      <li><b>شهر لشهرين على حساب ديمو.</b> نفّذ القواعد التلاتة بالظبط وسجّل كل صفقة. ممكن كمان أخلّيها تتنفّذ أوتوماتيك على الـ VPS بتاعك.</li>
+      <li><b>الحكم بعد 30 صفقة.</b> لو متوسط الصفقة أقل من <span class="n">−0.1R</span> نوقف ونرجع للبحث. لو حوالين الصفر أو موجب نكمل.</li>
+      <li><b>حساب السنتات بقواعد حديد.</b> مخاطرة 2% في الصفقة، ووقف خسارة إجباري، وممنوع تزوّد اللوت بعد خسارة. لو خسرت 10% في الشهر، توقف لحد الشهر اللي بعده.</li>
+      <li><b>الإيداع الشهري.</b> أي دخل من الشغل، زي مشروع المتجر اللي في نفس الريبو، يدخل الحساب. ده اللي هيوصّلك.</li>
+      <li><b>مراجعة كل 3 شهور.</b> نقارن الأداء الحقيقي بالباك تست. لو الفرق كبير، نوقف النظام.</li>
+    </ol>
+  </div>
+  <div>
+    <h2>إزاي اتعمل الاختبار</h2>
+    <p>البيانات: البترول الأمريكي من 2000، وبرنت من 2007، وبيانات بالساعة من يوليو 2024. البارامترات اتظبطت على 2000–2015 بس، والحكم اتعمل على 2016–2026.</p>
+    <p>الامتحان النهائي كان على سوقين متشافوش خالص: الجازولين والسولار.</p>
+    <p>التكاليف: اسبريد <span class="n">0.05$</span> للبرميل، وانزلاق <span class="n">0.02$</span> على أوامر الـ Stop، وسواب <span class="n">0.01$</span> كل ليلة. ومعمول اختبار تاني بضعف التكاليف.</p>
+    <p>أي شمعة نتيجتها غامضة (الوقف والهدف اتلمسوا في نفس الشمعة) بنفترض فيها الخسارة. واستبعدت أبريل ومايو 2020 من البترول الأمريكي بسبب السعر السالب.</p>
+    <p class="note">حدود البحث: العقود المستمرة فيها فجوات عند تبديل العقد، والـ CFD عند الوسيط بيتعامل معاها بطريقة مختلفة. البيانات بالساعة متاحة لسنتين ونص بس.</p>
+  </div>
+</div></section>
+
+<footer class="band"><div class="wrap">الكود والنتايج كلها في الريبو في فولدر <span class="n">07_OIL_TRADING/</span>، وتقدر تعيد تشغيلها. ده بحث تعليمي، مش توصية مالية. والتداول بالرافعة ممكن يضيّع رأس المال كله.</div></footer>
+</div>
+
+<script>
+{
+const P = {"dep200":[31.0,631.1,1234.5,1841.0,2449.1,3064.1,3676.9,4299.9,4918.8,5538.1,6168.2,6809.7,7446.1,8088.5,8725.5,9379.3,10017.0,10660.2,11306.4,11980.9,12641.7,13317.3,13982.7,14661.4,15339.6,16020.6,16726.3,17397.7,18106.9,18765.1,19468.2,20165.1,20892.3,21589.0,22340.8,23050.8,23750.3,24461.1,25198.7,25945.8,26659.8],"dep100":[31.0,331.0,632.5,937.2,1241.1,1547.1,1854.6,2164.8,2477.3,2787.9,3105.7,3417.1,3738.6,4054.4,4380.8,4705.4,5029.7,5356.9,5686.2,6012.6,6337.0,6668.2,7005.8,7334.2,7678.8,8010.3,8359.5,8701.3,9054.8,9406.4,9737.2,10104.6,10463.1,10815.3,11176.0,11516.2,11900.7,12264.6,12615.0,13015.5,13390.4],"trade2":[31.0,31.0,31.1,31.3,31.5,31.7,31.9,32.0,32.1,32.3,32.5,32.6,32.8,33.0,33.1,33.3,33.4,33.6,33.8,34.0,34.2,34.4,34.6,34.8,34.9,35.1,35.2,35.4,35.6,35.8,36.0,36.2,36.4,36.6,36.7,36.9,37.1,37.3,37.5,37.7,38.0],"big50":[31.0,27.9,26.9,25.3,23.8,22.7,21.2,19.3,18.7,17.8,16.8,15.8,14.4,14.1,13.5,12.8,12.0,11.7,11.0,10.2,9.1,8.7,8.3,8.3,7.9,7.3,6.6,6.7,6.3,6.1,5.7,5.3,5.1,4.7,4.3,4.0,3.7,3.5,3.2,3.1,3.1]};
+const SER = [
+ {k:"dep200", name:"200$ في الشهر + النظام", c:"--s1"},
+ {k:"dep100", name:"100$ في الشهر + النظام", c:"--s2"},
+ {k:"trade2", name:"تداول بس، مخاطرة 2%", c:"--s3"},
+ {k:"big50", name:"لوتات كبيرة، مخاطرة 50%", c:"--s4"}];
+const fmt = v => v >= 1000 ? Math.round(v).toLocaleString("en-US") + "$" : (v < 100 ? v.toFixed(1) : Math.round(v)) + "$";
+document.getElementById("lg").innerHTML = SER.map(s => `<span><i style="background:var(${s.c})"></i>${s.name}</span>`).join("");
+
+const box = document.getElementById("hero"), svg = box.querySelector("svg"), tip = document.getElementById("tip");
+const N = P.dep200.length, YMAX = 30000;
+let geo = null;
+const draw = () => {
+  const W = box.clientWidth, H = box.clientHeight, narrow = W < 560;
+  const m = {l: 54, r: narrow ? 14 : 170, t: 14, b: 30};
+  const x = i => m.l + i / (N - 1) * (W - m.l - m.r);
+  const y = v => H - m.b - Math.min(v, YMAX) / YMAX * (H - m.t - m.b);
+  geo = {x, y, m, W, H};
+  let g = "";
+  for (let v = 0; v <= YMAX; v += 5000) {
+    g += `<line x1="${m.l}" x2="${W - m.r}" y1="${y(v)}" y2="${y(v)}" stroke="var(${v ? "--rule" : "--axis"})"/>`;
+    g += `<text x="${m.l - 8}" y="${y(v) + 4}" text-anchor="end">${v ? (v / 1000) + "k$" : "0"}</text>`;
+  }
+  for (let yr = 0; yr <= 10; yr += (narrow ? 2 : 1)) {
+    g += `<text x="${x(yr * 4)}" y="${H - 8}" text-anchor="middle">${yr ? yr + " سنة" : "النهارده"}</text>`;
+  }
+  g += `<line x1="${m.l}" x2="${W - m.r}" y1="${y(10000)}" y2="${y(10000)}" stroke="var(--ink)" stroke-width="1.5" stroke-dasharray="6 5"/>`;
+  g += `<text x="${m.l + 6}" y="${y(10000) - 8}" style="fill:var(--ink);font-weight:700">الهدف 10,000$</text>`;
+  const ends = [];
+  SER.forEach(s => {
+    const d = P[s.k].map((v, i) => (i ? "L" : "M") + x(i).toFixed(1) + " " + y(v).toFixed(1)).join("");
+    g += `<path d="${d}" fill="none" stroke="var(${s.c})" stroke-width="${s.k === "dep100" ? 3 : 2}" stroke-linejoin="round"/>`;
+    ends.push({s, y: y(P[s.k][N - 1]), v: P[s.k][N - 1]});
+  });
+  if (!narrow) {
+    ends.sort((a, b) => a.y - b.y);
+    for (let i = 1; i < ends.length; i++) if (ends[i].y - ends[i - 1].y < 40) ends[i].y = ends[i - 1].y + 40;
+    const over = ends[ends.length - 1].y - (H - m.b - 24);
+    if (over > 0) ends.forEach(e => e.y -= over);
+    ends.forEach(e => {
+      g += `<text x="${W - 4}" y="${e.y - 2}" direction="rtl" text-anchor="start" style="fill:var(--ink)">${e.s.name}</text>`;
+      g += `<text x="${W - 4}" y="${e.y + 15}" direction="rtl" text-anchor="start">بعد 10 سنين: ${fmt(e.v)}</text>`;
+    });
+  }
+  g += `<line id="cx" y1="${m.t}" y2="${H - m.b}" stroke="var(--axis)" visibility="hidden"/><g id="dots"></g>`;
+  g += `<rect x="${m.l}" y="${m.t}" width="${W - m.l - m.r}" height="${H - m.t - m.b}" fill="transparent" id="hit"/>`;
+  svg.innerHTML = g;
+  const hit = svg.querySelector("#hit");
+  hit.addEventListener("pointermove", ev => show(ev));
+  hit.addEventListener("pointerdown", ev => show(ev));
+  hit.addEventListener("pointerleave", () => { tip.hidden = true; svg.querySelector("#cx").setAttribute("visibility", "hidden"); svg.querySelector("#dots").innerHTML = ""; });
+};
+const show = ev => {
+  const r = svg.getBoundingClientRect(), px = ev.clientX - r.left;
+  const {x, y, m, W} = geo;
+  const i = Math.max(0, Math.min(N - 1, Math.round((px - m.l) / (W - m.l - m.r) * (N - 1))));
+  const cx = svg.querySelector("#cx");
+  cx.setAttribute("x1", x(i)); cx.setAttribute("x2", x(i)); cx.setAttribute("visibility", "visible");
+  svg.querySelector("#dots").innerHTML = SER.map(s => `<circle cx="${x(i)}" cy="${y(P[s.k][i])}" r="4.5" fill="var(${s.c})" stroke="var(--bg)" stroke-width="2"/>`).join("");
+  const yrs = i / 4;
+  tip.innerHTML = `<b>${yrs ? "بعد " + (yrs % 1 ? yrs.toFixed(2) : yrs) + " سنة" : "النهارده"}</b>` +
+    SER.map(s => `<div><span>${s.name}</span><span class="n">${fmt(P[s.k][i])}</span></div>`).join("");
+  tip.hidden = false;
+  const tw = tip.offsetWidth, left = x(i) + 14 + tw > box.clientWidth ? x(i) - tw - 14 : x(i) + 14;
+  tip.style.left = Math.max(0, left) + "px"; tip.style.top = (m.t + 6) + "px";
+};
+const ro = new ResizeObserver(draw); ro.observe(box);
+
+const FAM = [
+ ["كلاسيك يومي", [["كسر Donchian", .021], ["Donchian مع فلتر 200 يوم", .001], ["تقاطع EMA", -.047], ["ارتداد RSI2", -.019], ["Momentum شهري", -.065], ["Momentum مع وقف", -.205]]],
+ ["داخل اليوم (بالساعة)", [["نصيحتي القديمة: Pullback EMA", -.069], ["Donchian بالساعة", -.202], ["كسر افتتاح لندن", -.319], ["كسر افتتاح نيويورك", -.358], ["نيويورك مع هدف 2R", -.379], ["خبر المخزون يوم الأربع", -.382]]],
+ ["أفكار اخترعتها", [["الرجوع للمتوسط بعد التمدد", -.017], ["الانضغاط وانفجاره", -.029], ["ما بعد خبر المخزون", -.029], ["فجوة نهاية الأسبوع", -.097], ["تبديل النظام (ترند/تذبذب)", -.107], ["الشراء في التصحيح جوه الترند", -.111]]],
+ ["آلي", [["الذكاء الاصطناعي (3 نماذج)", -.046], ["مولّد القواعد (أحسن 30)", .027], ["النظام النهائي المرشّح", .035, 1]]]];
+const MAX = .4;
+document.getElementById("bars").innerHTML = FAM.map(([gname, rows]) => `<div class="grp">${gname}</div>` + rows.map(([n, v, hl]) => {
+  const w = Math.abs(v) / MAX * 50, left = v >= 0 ? 50 : 50 - w;
+  return `<div class="row${hl ? " hl" : ""}" title="${n}: ${v >= 0 ? "+" : ""}${v.toFixed(3)}R"><span>${n}</span><div class="track"><div class="bar" style="left:${left}%;width:${Math.max(w, .6)}%;background:var(${v >= 0 ? "--pos" : "--neg"})"></div></div><span class="val">${v >= 0 ? "+" : "−"}${Math.abs(v).toFixed(3)}</span></div>`;
+}).join("")).join("");
+}
+</script>
