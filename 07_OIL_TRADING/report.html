@@ -69,6 +69,11 @@ tr.bad td{color:var(--neg)}
 .steps li{position:relative;padding-inline-start:46px}
 .steps li::before{counter-increment:s;content:counter(s);position:absolute;inset-inline-start:0;top:0;width:32px;height:32px;border-radius:50%;background:var(--acc);color:var(--bg);font-weight:700;display:grid;place-items:center}
 .formula{background:var(--mist);border-radius:10px;padding:12px 14px;margin:10px 0;font-size:15px}
+.funnel{display:grid;gap:8px;margin-top:14px}
+.fstep{display:grid;grid-template-columns:minmax(0,1fr);gap:2px}
+.fbar{height:30px;border-radius:6px;background:var(--s1);display:flex;align-items:center;padding-inline:10px;color:#fff;font-weight:700;font-size:15px;direction:ltr;justify-content:flex-end;min-width:3.2em}
+.fbar.zero{background:var(--neg)}
+.fstep span{font-size:14px;color:var(--mut)}
 footer{font-size:14px;color:var(--mut);border-top:1px solid var(--rule)}
 @media(max-width:600px){table{font-size:13px}th,td{padding:7px 4px}.row{grid-template-columns:minmax(0,9.5em) minmax(0,1fr) 3.6em;font-size:13.5px}.fig1{border-inline-start:0;border-top:1px solid var(--rule)}.fig1:nth-child(-n+2){border-top:0}.figs{grid-template-columns:1fr 1fr}}
 </style>
@@ -76,16 +81,55 @@ footer{font-size:14px;color:var(--mut);border-top:1px solid var(--rule)}
 <div dir="rtl" lang="ar">
 <section class="band"><div class="wrap">
   <h1>التداول لوحده مش هيوصّل <span class="n">31$</span> لـ <span class="n">10,000$</span></h1>
-  <p class="lead">اختبرت أكتر من 14,000 نسخة استراتيجية على 26 سنة من بيانات البترول، ومحسوب فيها الاسبريد والسواب. أحسن نظام طلع ميزته صغيرة جداً ومش مثبتة. اللي بيوصّلك فعلاً هو الإيداع الشهري.</p>
+  <p class="lead">اختبرت أكتر من مليون استراتيجية على 26 سنة من بيانات البترول، ومحسوب فيها الاسبريد والسواب. ولا واحدة نجحت في الامتحانات الأربعة. وفي 3 شهور، الرياضة نفسها بتقفل الباب: أقصى فرصة ممكنة 0.31%. اللي بيوصّلك فعلاً هو الدخل والإيداع.</p>
   <div class="figs">
-    <div class="fig1"><b class="n">14,200+</b><span>نسخة استراتيجية اتختبرت</span></div>
-    <div class="fig1"><b class="n">0%</b><span>فرصة الوصول لـ 10,000$ في 5 سنين بمخاطرة من 2% لـ 10%</span></div>
+    <div class="fig1"><b class="n">1,077,000+</b><span>استراتيجية اتختبرت</span></div>
+    <div class="fig1"><b class="n">0</b><span>استراتيجية نجحت في الامتحانات الأربعة</span></div>
+    <div class="fig1"><b class="n">0.31%</b><span>أقصى فرصة رياضياً توصل لـ 10,000$ في 3 شهور من غير ميزة حقيقية</span></div>
     <div class="fig1"><b class="n">48%</b><span>فرصة إن الحساب يتصفّر باللوتات الكبيرة (مخاطرة 50%)</span></div>
-    <div class="fig1"><b>7.75 سنة</b><span>للوصول لـ 10,000$ بإيداع 100$ في الشهر</span></div>
   </div>
   <div class="legend" id="lg"></div>
   <div class="chart" id="hero"><svg aria-label="رصيد الحساب المتوقع (الحالة المتوسطة) على 10 سنين في أربع خطط"></svg><div class="tip" id="tip" hidden></div></div>
   <p class="note">الخطوط بتوضّح الحالة المتوسطة (Median) من آلاف المحاكاة، وكل واحدة فيها صفقات النظام الحقيقية على بيانات مشافهاش. خط التداول لوحده وخط اللوتات الكبيرة لازقين في الصفر تحت.</p>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap grid2">
+  <div>
+    <h2>مليون استراتيجية، وصفر نجحوا</h2>
+    <p>جرّبت كل تركيبة من شرط لحد 3 شروط، من 81 شرط، مع 6 مدد احتفاظ، شراء وبيع: <span class="n">1,063,692</span> استراتيجية على البترول الأمريكي (2000–2015). وبعدين كل اللي عدّى من مرحلة دخل المرحلة اللي بعدها.</p>
+    <div class="funnel" id="funnel"></div>
+    <p class="note">الامتحانات الأربعة: السنين الجديدة 2016–2026، وبرنت، والسولار، والجازولين. أطوال الأشرطة بمقياس لوغاريتمي.</p>
+  </div>
+  <div>
+    <h2>الباك تست الحلو بيطلع من الصدفة لوحدها</h2>
+    <p>شغّلت نفس المليون على 3 أسواق وهمية، الحركة فيها متلخبطة عشوائي، فمفيش أي استراتيجية تقدر تكسب فيها بجد. ومع ذلك، أحسن استراتيجية هناك جابت قوة إحصائية <span class="n">t = 3.7</span>. في السوق الحقيقي الأحسن جابت <span class="n">4.1</span>، يعني فرق صغير.</p>
+    <div class="stat2">
+      <div><b class="n">35.5% = 35.5%</b><span class="note">نسبة الكسبانين في 2016–2026: أحسن 1000 في التدريب، مقابل اختيار عشوائي</span></div>
+      <div><b class="n">+0.15R → −0.07R</b><span class="note">أحسن 2000 استراتيجية: متوسط الصفقة في التدريب، وبعدين في السنين الجديدة</span></div>
+    </div>
+    <p>يعني إنك تختار أحسن استراتيجية في الباك تست مبيدّيكش أي ميزة عن الاختيار العشوائي. ولو جربنا مليار، هنلاقي نتايج باك تست أحلى، وبرضه صدفة.</p>
+  </div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap grid2">
+  <div>
+    <h2>3 شهور: ده قانون رياضي، مش رأي</h2>
+    <p>عشان <span class="n">31$</span> تبقى <span class="n">10,000$</span>، لازم تضرب الحساب في <span class="n">322</span> مرة في حوالي 63 يوم تداول.</p>
+    <p>فيه نظرية في الاحتمالات اسمها <b>Optional Stopping</b>. بتقول إن في أي لعبة ملهاش ميزة حقيقية، أقصى احتمال توصل للهدف قبل ما تخسر كل حاجة = رصيدك ÷ الهدف = <span class="n">31 ÷ 10,000 = 0.31%</span>. ده صح مهما كانت الاستراتيجية، والاسبريد بيقلّله كمان.</p>
+    <p>أسرع طريق ممكن إنك تراهن بالحساب كله كل مرة، وتكسب كذا صفقة ورا بعض. قِست ده على تاريخ البترول الحقيقي:</p>
+  </div>
+  <div>
+    <div class="scroll"><table>
+      <thead><tr><th>الهدف (بالـ ATR، والوقف 1 ATR)</th><th>مكسب ورا مكسب مطلوب</th><th>الأيام المطلوبة</th><th>الفرصة</th></tr></thead>
+      <tbody>
+        <tr><td class="num">1×</td><td class="num">9</td><td class="num">28</td><td class="num">0.21%</td></tr>
+        <tr><td class="num">2×</td><td class="num">6</td><td class="num">35</td><td class="num">0.12%</td></tr>
+        <tr><td class="num">3×</td><td class="num">5</td><td class="num">43</td><td class="num">0.12%</td></tr>
+        <tr><td class="num">5×</td><td class="num">4</td><td class="num">52</td><td class="num">0.09%</td></tr>
+        <tr class="bad"><td class="num">10×</td><td class="num">3</td><td class="num">67 (أكتر من 3 شهور)</td><td class="num">0.06%</td></tr>
+      </tbody></table></div>
+    <p class="note">يعني حوالي فرصة واحدة من 500 في أحسن الأحوال، وفي 99.8% من الحالات الـ 31$ تروح. ده يانصيب، مش تداول. والـ 10,000$ في 3 شهور يعني دخل حوالي 3,300$ في الشهر، وده بيجي من شغل أو مشروع.</p>
+  </div>
 </div></section>
 
 <section class="band" style="padding-top:0"><div class="wrap grid2">
@@ -221,6 +265,7 @@ const draw = () => {
   });
   if (!narrow) {
     ends.sort((a, b) => a.y - b.y);
+    if (ends[0].y < m.t + 18) ends[0].y = m.t + 18;
     for (let i = 1; i < ends.length; i++) if (ends[i].y - ends[i - 1].y < 40) ends[i].y = ends[i - 1].y + 40;
     const over = ends[ends.length - 1].y - (H - m.b - 24);
     if (over > 0) ends.forEach(e => e.y -= over);
@@ -258,6 +303,11 @@ const FAM = [
  ["داخل اليوم (بالساعة)", [["نصيحتي القديمة: Pullback EMA", -.069], ["Donchian بالساعة", -.202], ["كسر افتتاح لندن", -.319], ["كسر افتتاح نيويورك", -.358], ["نيويورك مع هدف 2R", -.379], ["خبر المخزون يوم الأربع", -.382]]],
  ["أفكار اخترعتها", [["الرجوع للمتوسط بعد التمدد", -.017], ["الانضغاط وانفجاره", -.029], ["ما بعد خبر المخزون", -.029], ["فجوة نهاية الأسبوع", -.097], ["تبديل النظام (ترند/تذبذب)", -.107], ["الشراء في التصحيح جوه الترند", -.111]]],
  ["آلي", [["الذكاء الاصطناعي (3 نماذج)", -.046], ["مولّد القواعد (أحسن 30)", .027], ["النظام النهائي المرشّح", .035, 1]]]];
+const FUN = [[1063692, "استراتيجية اتختبرت"], [436416, "فيها صفقات كفاية للحكم (40 أو أكتر)"], [2000, "الأحسن في سنين التدريب، اتعاد اختبارها بدقة"], [13, "كسبت بثقة (t > 2) في 2016–2026"], [0, "نجحت كمان على برنت والسولار والجازولين"]];
+document.getElementById("funnel").innerHTML = FUN.map(([v, t]) => {
+  const w = v ? Math.max(8, Math.log10(v) / Math.log10(FUN[0][0]) * 100) : 8;
+  return `<div class="fstep"><div class="fbar${v ? "" : " zero"}" style="width:${w}%">${v.toLocaleString("en-US")}</div><span>${t}</span></div>`;
+}).join("");
 const MAX = .4;
 document.getElementById("bars").innerHTML = FAM.map(([gname, rows]) => `<div class="grp">${gname}</div>` + rows.map(([n, v, hl]) => {
   const w = Math.abs(v) / MAX * 50, left = v >= 0 ? 50 : 50 - w;

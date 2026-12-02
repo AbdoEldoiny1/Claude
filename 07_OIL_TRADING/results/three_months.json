@@ -1,0 +1,55 @@
+{
+  "law_max_probability_no_edge": 0.0031,
+  "bold_play": [
+    {
+      "target_ATR": 1,
+      "win_rate": 0.5045,
+      "fair_win_rate": 0.5,
+      "wins_in_a_row_needed": 9,
+      "avg_days_per_trade": 3.1,
+      "days_needed": 28.0,
+      "fits_in_3_months": true,
+      "probability": 0.0021171446683027084
+    },
+    {
+      "target_ATR": 2,
+      "win_rate": 0.3245,
+      "fair_win_rate": 0.3333,
+      "wins_in_a_row_needed": 6,
+      "avg_days_per_trade": 5.8,
+      "days_needed": 35.0,
+      "fits_in_3_months": true,
+      "probability": 0.001167584193087244
+    },
+    {
+      "target_ATR": 3,
+      "win_rate": 0.2613,
+      "fair_win_rate": 0.25,
+      "wins_in_a_row_needed": 5,
+      "avg_days_per_trade": 8.6,
+      "days_needed": 43.0,
+      "fits_in_3_months": true,
+      "probability": 0.0012189167353721146
+    },
+    {
+      "target_ATR": 5,
+      "win_rate": 0.1722,
+      "fair_win_rate": 0.1667,
+      "wins_in_a_row_needed": 4,
+      "avg_days_per_trade": 13.1,
+      "days_needed": 52.0,
+      "fits_in_3_months": true,
+      "probability": 0.00087861028851929
+    },
+    {
+      "target_ATR": 10,
+      "win_rate": 0.0852,
+      "fair_win_rate": 0.0909,
+      "wins_in_a_row_needed": 3,
+      "avg_days_per_trade": 22.2,
+      "days_needed": 67.0,
+      "fits_in_3_months": false,
+      "probability": 0.0006191688088982219
+    }
+  ]
+}
