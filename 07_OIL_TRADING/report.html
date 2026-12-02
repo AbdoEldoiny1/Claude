@@ -81,7 +81,7 @@ footer{font-size:14px;color:var(--mut);border-top:1px solid var(--rule)}
 <div dir="rtl" lang="ar">
 <section class="band"><div class="wrap">
   <h1>التداول لوحده مش هيوصّل <span class="n">31$</span> لـ <span class="n">10,000$</span></h1>
-  <p class="lead">اختبرت أكتر من مليون استراتيجية على 26 سنة من بيانات البترول، ومحسوب فيها الاسبريد والسواب. ولا واحدة نجحت في الامتحانات الأربعة. وفي 3 شهور، الرياضة نفسها بتقفل الباب: أقصى فرصة ممكنة 0.31%. اللي بيوصّلك فعلاً هو الدخل والإيداع.</p>
+  <p class="lead">اختبرت أكتر من مليون استراتيجية على 26 سنة من بيانات البترول، ومحسوب فيها الاسبريد والسواب. ولا واحدة نجحت في الامتحانات الأربعة. لقيت ثغرة حقيقية واحدة في هيكل التسعير (الـ Carry) بتكسب حوالي 17% في السنة، بس بهبوط لحد 65%. وفي 3 شهور، الرياضة نفسها بتقفل الباب: أقصى فرصة ممكنة 0.31%. اللي بيوصّلك فعلاً هو الدخل والإيداع.</p>
   <div class="figs">
     <div class="fig1"><b class="n">1,077,000+</b><span>استراتيجية اتختبرت</span></div>
     <div class="fig1"><b class="n">0</b><span>استراتيجية نجحت في الامتحانات الأربعة</span></div>
@@ -91,6 +91,38 @@ footer{font-size:14px;color:var(--mut);border-top:1px solid var(--rule)}
   <div class="legend" id="lg"></div>
   <div class="chart" id="hero"><svg aria-label="رصيد الحساب المتوقع (الحالة المتوسطة) على 10 سنين في أربع خطط"></svg><div class="tip" id="tip" hidden></div></div>
   <p class="note">الخطوط بتوضّح الحالة المتوسطة (Median) من آلاف المحاكاة، وكل واحدة فيها صفقات النظام الحقيقية على بيانات مشافهاش. خط التداول لوحده وخط اللوتات الكبيرة لازقين في الصفر تحت.</p>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap grid2">
+  <div>
+    <h2>الثغرة الحقيقية الوحيدة: الـ Carry</h2>
+    <p>لما عقد الشهر القريب يكون أغلى من اللي بعده (<b>Backwardation</b>، يعني المعروض ناقص)، اللي ماسك شراء بيكسب فرق الترحيل كل شهر. ولما يكون أرخص (<b>Contango</b>، يعني فيه فائض)، البايع هو اللي بيكسب. دي من أقدم الظواهر المعروفة في أسواق السلع، واختبرتها على منحنى العقود الرسمي من EIA من 1986 لحد 2024.</p>
+    <div class="scroll"><table>
+      <thead><tr><th>الاستراتيجية</th><th>1986–2005 (تدريب)</th><th>2006–2024 (مشافهاش)</th></tr></thead>
+      <tbody>
+        <tr><td><b>Carry شراء/بيع يومي</b></td><td class="num">Sharpe 0.55 · 22%/yr</td><td class="num"><b>Sharpe 0.46 · 17%/yr · t 1.96</b></td></tr>
+        <tr><td>شراء بس وقت الـ Backwardation</td><td class="num">Sharpe 0.80 · 25%/yr</td><td class="num">Sharpe 0.44 · 8%/yr</td></tr>
+        <tr><td>شراء وتثبيت (للمقارنة)</td><td class="num">Sharpe 0.70</td><td class="num">Sharpe −0.02</td></tr>
+        <tr><td>Carry مع Momentum</td><td class="num">Sharpe 0.54</td><td class="num">Sharpe 0.21</td></tr>
+        <tr class="bad"><td>أسوأ هبوط للـ Carry</td><td class="num">−74%</td><td class="num">−65%</td></tr>
+      </tbody></table></div>
+    <p class="note"><b>إشارة النهارده:</b> المنحنى في Backwardation (يناير 86.89 &gt; فبراير 85.69 &gt; مارس 84.43)، يعني الإشارة <b>شراء</b>. تقدر تتابعها كل أسبوع على TradingView من الرمزين CL1! وCL2!.</p>
+  </div>
+  <div>
+    <h2>بس حجمها ميوصّلش لـ 10,000$ في 3 شهور</h2>
+    <p>محاكاة 20,000 مستقبل لحساب بـ <span class="n">31$</span> لمدة 63 يوم تداول، بعوائد الـ Carry الحقيقية:</p>
+    <div class="scroll"><table>
+      <thead><tr><th>الرافعة</th><th>فرصة الوصول لـ 10,000$</th><th>فرصة التصفير</th><th>الرصيد في الحالة المتوسطة</th></tr></thead>
+      <tbody>
+        <tr><td class="num">1×</td><td class="num">0%</td><td class="num">0%</td><td class="num">31.56$</td></tr>
+        <tr><td class="num">3×</td><td class="num">0%</td><td class="num">0%</td><td class="num">29.98$</td></tr>
+        <tr><td class="num">10×</td><td class="num">0%</td><td class="num">22%</td><td class="num">7.85$</td></tr>
+        <tr class="bad"><td class="num">30×</td><td class="num">0.08%</td><td class="num">97%</td><td class="num">0$</td></tr>
+        <tr class="bad"><td class="num">100×</td><td class="num">0%</td><td class="num">100%</td><td class="num">0$</td></tr>
+      </tbody></table></div>
+    <p><b>ثغرة تانية حقيقية: ترحيل صناديق المؤشرات.</b> بين يوم العمل الأول والتاسع في الشهر، العقد التاني بيكسب على الأول بمتوسط <span class="n">0.10$</span> للبرميل (<span class="n">t = 3.2</span> على 2006–2024). بس عند الوسيط هتدفع اسبريد على رجلين (<span class="n">2 × 0.05$</span>)، وده بياكل الربح كله. الثغرة دي تنفع بس في حساب عقود مستقبلية حقيقي بآلاف الدولارات.</p>
+    <p class="note">فرق برنت وWTI، وأيام انتهاء العقود، وموسمية الشهور: اختبرتهم كلهم، ومفيش حاجة فيهم ثابتة على البيانات الجديدة.</p>
+  </div>
 </div></section>
 
 <section class="band" style="padding-top:0"><div class="wrap grid2">
