@@ -291,6 +291,7 @@ python3 duka_hourly.py       # B: تحميل شموع الساعة من Dukascop
 python3 intraday_hourly.py ../data/duka   # B: الثغرات بالساعة بالسبريد الحقيقي
 python3 synth_hourly.py /tmp/synth && python3 intraday_hourly.py /tmp/synth /tmp/synth/out.json   # اختبار الكود على بيانات تجريبية
 python3 intraday_hourly.py --yahoo ../data/CLF_1h.csv   # معاينة على شموع Yahoo (سنتين ونص، سبريد مفترض)
+PAUSE=4 python3 duka_targeted.py   # B2: تحميل شموع الدقيقة للأيام المطلوبة بس بهدوء (~1,180 ملف)
 python3 intraday_targeted.py ../data/duka/days   # B2: بالدقيقة (بعد تحميل duka_targeted)
 python3 synth_minutes.py /tmp/sm && python3 intraday_targeted.py /tmp/sm /tmp/sm/out.json   # اختبار كود الدقيقة على بيانات تجريبية
 ```
