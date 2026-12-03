@@ -5,7 +5,8 @@ then once a month from Yahoo (carry_yahoo.py; the live rule in signal_today.py r
 15:59 New York on Exness's mid: a settlement (14:30) is acted on at that day's 15:59 mark, a Yahoo reading (18:00)
 at the next day's.
 Pre-holiday trade, the same-day version (exness_practical.py): on the last session before a NYMEX holiday buy at the
-ask at 11:00 New York, sell at the bid at 14:25 (13:15 on Dec 24 and Jul 3), on top of the carry position.
+ask at 11:00 New York, sell at the bid at 14:25, on top of the carry position; skipped when that session closes early
+(Dec 24, Jul 3), as signal_today.py does.
 Sizing as signal_today.py: exposure = min(3, target / realized vol of the last 20 days), target 25% a year (low),
 50% (medium) or 100% (high).
 Costs: Exness's own spread (half of ask - bid at 15:59, per unit traded). Swap: none (a swap-free account) or the
@@ -72,10 +73,10 @@ sig = known.shift(1).fillna(0.0)                                    # held from 
 pre = pre_holiday_days(td)
 hol_ret = pd.Series(0.0, index=X.index)
 for P in pre.index:
-    if P not in X.index:
+    if P not in X.index or (P.month, P.day) in EARLY:              # short sessions are skipped (signal_today.py)
         continue
     a = at(P + pd.Timedelta(hours=11))
-    b = at(P + (pd.Timedelta(hours=13, minutes=15) if (P.month, P.day) in EARLY else pd.Timedelta(hours=14, minutes=25)))
+    b = at(P + pd.Timedelta(hours=14, minutes=25))
     if a is not None and b is not None:
         hol_ret[P] = m.bo.iloc[b] / m.ao.iloc[a] - 1                 # in at the ask, out at the bid
 

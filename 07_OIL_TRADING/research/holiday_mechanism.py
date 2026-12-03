@@ -57,6 +57,15 @@ for name, r in ser.items():
     out["closure_3plus_days"] = describe(x[shut >= 3].values)
     a, b = x[shut >= 3], x[shut == 1]
     out["long_minus_short_t"] = round(float((a.mean() - b.mean()) / np.sqrt(a.var() / len(a) + b.var() / len(b))), 2)
+    # third check (added later): when the pre-holiday session is a short one (Dec 24, Jul 3 close early), is the rise
+    # in it, or in the full session before it?
+    early = [P for P in x.index if (P.month, P.day) in {(12, 24), (7, 3)}]
+    full = [P for P in x.index if (P.month, P.day) not in {(12, 24), (7, 3)}]
+    prev = lambda days: r.iloc[[r.index.get_loc(P) - 1 for P in days if r.index.get_loc(P) >= 1]].values
+    out["early_close_pre_holiday_day"] = describe(x.reindex(early).values)
+    out["full_session_before_it"] = describe(prev(early))
+    out["normal_pre_holiday_day"] = describe(x.reindex(full).values)
+    out["full_session_before_a_normal_one"] = describe(prev(full))
     res[name] = out
 json.dump(res, open(os.path.join(OUT, "holiday_mechanism.json"), "w"), indent=1)
 for name, v in res.items():

@@ -15,8 +15,10 @@ The front contract switches to the next one 5 business days before its last trad
 roughly when CFD brokers roll.
 
 Pre-holiday trade (holiday_effect.py, calendar_micro.py, holiday_overlay.py, exness_practical.py):
-  on the last session before a NYMEX holiday, buy at 11:00 New York and sell just before the 14:30 settlement
-  (13:15 on the early-close days Dec 24 and Jul 3). Same size as the carry position, added on top of it.
+  on the last session before a NYMEX holiday, buy at 11:00 New York and sell just before the 14:30 settlement.
+  Skipped when that session closes early (Dec 24, Jul 3): no rise in it in 40 years (holiday_mechanism.py), and
+  Exness stopped quoting at 13:00-13:30 New York on Dec 24 (2019-2025), so the trade could be stuck over the
+  holiday. Same size as the carry position unless --holiday-risk says otherwise, added on top of it.
   40 years of daily data: the rise is in that last session (+0.47% per trade before costs, 62% winners, ~10 a year).
   Exness's own bid/ask, 2019-2026 (67 trades): 11:00 -> 14:25 made +0.45% a trade after the spread, 69% winners,
   in both halves, with half the swings of the old overnight version (in at 14:25 the session before).
@@ -180,11 +182,14 @@ def main():
     print("\n🎯 صفقة ما قبل الإجازة (شراء كام ساعة في نفس اليوم، فوق صفقة الـ carry لو موجودة):")
     for entry_day, exit_day, name, h in holiday_trades(today):
         tag = "  ⬅️ النهارده!" if today in (entry_day, exit_day) else ""
-        early = (exit_day.month, exit_day.day) in {(12, 24), (7, 3)}       # early-close sessions: exit sooner
-        out_t = cairo(exit_day, "13:15" if early else "14:25")
+        if (exit_day.month, exit_day.day) in {(12, 24), (7, 3)}:           # a short session: skipped
+            print(f"  • {HOL_AR.get(name, name)} ({h}): ⛔ متدخلش يوم {exit_day}. السوق بيقفل بدري "
+                  f"(Exness وقف بين {cairo(exit_day, '13:00')} و{cairo(exit_day, '13:30')} القاهرة في السنين اللي فاتت)، "
+                  f"واليوم ده مفيهوش صعود في 40 سنة. ولو دخلت ممكن الصفقة تتحبس جوه الإجازة.{tag}")
+            continue
         print(f"  • {HOL_AR.get(name, name)} ({h}): يوم {exit_day} اشتري الساعة {cairo(exit_day, '11:00')} بتوقيت القاهرة "
               f"(أو أي وقت من {cairo(exit_day, '10:40')} لـ {cairo(exit_day, '11:20')}) "
-              f"وبيع الساعة {out_t}{' (السوق بيقفل بدري اليوم ده، والأثر فيه ضعيف)' if early else ''}. الحجم {hb:.2f} برميل{lots_text(hb, a)}.{tag}")
+              f"وبيع الساعة {cairo(exit_day, '14:25')}. الحجم {hb:.2f} برميل{lots_text(hb, a)}.{tag}")
 
 
 if __name__ == "__main__":

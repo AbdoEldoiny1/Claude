@@ -58,7 +58,43 @@
    "sign_p": 0.0,
    "net_mean_pct": 0.38
   },
-  "long_minus_short_t": 0.17
+  "long_minus_short_t": 0.17,
+  "early_close_pre_holiday_day": {
+   "n": 32,
+   "mean_pct": -0.047,
+   "median_pct": 0.464,
+   "win": 0.656,
+   "t": -0.1,
+   "sign_p": 0.0551,
+   "net_mean_pct": -0.131
+  },
+  "full_session_before_it": {
+   "n": 32,
+   "mean_pct": 0.316,
+   "median_pct": 0.156,
+   "win": 0.531,
+   "t": 0.85,
+   "sign_p": 0.43,
+   "net_mean_pct": 0.232
+  },
+  "normal_pre_holiday_day": {
+   "n": 301,
+   "mean_pct": 0.504,
+   "median_pct": 0.257,
+   "win": 0.618,
+   "t": 3.79,
+   "sign_p": 0.0,
+   "net_mean_pct": 0.42
+  },
+  "full_session_before_a_normal_one": {
+   "n": 301,
+   "mean_pct": -0.127,
+   "median_pct": 0.135,
+   "win": 0.508,
+   "t": -0.75,
+   "sign_p": 0.4089,
+   "net_mean_pct": -0.211
+  }
  },
  "WTI_tradable_splice": {
   "period": "1986-01-03..2026-12-02",
@@ -119,7 +155,43 @@
    "sign_p": 0.0,
    "net_mean_pct": 0.394
   },
-  "long_minus_short_t": 0.12
+  "long_minus_short_t": 0.12,
+  "early_close_pre_holiday_day": {
+   "n": 36,
+   "mean_pct": -0.033,
+   "median_pct": 0.382,
+   "win": 0.639,
+   "t": -0.08,
+   "sign_p": 0.0662,
+   "net_mean_pct": -0.117
+  },
+  "full_session_before_it": {
+   "n": 36,
+   "mean_pct": 0.35,
+   "median_pct": 0.156,
+   "win": 0.528,
+   "t": 1.04,
+   "sign_p": 0.434,
+   "net_mean_pct": 0.266
+  },
+  "normal_pre_holiday_day": {
+   "n": 322,
+   "mean_pct": 0.526,
+   "median_pct": 0.274,
+   "win": 0.615,
+   "t": 4.05,
+   "sign_p": 0.0,
+   "net_mean_pct": 0.442
+  },
+  "full_session_before_a_normal_one": {
+   "n": 322,
+   "mean_pct": -0.128,
+   "median_pct": 0.096,
+   "win": 0.506,
+   "t": -0.8,
+   "sign_p": 0.4336,
+   "net_mean_pct": -0.212
+  }
  },
  "USO_etf": {
   "period": "2006-04-11..2026-12-02",
@@ -180,7 +252,43 @@
    "sign_p": 0.0038,
    "net_mean_pct": 0.26
   },
-  "long_minus_short_t": -0.51
+  "long_minus_short_t": -0.51,
+  "early_close_pre_holiday_day": {
+   "n": 24,
+   "mean_pct": 0.1,
+   "median_pct": 0.2,
+   "win": 0.583,
+   "t": 0.31,
+   "sign_p": 0.2706,
+   "net_mean_pct": 0.016
+  },
+  "full_session_before_it": {
+   "n": 24,
+   "mean_pct": 0.599,
+   "median_pct": 0.686,
+   "win": 0.583,
+   "t": 1.41,
+   "sign_p": 0.2706,
+   "net_mean_pct": 0.515
+  },
+  "normal_pre_holiday_day": {
+   "n": 162,
+   "mean_pct": 0.437,
+   "median_pct": 0.38,
+   "win": 0.611,
+   "t": 2.72,
+   "sign_p": 0.0029,
+   "net_mean_pct": 0.353
+  },
+  "full_session_before_a_normal_one": {
+   "n": 162,
+   "mean_pct": -0.118,
+   "median_pct": 0.085,
+   "win": 0.512,
+   "t": -0.74,
+   "sign_p": 0.4069,
+   "net_mean_pct": -0.202
+  }
  },
  "WTI_spot_EIA": {
   "period": "1986-01-03..2026-12-01",
@@ -241,7 +349,43 @@
    "sign_p": 0.0012,
    "net_mean_pct": 0.212
   },
-  "long_minus_short_t": -0.92
+  "long_minus_short_t": -0.92,
+  "early_close_pre_holiday_day": {
+   "n": 38,
+   "mean_pct": 0.675,
+   "median_pct": 0.414,
+   "win": 0.658,
+   "t": 2.01,
+   "sign_p": 0.0365,
+   "net_mean_pct": 0.591
+  },
+  "full_session_before_it": {
+   "n": 38,
+   "mean_pct": 0.407,
+   "median_pct": 0.348,
+   "win": 0.579,
+   "t": 0.97,
+   "sign_p": 0.2088,
+   "net_mean_pct": 0.323
+  },
+  "normal_pre_holiday_day": {
+   "n": 322,
+   "mean_pct": 0.347,
+   "median_pct": 0.294,
+   "win": 0.584,
+   "t": 2.41,
+   "sign_p": 0.0015,
+   "net_mean_pct": 0.263
+  },
+  "full_session_before_a_normal_one": {
+   "n": 322,
+   "mean_pct": -0.265,
+   "median_pct": 0.099,
+   "win": 0.509,
+   "t": -1.51,
+   "sign_p": 0.3903,
+   "net_mean_pct": -0.349
+  }
  },
  "BRENT_spot_EIA": {
   "period": "1987-05-21..2026-12-01",
@@ -302,7 +446,43 @@
    "sign_p": 0.2839,
    "net_mean_pct": 0.175
   },
-  "long_minus_short_t": -1.85
+  "long_minus_short_t": -1.85,
+  "early_close_pre_holiday_day": {
+   "n": 39,
+   "mean_pct": 0.552,
+   "median_pct": 0.274,
+   "win": 0.538,
+   "t": 1.92,
+   "sign_p": 0.3746,
+   "net_mean_pct": 0.468
+  },
+  "full_session_before_it": {
+   "n": 39,
+   "mean_pct": 0.104,
+   "median_pct": 0.247,
+   "win": 0.564,
+   "t": 0.28,
+   "sign_p": 0.2612,
+   "net_mean_pct": 0.02
+  },
+  "normal_pre_holiday_day": {
+   "n": 300,
+   "mean_pct": 0.282,
+   "median_pct": 0.262,
+   "win": 0.543,
+   "t": 2.14,
+   "sign_p": 0.0744,
+   "net_mean_pct": 0.198
+  },
+  "full_session_before_a_normal_one": {
+   "n": 300,
+   "mean_pct": -0.012,
+   "median_pct": 0.103,
+   "win": 0.537,
+   "t": -0.07,
+   "sign_p": 0.1126,
+   "net_mean_pct": -0.096
+  }
  },
  "BNO_etf": {
   "period": "2010-06-03..2026-12-02",
@@ -363,6 +543,42 @@
    "sign_p": 0.0025,
    "net_mean_pct": 0.351
   },
-  "long_minus_short_t": 0.55
+  "long_minus_short_t": 0.55,
+  "early_close_pre_holiday_day": {
+   "n": 18,
+   "mean_pct": 0.15,
+   "median_pct": 0.061,
+   "win": 0.5,
+   "t": 0.45,
+   "sign_p": 0.5927,
+   "net_mean_pct": 0.066
+  },
+  "full_session_before_it": {
+   "n": 18,
+   "mean_pct": 0.456,
+   "median_pct": 0.298,
+   "win": 0.5,
+   "t": 0.97,
+   "sign_p": 0.5927,
+   "net_mean_pct": 0.372
+  },
+  "normal_pre_holiday_day": {
+   "n": 130,
+   "mean_pct": 0.426,
+   "median_pct": 0.456,
+   "win": 0.654,
+   "t": 2.81,
+   "sign_p": 0.0003,
+   "net_mean_pct": 0.342
+  },
+  "full_session_before_a_normal_one": {
+   "n": 130,
+   "mean_pct": 0.025,
+   "median_pct": 0.11,
+   "win": 0.538,
+   "t": 0.15,
+   "sign_p": 0.215,
+   "net_mean_pct": -0.059
+  }
  }
 }
