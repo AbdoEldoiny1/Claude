@@ -1,0 +1,21 @@
+{
+ "broker_passes_roll_through_1986_2005": {
+  "ann_return": 0.2275,
+  "sharpe": 0.75
+ },
+ "broker_passes_roll_through_2006_2024": {
+  "ann_return": 0.0706,
+  "sharpe": 0.38
+ },
+ "broker_ignores_roll_gap_1986_2005": {
+  "ann_return": 0.0069,
+  "sharpe": 0.02
+ },
+ "broker_ignores_roll_gap_2006_2024": {
+  "ann_return": 0.035,
+  "sharpe": 0.18
+ },
+ "avg_roll_gap_when_long_pct": -2.14,
+ "roll_gaps_per_year": 12,
+ "yearly_drag_if_ignored_pct": -11.29
+}
