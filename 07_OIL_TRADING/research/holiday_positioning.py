@@ -178,6 +178,30 @@ res["after_holiday_by_spec_shorts"] = dict(
     pre_and_after_fewer_shorts_pct=[pct(d5.ret[~hi5]), pct(d5.after[~hi5])],
     note="lists are [more shorts than usual, fewer shorts than usual] unless named pre/after")
 
+# 6) the same split on the trade actually used now: Exness's own bid/ask, buy 11:00 and sell 14:25 New York on the
+#    pre-holiday day (13:15 on the early closes), 2019-2026 (events from exness_practical.py; added after 1-5)
+exj = os.path.join(os.path.dirname(HERE), "results", "exness_practical.json")
+if os.path.exists(exj):
+    E6 = pd.DataFrame(json.load(open(exj))["5_holiday_trade_on_exness"]["events"])
+    E6.index = pd.to_datetime(E6.pre_holiday_day)
+    E6["z"] = known_at(z3y(share), E6.index)                      # a report counts from the Saturday after it
+    E6["ret"] = E6["P_from_11:00"].astype(float)
+    six = {}
+    for part, x in (("all", E6), ("without_early_closes", E6[~E6.early_close.astype(bool)]),
+                    ("y2019_2022", E6.loc[:"2022"]), ("y2023_2026", E6.loc["2023":])):
+        x = x.dropna(subset=["z", "ret"])
+        hi = x.z > 0
+        six[part] = dict(more_shorts=dict(n=int(hi.sum()), mean_pct=pct(x.ret[hi]), win=round(float((x.ret[hi] > 0).mean()), 2)),
+                         fewer_shorts=dict(n=int((~hi).sum()), mean_pct=pct(x.ret[~hi]), win=round(float((x.ret[~hi] > 0).mean()), 2)))
+    x = E6.dropna(subset=["z", "ret"])
+    six["all"].update(split(x, "z", 0.0, "high"))
+    six["reading"] = ("on Exness's same-day trade the split does not show over 2019-2026: about the same with fewer "
+                      "shorts as with more. It goes the predicted way in 2019-2022 and the other way in 2023-2026; the "
+                      "settlement-to-settlement split of the same years does the same (2019-2022 +0.99% vs +0.03%, "
+                      "2023-2026 +0.51% vs +0.94%, checked on the side). So the reading is no filter now: the trade is "
+                      "taken before every holiday, as before")
+    res["exness_same_day_trade_by_spec_shorts"] = six
+
 os.makedirs(os.path.dirname(os.path.abspath(OUTJ)), exist_ok=True)
 json.dump(res, open(OUTJ, "w"), indent=1)
 for var in TESTS:

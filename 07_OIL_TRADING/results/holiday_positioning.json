@@ -421,5 +421,65 @@
    0.276
   ],
   "note": "lists are [more shorts than usual, fewer shorts than usual] unless named pre/after"
+ },
+ "exness_same_day_trade_by_spec_shorts": {
+  "all": {
+   "more_shorts": {
+    "n": 39,
+    "mean_pct": 0.438,
+    "win": 0.69
+   },
+   "fewer_shorts": {
+    "n": 28,
+    "mean_pct": 0.458,
+    "win": 0.68
+   },
+   "n_predicted": 39,
+   "mean_predicted_pct": 0.438,
+   "t_predicted": 2.65,
+   "n_other": 28,
+   "mean_other_pct": 0.458,
+   "t_other": 2.11,
+   "diff_pct": -0.02,
+   "p_two_sided": 0.9393,
+   "spearman": 0.0
+  },
+  "without_early_closes": {
+   "more_shorts": {
+    "n": 36,
+    "mean_pct": 0.505,
+    "win": 0.72
+   },
+   "fewer_shorts": {
+    "n": 25,
+    "mean_pct": 0.453,
+    "win": 0.64
+   }
+  },
+  "y2019_2022": {
+   "more_shorts": {
+    "n": 12,
+    "mean_pct": 0.613,
+    "win": 0.75
+   },
+   "fewer_shorts": {
+    "n": 17,
+    "mean_pct": 0.359,
+    "win": 0.65
+   }
+  },
+  "y2023_2026": {
+   "more_shorts": {
+    "n": 27,
+    "mean_pct": 0.36,
+    "win": 0.67
+   },
+   "fewer_shorts": {
+    "n": 11,
+    "mean_pct": 0.612,
+    "win": 0.73
+   }
+  },
+  "reading": "on Exness's same-day trade the split does not show over 2019-2026: about the same with fewer shorts as with more. It goes the predicted way in 2019-2022 and the other way in 2023-2026; the settlement-to-settlement split of the same years does the same (2019-2022 +0.99% vs +0.03%, 2023-2026 +0.51% vs +0.94%, checked on the side). So the reading is no filter now: the trade is taken before every holiday, as before"
  }
 }
