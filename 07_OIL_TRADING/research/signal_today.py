@@ -1,4 +1,4 @@
-"""Today's signal for the final oil strategy (carry, long only, sized by volatility).
+"""Today's signal for the final oil strategy (carry, long only, sized by volatility) + the pre-holiday trade.
 
     python3 signal_today.py                 # $31 account, medium risk
     python3 signal_today.py --equity 45 --risk high
@@ -10,16 +10,30 @@ Rule (tested in carry_final.py):
     with oil's current volatility that gives the barrels below.
 The front contract switches to the next one 5 business days before its last trading day,
 roughly when CFD brokers roll.
+
+Pre-holiday trade (holiday_effect.py, calendar_micro.py, holiday_overlay.py):
+  buy just before the 14:30 New York settlement on the session BEFORE the last session before a NYMEX holiday,
+  sell just before the 14:30 settlement of that last session (one night). Same size as the carry position,
+  added on top of it. 40 years: +0.47% per trade before costs, 62% winners, ~10 trades a year.
 """
 import argparse
 import datetime as dt
+import os
+import sys
 import warnings
+from zoneinfo import ZoneInfo
 
 import numpy as np
 import pandas as pd
 import yfinance as yf
 
 warnings.filterwarnings("ignore")
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from calendars import nymex_holidays  # noqa: E402
+NY, CAIRO = ZoneInfo("America/New_York"), ZoneInfo("Africa/Cairo")
+HOL_AR = {"Christmas": "الكريسماس", "NewYear": "رأس السنة", "Birthday of Martin Luther King, Jr.": "مارتن لوثر كينج",
+          "Washington's Birthday": "يوم الرؤساء", "Good Friday": "الجمعة العظيمة", "Memorial Day": "يوم الذكرى",
+          "Juneteenth": "جونتينث", "July4": "4 يوليو", "Labor Day": "عيد العمال", "Thanksgiving Day": "عيد الشكر"}
 MONTHS = "FGHJKMNQUVXZ"
 NAMES_AR = ["يناير", "فبراير", "مارس", "أبريل", "مايو", "يونيو", "يوليو", "أغسطس", "سبتمبر", "أكتوبر", "نوفمبر", "ديسمبر"]
 
@@ -39,6 +53,27 @@ def close(ticker):
         return None, None
     c = d["Close"].iloc[:, 0] if isinstance(d.columns, pd.MultiIndex) else d["Close"]
     return float(c.iloc[-1]), c.index[-1].date()
+
+
+def holiday_trades(today, n=3):
+    """Next pre-holiday trades: (entry date, exit date, holiday name, holiday date), on NYMEX trading days."""
+    hol = nymex_holidays(str(today - dt.timedelta(days=10)), str(today + dt.timedelta(days=400)))
+    tdays = pd.bdate_range(today - dt.timedelta(days=10), today + dt.timedelta(days=400))
+    tdays = tdays[~tdays.isin(hol.index)]
+    out = []
+    for h, name in hol.items():
+        j = tdays.searchsorted(h) - 1
+        if j < 1:
+            continue
+        exit_day, entry_day = tdays[j].date(), tdays[j - 1].date()
+        if exit_day >= today and (h.date() - exit_day).days <= 4 and all(o[1] != exit_day for o in out):
+            out.append((entry_day, exit_day, name, h.date()))
+    return out[:n]
+
+
+def cairo(day, hhmm="14:25"):
+    t = dt.datetime.fromisoformat(f"{day}T{hhmm}").replace(tzinfo=NY)
+    return t.astimezone(CAIRO).strftime("%H:%M")
 
 
 def main():
@@ -85,6 +120,15 @@ def main():
     else:
         print("الإشارة: ⚪ برّه (FLAT). اقفل أي شراء ومتفتحش صفقة.")
     print(f"العقد الأول ({NAMES_AR[m1-1]}) آخر تداول له حوالي {lt1}. قبلها بـ 5 أيام عمل الحساب بيتنقل للعقد اللي بعده.")
+
+    hb = exposure * a.equity / p1
+    print("\n🎯 صفقة ما قبل الإجازة (شراء ليلة واحدة، فوق صفقة الـ carry لو موجودة):")
+    for entry_day, exit_day, name, h in holiday_trades(today):
+        tag = "  ⬅️ النهارده!" if today in (entry_day, exit_day) else ""
+        early = (exit_day.month, exit_day.day) in {(12, 24), (7, 3)}       # early-close sessions: exit sooner
+        out_t = cairo(exit_day, "13:15" if early else "14:25")
+        print(f"  • {HOL_AR.get(name, name)} ({h}): اشتري {entry_day} الساعة {cairo(entry_day)} بتوقيت القاهرة، "
+              f"وبيع {exit_day} الساعة {out_t}{' (السوق بيقفل بدري اليوم ده)' if early else ''}. الحجم {hb:.2f} برميل.{tag}")
 
 
 if __name__ == "__main__":

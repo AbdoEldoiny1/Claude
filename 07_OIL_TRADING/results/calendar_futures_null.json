@@ -1,0 +1,6 @@
+{
+ "period": "1986-01-06..2024-04-05",
+ "n_null": 3000,
+ "null_best_oos_net_t_95pct": 2.59,
+ "null_best_all_abs_t_95pct": 3.07
+}

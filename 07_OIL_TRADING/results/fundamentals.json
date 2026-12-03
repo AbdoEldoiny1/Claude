@@ -1,0 +1,23 @@
+{
+  "weeks": 2132,
+  "first": "1986-01-03",
+  "last": "2026-11-27",
+  "null_max_oos_t": {
+    "p50": 1.17,
+    "p95": 2.11
+  },
+  "combo_selected": [
+    "BASIS_MOM_6m",
+    "DEMAND_DEV",
+    "OI_GROWTH_52w"
+  ],
+  "combo_OOS_2016_2026": {
+    "weeks": 569,
+    "in_market": 0.93,
+    "ann_return": -0.086,
+    "sharpe": -0.34,
+    "t": -1.11,
+    "maxdd": -0.787
+  },
+  "combo_p_null": 0.821
+}

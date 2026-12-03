@@ -1,0 +1,1725 @@
+series,day,holiday,ret_pct
+WTI_futures_rolled_EIA,1986-01-17,"Birthday of Martin Luther King, Jr.",-2.323
+WTI_futures_rolled_EIA,1986-02-14,Washington's Birthday,-2.793
+WTI_futures_rolled_EIA,1986-03-27,Good Friday,-4.825
+WTI_futures_rolled_EIA,1986-05-23,Memorial Day,2.836
+WTI_futures_rolled_EIA,1986-07-02,July4,-3.15
+WTI_futures_rolled_EIA,1986-08-29,Labor Day,0.569
+WTI_futures_rolled_EIA,1986-12-23,Christmas,4.318
+WTI_futures_rolled_EIA,1986-12-31,NewYear,6.091
+WTI_futures_rolled_EIA,1987-01-16,"Birthday of Martin Luther King, Jr.",-0.209
+WTI_futures_rolled_EIA,1987-02-13,Washington's Birthday,-0.723
+WTI_futures_rolled_EIA,1987-04-16,Good Friday,0.92
+WTI_futures_rolled_EIA,1987-05-22,Memorial Day,0.572
+WTI_futures_rolled_EIA,1987-07-02,July4,0.635
+WTI_futures_rolled_EIA,1987-09-04,Labor Day,-0.923
+WTI_futures_rolled_EIA,1987-11-25,Thanksgiving Day,0.054
+WTI_futures_rolled_EIA,1987-12-24,Christmas,-0.721
+WTI_futures_rolled_EIA,1987-12-31,NewYear,-1.125
+WTI_futures_rolled_EIA,1988-01-15,"Birthday of Martin Luther King, Jr.",-1.511
+WTI_futures_rolled_EIA,1988-02-12,Washington's Birthday,-2.218
+WTI_futures_rolled_EIA,1988-03-31,Good Friday,0.0
+WTI_futures_rolled_EIA,1988-05-27,Memorial Day,0.345
+WTI_futures_rolled_EIA,1988-07-01,July4,-1.451
+WTI_futures_rolled_EIA,1988-09-01,Labor Day,-1.244
+WTI_futures_rolled_EIA,1988-12-23,Christmas,0.728
+WTI_futures_rolled_EIA,1988-12-30,NewYear,2.803
+WTI_futures_rolled_EIA,1989-01-13,"Birthday of Martin Luther King, Jr.",1.706
+WTI_futures_rolled_EIA,1989-02-17,Washington's Birthday,1.255
+WTI_futures_rolled_EIA,1989-03-23,Good Friday,0.549
+WTI_futures_rolled_EIA,1989-05-26,Memorial Day,0.205
+WTI_futures_rolled_EIA,1989-06-30,July4,0.049
+WTI_futures_rolled_EIA,1989-09-01,Labor Day,0.106
+WTI_futures_rolled_EIA,1989-11-22,Thanksgiving Day,0.202
+WTI_futures_rolled_EIA,1989-12-22,Christmas,-1.069
+WTI_futures_rolled_EIA,1989-12-29,NewYear,1.488
+WTI_futures_rolled_EIA,1990-01-12,"Birthday of Martin Luther King, Jr.",-0.043
+WTI_futures_rolled_EIA,1990-02-16,Washington's Birthday,-0.045
+WTI_futures_rolled_EIA,1990-04-12,Good Friday,-1.55
+WTI_futures_rolled_EIA,1990-05-25,Memorial Day,-0.168
+WTI_futures_rolled_EIA,1990-07-03,July4,0.478
+WTI_futures_rolled_EIA,1990-08-31,Labor Day,2.055
+WTI_futures_rolled_EIA,1990-11-21,Thanksgiving Day,2.49
+WTI_futures_rolled_EIA,1990-12-21,Christmas,-1.781
+WTI_futures_rolled_EIA,1990-12-31,NewYear,3.156
+WTI_futures_rolled_EIA,1991-01-18,"Birthday of Martin Luther King, Jr.",-10.215
+WTI_futures_rolled_EIA,1991-02-15,Washington's Birthday,-6.452
+WTI_futures_rolled_EIA,1991-03-28,Good Friday,1.133
+WTI_futures_rolled_EIA,1991-05-24,Memorial Day,0.809
+WTI_futures_rolled_EIA,1991-07-03,July4,-0.72
+WTI_futures_rolled_EIA,1991-08-30,Labor Day,1.32
+WTI_futures_rolled_EIA,1991-11-27,Thanksgiving Day,1.57
+WTI_futures_rolled_EIA,1991-12-24,Christmas,1.012
+WTI_futures_rolled_EIA,1991-12-31,NewYear,2.52
+WTI_futures_rolled_EIA,1992-01-16,"Birthday of Martin Luther King, Jr.",0.318
+WTI_futures_rolled_EIA,1992-02-14,Washington's Birthday,-1.118
+WTI_futures_rolled_EIA,1992-04-15,Good Friday,0.05
+WTI_futures_rolled_EIA,1992-05-22,Memorial Day,0.191
+WTI_futures_rolled_EIA,1992-07-02,July4,1.098
+WTI_futures_rolled_EIA,1992-09-04,Labor Day,0.461
+WTI_futures_rolled_EIA,1992-11-25,Thanksgiving Day,0.247
+WTI_futures_rolled_EIA,1992-12-22,Christmas,-0.701
+WTI_futures_rolled_EIA,1992-12-31,NewYear,-0.459
+WTI_futures_rolled_EIA,1993-01-15,"Birthday of Martin Luther King, Jr.",0.909
+WTI_futures_rolled_EIA,1993-02-11,Washington's Birthday,0.396
+WTI_futures_rolled_EIA,1993-04-08,Good Friday,-0.736
+WTI_futures_rolled_EIA,1993-05-28,Memorial Day,-0.199
+WTI_futures_rolled_EIA,1993-07-02,July4,-2.71
+WTI_futures_rolled_EIA,1993-09-03,Labor Day,-1.336
+WTI_futures_rolled_EIA,1993-11-24,Thanksgiving Day,-1.503
+WTI_futures_rolled_EIA,1993-12-22,Christmas,0.408
+WTI_futures_rolled_EIA,1994-01-14,"Birthday of Martin Luther King, Jr.",1.861
+WTI_futures_rolled_EIA,1994-02-18,Washington's Birthday,2.01
+WTI_futures_rolled_EIA,1994-03-31,Good Friday,2.851
+WTI_futures_rolled_EIA,1994-05-27,Memorial Day,1.635
+WTI_futures_rolled_EIA,1994-06-30,July4,2.868
+WTI_futures_rolled_EIA,1994-09-02,Labor Day,-0.228
+WTI_futures_rolled_EIA,1994-11-23,Thanksgiving Day,3.892
+WTI_futures_rolled_EIA,1994-12-23,Christmas,1.521
+WTI_futures_rolled_EIA,1994-12-29,NewYear,0.454
+WTI_futures_rolled_EIA,1995-01-13,"Birthday of Martin Luther King, Jr.",-1.129
+WTI_futures_rolled_EIA,1995-02-17,Washington's Birthday,1.721
+WTI_futures_rolled_EIA,1995-04-13,Good Friday,-2.046
+WTI_futures_rolled_EIA,1995-05-25,Memorial Day,-0.773
+WTI_futures_rolled_EIA,1995-06-30,July4,-0.911
+WTI_futures_rolled_EIA,1995-09-01,Labor Day,1.121
+WTI_futures_rolled_EIA,1995-11-22,Thanksgiving Day,-0.056
+WTI_futures_rolled_EIA,1995-12-21,Christmas,-0.053
+WTI_futures_rolled_EIA,1995-12-29,NewYear,0.981
+WTI_futures_rolled_EIA,1996-02-16,Washington's Birthday,0.63
+WTI_futures_rolled_EIA,1996-04-04,Good Friday,2.155
+WTI_futures_rolled_EIA,1996-05-24,Memorial Day,0.424
+WTI_futures_rolled_EIA,1996-07-02,July4,1.004
+WTI_futures_rolled_EIA,1996-08-30,Labor Day,0.451
+WTI_futures_rolled_EIA,1996-11-27,Thanksgiving Day,0.0
+WTI_futures_rolled_EIA,1996-12-24,Christmas,1.251
+WTI_futures_rolled_EIA,1996-12-31,NewYear,2.776
+WTI_futures_rolled_EIA,1997-01-17,"Birthday of Martin Luther King, Jr.",-0.431
+WTI_futures_rolled_EIA,1997-02-14,Washington's Birthday,1.771
+WTI_futures_rolled_EIA,1997-03-27,Good Friday,0.291
+WTI_futures_rolled_EIA,1997-05-23,Memorial Day,-1.052
+WTI_futures_rolled_EIA,1997-07-03,July4,-3.835
+WTI_futures_rolled_EIA,1997-08-29,Labor Day,0.153
+WTI_futures_rolled_EIA,1997-11-25,Thanksgiving Day,-0.504
+WTI_futures_rolled_EIA,1997-12-24,Christmas,0.109
+WTI_futures_rolled_EIA,1997-12-31,NewYear,0.227
+WTI_futures_rolled_EIA,1998-01-16,"Birthday of Martin Luther King, Jr.",0.0
+WTI_futures_rolled_EIA,1998-04-09,Good Friday,0.064
+WTI_futures_rolled_EIA,1998-05-22,Memorial Day,1.025
+WTI_futures_rolled_EIA,1998-07-02,July4,0.905
+WTI_futures_rolled_EIA,1998-09-04,Labor Day,6.73
+WTI_futures_rolled_EIA,1998-11-25,Thanksgiving Day,-2.145
+WTI_futures_rolled_EIA,1998-12-24,Christmas,0.989
+WTI_futures_rolled_EIA,1998-12-31,NewYear,2.553
+WTI_futures_rolled_EIA,1999-01-15,"Birthday of Martin Luther King, Jr.",-1.625
+WTI_futures_rolled_EIA,1999-02-12,Washington's Birthday,0.253
+WTI_futures_rolled_EIA,1999-04-01,Good Friday,-0.952
+WTI_futures_rolled_EIA,1999-05-28,Memorial Day,-1.922
+WTI_futures_rolled_EIA,1999-07-02,July4,1.547
+WTI_futures_rolled_EIA,1999-09-03,Labor Day,2.373
+WTI_futures_rolled_EIA,1999-11-24,Thanksgiving Day,1.626
+WTI_futures_rolled_EIA,1999-12-23,Christmas,1.451
+WTI_futures_rolled_EIA,2000-01-14,"Birthday of Martin Luther King, Jr.",4.983
+WTI_futures_rolled_EIA,2000-02-18,Washington's Birthday,0.17
+WTI_futures_rolled_EIA,2000-04-19,Good Friday,4.749
+WTI_futures_rolled_EIA,2000-05-26,Memorial Day,-1.672
+WTI_futures_rolled_EIA,2000-09-01,Labor Day,0.785
+WTI_futures_rolled_EIA,2000-11-22,Thanksgiving Day,0.683
+WTI_futures_rolled_EIA,2000-12-22,Christmas,0.77
+WTI_futures_rolled_EIA,2000-12-29,NewYear,0.601
+WTI_futures_rolled_EIA,2001-01-12,"Birthday of Martin Luther King, Jr.",2.176
+WTI_futures_rolled_EIA,2001-02-16,Washington's Birthday,1.25
+WTI_futures_rolled_EIA,2001-04-10,Good Friday,4.399
+WTI_futures_rolled_EIA,2001-05-25,Memorial Day,-4.057
+WTI_futures_rolled_EIA,2001-07-03,July4,-2.743
+WTI_futures_rolled_EIA,2001-08-31,Labor Day,2.448
+WTI_futures_rolled_EIA,2001-11-21,Thanksgiving Day,-0.992
+WTI_futures_rolled_EIA,2001-12-31,NewYear,-2.793
+WTI_futures_rolled_EIA,2002-01-18,"Birthday of Martin Luther King, Jr.",0.167
+WTI_futures_rolled_EIA,2002-02-15,Washington's Birthday,-0.093
+WTI_futures_rolled_EIA,2002-03-28,Good Friday,3.746
+WTI_futures_rolled_EIA,2002-05-23,Memorial Day,-0.834
+WTI_futures_rolled_EIA,2002-07-03,July4,-0.037
+WTI_futures_rolled_EIA,2002-08-30,Labor Day,0.207
+WTI_futures_rolled_EIA,2002-11-27,Thanksgiving Day,1.856
+WTI_futures_rolled_EIA,2002-12-24,Christmas,0.693
+WTI_futures_rolled_EIA,2002-12-31,NewYear,-0.542
+WTI_futures_rolled_EIA,2003-01-17,"Birthday of Martin Luther King, Jr.",0.743
+WTI_futures_rolled_EIA,2003-02-14,Washington's Birthday,1.21
+WTI_futures_rolled_EIA,2003-04-17,Good Friday,4.695
+WTI_futures_rolled_EIA,2003-05-23,Memorial Day,0.448
+WTI_futures_rolled_EIA,2003-07-03,July4,0.896
+WTI_futures_rolled_EIA,2003-08-29,Labor Day,0.222
+WTI_futures_rolled_EIA,2003-11-26,Thanksgiving Day,2.15
+WTI_futures_rolled_EIA,2003-12-24,Christmas,2.848
+WTI_futures_rolled_EIA,2003-12-31,NewYear,-0.823
+WTI_futures_rolled_EIA,2004-01-16,"Birthday of Martin Luther King, Jr.",4.874
+WTI_futures_rolled_EIA,2004-02-13,Washington's Birthday,1.707
+WTI_futures_rolled_EIA,2004-04-08,Good Friday,2.739
+WTI_futures_rolled_EIA,2004-05-28,Memorial Day,1.116
+WTI_futures_rolled_EIA,2004-07-02,July4,-0.903
+WTI_futures_rolled_EIA,2004-09-02,Labor Day,0.136
+WTI_futures_rolled_EIA,2004-11-24,Thanksgiving Day,1.022
+WTI_futures_rolled_EIA,2004-12-23,Christmas,-0.136
+WTI_futures_rolled_EIA,2005-01-14,"Birthday of Martin Luther King, Jr.",0.708
+WTI_futures_rolled_EIA,2005-02-18,Washington's Birthday,1.704
+WTI_futures_rolled_EIA,2005-03-24,Good Friday,0.183
+WTI_futures_rolled_EIA,2005-05-27,Memorial Day,1.707
+WTI_futures_rolled_EIA,2005-07-01,July4,3.982
+WTI_futures_rolled_EIA,2005-09-02,Labor Day,-2.735
+WTI_futures_rolled_EIA,2005-11-23,Thanksgiving Day,-0.221
+WTI_futures_rolled_EIA,2005-12-23,Christmas,0.257
+WTI_futures_rolled_EIA,2005-12-30,NewYear,1.194
+WTI_futures_rolled_EIA,2006-01-13,"Birthday of Martin Luther King, Jr.",-0.031
+WTI_futures_rolled_EIA,2006-02-17,Washington's Birthday,-0.416
+WTI_futures_rolled_EIA,2006-04-12,Good Friday,-0.175
+WTI_futures_rolled_EIA,2006-05-26,Memorial Day,2.161
+WTI_futures_rolled_EIA,2006-09-01,Labor Day,-1.523
+WTI_futures_rolled_EIA,2006-11-22,Thanksgiving Day,-1.546
+WTI_futures_rolled_EIA,2006-12-22,Christmas,-0.399
+WTI_futures_rolled_EIA,2006-12-29,NewYear,0.859
+WTI_futures_rolled_EIA,2007-01-12,"Birthday of Martin Luther King, Jr.",2.14
+WTI_futures_rolled_EIA,2007-02-16,Washington's Birthday,2.414
+WTI_futures_rolled_EIA,2007-04-05,Good Friday,-0.155
+WTI_futures_rolled_EIA,2007-05-25,Memorial Day,1.589
+WTI_futures_rolled_EIA,2007-07-03,July4,0.45
+WTI_futures_rolled_EIA,2007-08-31,Labor Day,0.927
+WTI_futures_rolled_EIA,2007-11-21,Thanksgiving Day,0.413
+WTI_futures_rolled_EIA,2007-12-24,Christmas,0.879
+WTI_futures_rolled_EIA,2007-12-31,NewYear,-0.021
+WTI_futures_rolled_EIA,2008-01-18,"Birthday of Martin Luther King, Jr.",0.488
+WTI_futures_rolled_EIA,2008-02-15,Washington's Birthday,0.042
+WTI_futures_rolled_EIA,2008-03-20,Good Friday,-0.683
+WTI_futures_rolled_EIA,2008-05-23,Memorial Day,1.055
+WTI_futures_rolled_EIA,2008-07-03,July4,1.198
+WTI_futures_rolled_EIA,2008-08-29,Labor Day,-0.112
+WTI_futures_rolled_EIA,2008-11-26,Thanksgiving Day,7.229
+WTI_futures_rolled_EIA,2008-12-24,Christmas,-9.312
+WTI_futures_rolled_EIA,2008-12-31,NewYear,14.271
+WTI_futures_rolled_EIA,2009-01-16,"Birthday of Martin Luther King, Jr.",3.136
+WTI_futures_rolled_EIA,2009-02-13,Washington's Birthday,10.388
+WTI_futures_rolled_EIA,2009-04-09,Good Friday,5.792
+WTI_futures_rolled_EIA,2009-05-22,Memorial Day,1.016
+WTI_futures_rolled_EIA,2009-07-02,July4,-3.722
+WTI_futures_rolled_EIA,2009-09-04,Labor Day,0.088
+WTI_futures_rolled_EIA,2009-11-25,Thanksgiving Day,0.998
+WTI_futures_rolled_EIA,2009-12-24,Christmas,1.8
+WTI_futures_rolled_EIA,2009-12-31,NewYear,0.101
+WTI_futures_rolled_EIA,2010-01-15,"Birthday of Martin Luther King, Jr.",-1.751
+WTI_futures_rolled_EIA,2010-02-12,Washington's Birthday,-1.528
+WTI_futures_rolled_EIA,2010-04-01,Good Friday,1.325
+WTI_futures_rolled_EIA,2010-05-28,Memorial Day,-0.778
+WTI_futures_rolled_EIA,2010-07-02,July4,-1.11
+WTI_futures_rolled_EIA,2010-09-03,Labor Day,-0.56
+WTI_futures_rolled_EIA,2010-11-24,Thanksgiving Day,3.212
+WTI_futures_rolled_EIA,2010-12-23,Christmas,1.138
+WTI_futures_rolled_EIA,2011-01-14,"Birthday of Martin Luther King, Jr.",0.153
+WTI_futures_rolled_EIA,2011-02-18,Washington's Birthday,-0.185
+WTI_futures_rolled_EIA,2011-04-21,Good Friday,0.754
+WTI_futures_rolled_EIA,2011-05-27,Memorial Day,0.359
+WTI_futures_rolled_EIA,2011-07-01,July4,-0.503
+WTI_futures_rolled_EIA,2011-09-02,Labor Day,-2.789
+WTI_futures_rolled_EIA,2011-11-23,Thanksgiving Day,-1.877
+WTI_futures_rolled_EIA,2011-12-23,Christmas,0.151
+WTI_futures_rolled_EIA,2011-12-30,NewYear,-0.823
+WTI_futures_rolled_EIA,2012-01-13,"Birthday of Martin Luther King, Jr.",-0.404
+WTI_futures_rolled_EIA,2012-02-17,Washington's Birthday,0.909
+WTI_futures_rolled_EIA,2012-04-05,Good Friday,1.813
+WTI_futures_rolled_EIA,2012-05-25,Memorial Day,0.221
+WTI_futures_rolled_EIA,2012-07-03,July4,4.669
+WTI_futures_rolled_EIA,2012-08-31,Labor Day,1.955
+WTI_futures_rolled_EIA,2012-11-21,Thanksgiving Day,0.034
+WTI_futures_rolled_EIA,2012-12-24,Christmas,-0.056
+WTI_futures_rolled_EIA,2012-12-31,NewYear,1.123
+WTI_futures_rolled_EIA,2013-01-18,"Birthday of Martin Luther King, Jr.",0.073
+WTI_futures_rolled_EIA,2013-02-15,Washington's Birthday,-1.49
+WTI_futures_rolled_EIA,2013-03-28,Good Friday,0.673
+WTI_futures_rolled_EIA,2013-05-24,Memorial Day,-0.106
+WTI_futures_rolled_EIA,2013-07-03,July4,1.647
+WTI_futures_rolled_EIA,2013-08-30,Labor Day,-1.057
+WTI_futures_rolled_EIA,2013-11-27,Thanksgiving Day,-1.473
+WTI_futures_rolled_EIA,2013-12-24,Christmas,0.313
+WTI_futures_rolled_EIA,2013-12-31,NewYear,-0.876
+WTI_futures_rolled_EIA,2014-01-17,"Birthday of Martin Luther King, Jr.",0.436
+WTI_futures_rolled_EIA,2014-02-14,Washington's Birthday,-0.05
+WTI_futures_rolled_EIA,2014-04-17,Good Friday,0.52
+WTI_futures_rolled_EIA,2014-05-23,Memorial Day,0.588
+WTI_futures_rolled_EIA,2014-07-03,July4,-0.402
+WTI_futures_rolled_EIA,2014-08-29,Labor Day,1.491
+WTI_futures_rolled_EIA,2014-11-26,Thanksgiving Day,-0.54
+WTI_futures_rolled_EIA,2014-12-24,Christmas,-2.241
+WTI_futures_rolled_EIA,2014-12-31,NewYear,-1.571
+WTI_futures_rolled_EIA,2015-01-16,"Birthday of Martin Luther King, Jr.",4.194
+WTI_futures_rolled_EIA,2015-02-13,Washington's Birthday,3.066
+WTI_futures_rolled_EIA,2015-04-02,Good Friday,-1.897
+WTI_futures_rolled_EIA,2015-05-22,Memorial Day,-1.647
+WTI_futures_rolled_EIA,2015-07-02,July4,-0.053
+WTI_futures_rolled_EIA,2015-09-04,Labor Day,-1.497
+WTI_futures_rolled_EIA,2015-11-25,Thanksgiving Day,0.397
+WTI_futures_rolled_EIA,2015-12-24,Christmas,1.6
+WTI_futures_rolled_EIA,2015-12-31,NewYear,1.202
+WTI_futures_rolled_EIA,2016-01-15,"Birthday of Martin Luther King, Jr.",-5.705
+WTI_futures_rolled_EIA,2016-02-12,Washington's Birthday,12.324
+WTI_futures_rolled_EIA,2016-03-24,Good Friday,-0.829
+WTI_futures_rolled_EIA,2016-05-27,Memorial Day,-0.303
+WTI_futures_rolled_EIA,2016-07-01,July4,1.366
+WTI_futures_rolled_EIA,2016-09-02,Labor Day,2.966
+WTI_futures_rolled_EIA,2016-11-23,Thanksgiving Day,-0.146
+WTI_futures_rolled_EIA,2016-12-23,Christmas,0.132
+WTI_futures_rolled_EIA,2016-12-30,NewYear,-0.093
+WTI_futures_rolled_EIA,2017-01-13,"Birthday of Martin Luther King, Jr.",-1.207
+WTI_futures_rolled_EIA,2017-02-17,Washington's Birthday,0.075
+WTI_futures_rolled_EIA,2017-04-13,Good Friday,0.132
+WTI_futures_rolled_EIA,2017-05-26,Memorial Day,1.84
+WTI_futures_rolled_EIA,2017-07-03,July4,2.237
+WTI_futures_rolled_EIA,2017-09-01,Labor Day,0.127
+WTI_futures_rolled_EIA,2017-11-22,Thanksgiving Day,2.094
+WTI_futures_rolled_EIA,2017-12-22,Christmas,0.188
+WTI_futures_rolled_EIA,2017-12-29,NewYear,0.969
+WTI_futures_rolled_EIA,2018-01-12,"Birthday of Martin Luther King, Jr.",0.784
+WTI_futures_rolled_EIA,2018-02-16,Washington's Birthday,0.554
+WTI_futures_rolled_EIA,2018-03-29,Good Friday,0.87
+WTI_futures_rolled_EIA,2018-05-25,Memorial Day,-4.002
+WTI_futures_rolled_EIA,2018-07-03,July4,0.27
+WTI_futures_rolled_EIA,2018-08-31,Labor Day,-0.641
+WTI_futures_rolled_EIA,2018-11-21,Thanksgiving Day,2.246
+WTI_futures_rolled_EIA,2018-12-24,Christmas,-6.712
+WTI_futures_rolled_EIA,2018-12-31,NewYear,0.176
+WTI_futures_rolled_EIA,2019-01-18,"Birthday of Martin Luther King, Jr.",3.322
+WTI_futures_rolled_EIA,2019-02-15,Washington's Birthday,2.169
+WTI_futures_rolled_EIA,2019-04-18,Good Friday,0.376
+WTI_futures_rolled_EIA,2019-05-24,Memorial Day,1.243
+WTI_futures_rolled_EIA,2019-07-03,July4,1.938
+WTI_futures_rolled_EIA,2019-08-30,Labor Day,-2.839
+WTI_futures_rolled_EIA,2019-11-27,Thanksgiving Day,-0.514
+WTI_futures_rolled_EIA,2019-12-24,Christmas,0.975
+WTI_futures_rolled_EIA,2019-12-31,NewYear,-1.005
+WTI_futures_rolled_EIA,2020-01-17,"Birthday of Martin Luther King, Jr.",0.034
+WTI_futures_rolled_EIA,2020-02-14,Washington's Birthday,1.225
+WTI_futures_rolled_EIA,2020-07-02,July4,2.084
+WTI_futures_rolled_EIA,2020-09-04,Labor Day,-3.868
+WTI_futures_rolled_EIA,2020-11-25,Thanksgiving Day,1.781
+WTI_futures_rolled_EIA,2020-12-24,Christmas,0.229
+WTI_futures_rolled_EIA,2020-12-31,NewYear,0.248
+WTI_futures_rolled_EIA,2021-01-15,"Birthday of Martin Luther King, Jr.",-2.259
+WTI_futures_rolled_EIA,2021-02-12,Washington's Birthday,2.112
+WTI_futures_rolled_EIA,2021-04-01,Good Friday,3.871
+WTI_futures_rolled_EIA,2021-05-28,Memorial Day,-0.793
+WTI_futures_rolled_EIA,2021-07-02,July4,-0.093
+WTI_futures_rolled_EIA,2021-09-03,Labor Day,-1.0
+WTI_futures_rolled_EIA,2021-11-24,Thanksgiving Day,-0.14
+WTI_futures_rolled_EIA,2021-12-23,Christmas,1.416
+WTI_futures_rolled_EIA,2022-01-14,"Birthday of Martin Luther King, Jr.",2.07
+WTI_futures_rolled_EIA,2022-02-18,Washington's Birthday,-0.752
+WTI_futures_rolled_EIA,2022-04-14,Good Friday,2.59
+WTI_futures_rolled_EIA,2022-05-27,Memorial Day,0.859
+WTI_futures_rolled_EIA,2022-06-17,Juneteenth,-4.937
+WTI_futures_rolled_EIA,2022-07-01,July4,2.525
+WTI_futures_rolled_EIA,2022-09-02,Labor Day,0.3
+WTI_futures_rolled_EIA,2022-11-23,Thanksgiving Day,-3.718
+WTI_futures_rolled_EIA,2022-12-23,Christmas,2.671
+WTI_futures_rolled_EIA,2022-12-30,NewYear,2.372
+WTI_futures_rolled_EIA,2023-01-13,"Birthday of Martin Luther King, Jr.",1.875
+WTI_futures_rolled_EIA,2023-02-17,Washington's Birthday,-2.739
+WTI_futures_rolled_EIA,2023-04-06,Good Friday,0.112
+WTI_futures_rolled_EIA,2023-05-26,Memorial Day,1.169
+WTI_futures_rolled_EIA,2023-06-16,Juneteenth,1.643
+WTI_futures_rolled_EIA,2023-07-03,July4,-1.203
+WTI_futures_rolled_EIA,2023-09-01,Labor Day,2.296
+WTI_futures_rolled_EIA,2023-11-22,Thanksgiving Day,-0.862
+WTI_futures_rolled_EIA,2023-12-22,Christmas,-0.447
+WTI_futures_rolled_EIA,2023-12-29,NewYear,-0.167
+WTI_futures_rolled_EIA,2024-01-12,"Birthday of Martin Luther King, Jr.",0.916
+WTI_futures_rolled_EIA,2024-02-16,Washington's Birthday,1.487
+WTI_futures_rolled_EIA,2024-03-28,Good Friday,2.237
+WTI_tradable_splice,1986-01-17,"Birthday of Martin Luther King, Jr.",-2.323
+WTI_tradable_splice,1986-02-14,Washington's Birthday,-2.793
+WTI_tradable_splice,1986-03-27,Good Friday,-4.825
+WTI_tradable_splice,1986-05-23,Memorial Day,2.836
+WTI_tradable_splice,1986-07-02,July4,-3.15
+WTI_tradable_splice,1986-08-29,Labor Day,0.569
+WTI_tradable_splice,1986-12-23,Christmas,4.318
+WTI_tradable_splice,1986-12-31,NewYear,6.091
+WTI_tradable_splice,1987-01-16,"Birthday of Martin Luther King, Jr.",-0.209
+WTI_tradable_splice,1987-02-13,Washington's Birthday,-0.723
+WTI_tradable_splice,1987-04-16,Good Friday,0.92
+WTI_tradable_splice,1987-05-22,Memorial Day,0.572
+WTI_tradable_splice,1987-07-02,July4,0.635
+WTI_tradable_splice,1987-09-04,Labor Day,-0.923
+WTI_tradable_splice,1987-11-25,Thanksgiving Day,0.054
+WTI_tradable_splice,1987-12-24,Christmas,-0.721
+WTI_tradable_splice,1987-12-31,NewYear,-1.125
+WTI_tradable_splice,1988-01-15,"Birthday of Martin Luther King, Jr.",-1.511
+WTI_tradable_splice,1988-02-12,Washington's Birthday,-2.218
+WTI_tradable_splice,1988-03-31,Good Friday,0.0
+WTI_tradable_splice,1988-05-27,Memorial Day,0.345
+WTI_tradable_splice,1988-07-01,July4,-1.451
+WTI_tradable_splice,1988-09-01,Labor Day,-1.244
+WTI_tradable_splice,1988-12-23,Christmas,0.728
+WTI_tradable_splice,1988-12-30,NewYear,2.803
+WTI_tradable_splice,1989-01-13,"Birthday of Martin Luther King, Jr.",1.706
+WTI_tradable_splice,1989-02-17,Washington's Birthday,1.255
+WTI_tradable_splice,1989-03-23,Good Friday,0.549
+WTI_tradable_splice,1989-05-26,Memorial Day,0.205
+WTI_tradable_splice,1989-06-30,July4,0.049
+WTI_tradable_splice,1989-09-01,Labor Day,0.106
+WTI_tradable_splice,1989-11-22,Thanksgiving Day,0.202
+WTI_tradable_splice,1989-12-22,Christmas,-1.069
+WTI_tradable_splice,1989-12-29,NewYear,1.488
+WTI_tradable_splice,1990-01-12,"Birthday of Martin Luther King, Jr.",-0.043
+WTI_tradable_splice,1990-02-16,Washington's Birthday,-0.045
+WTI_tradable_splice,1990-04-12,Good Friday,-1.55
+WTI_tradable_splice,1990-05-25,Memorial Day,-0.168
+WTI_tradable_splice,1990-07-03,July4,0.478
+WTI_tradable_splice,1990-08-31,Labor Day,2.055
+WTI_tradable_splice,1990-11-21,Thanksgiving Day,2.49
+WTI_tradable_splice,1990-12-21,Christmas,-1.781
+WTI_tradable_splice,1990-12-31,NewYear,3.156
+WTI_tradable_splice,1991-01-18,"Birthday of Martin Luther King, Jr.",-10.215
+WTI_tradable_splice,1991-02-15,Washington's Birthday,-6.452
+WTI_tradable_splice,1991-03-28,Good Friday,1.133
+WTI_tradable_splice,1991-05-24,Memorial Day,0.809
+WTI_tradable_splice,1991-07-03,July4,-0.72
+WTI_tradable_splice,1991-08-30,Labor Day,1.32
+WTI_tradable_splice,1991-11-27,Thanksgiving Day,1.57
+WTI_tradable_splice,1991-12-24,Christmas,1.012
+WTI_tradable_splice,1991-12-31,NewYear,2.52
+WTI_tradable_splice,1992-01-16,"Birthday of Martin Luther King, Jr.",0.318
+WTI_tradable_splice,1992-02-14,Washington's Birthday,-1.118
+WTI_tradable_splice,1992-04-15,Good Friday,0.05
+WTI_tradable_splice,1992-05-22,Memorial Day,0.191
+WTI_tradable_splice,1992-07-02,July4,1.098
+WTI_tradable_splice,1992-09-04,Labor Day,0.461
+WTI_tradable_splice,1992-11-25,Thanksgiving Day,0.247
+WTI_tradable_splice,1992-12-22,Christmas,-0.701
+WTI_tradable_splice,1992-12-31,NewYear,-0.459
+WTI_tradable_splice,1993-01-15,"Birthday of Martin Luther King, Jr.",0.909
+WTI_tradable_splice,1993-02-11,Washington's Birthday,0.396
+WTI_tradable_splice,1993-04-08,Good Friday,-0.736
+WTI_tradable_splice,1993-05-28,Memorial Day,-0.199
+WTI_tradable_splice,1993-07-02,July4,-2.71
+WTI_tradable_splice,1993-09-03,Labor Day,-1.336
+WTI_tradable_splice,1993-11-24,Thanksgiving Day,-1.503
+WTI_tradable_splice,1993-12-22,Christmas,0.408
+WTI_tradable_splice,1994-01-14,"Birthday of Martin Luther King, Jr.",1.861
+WTI_tradable_splice,1994-02-18,Washington's Birthday,2.01
+WTI_tradable_splice,1994-03-31,Good Friday,2.851
+WTI_tradable_splice,1994-05-27,Memorial Day,1.635
+WTI_tradable_splice,1994-06-30,July4,2.868
+WTI_tradable_splice,1994-09-02,Labor Day,-0.228
+WTI_tradable_splice,1994-11-23,Thanksgiving Day,3.892
+WTI_tradable_splice,1994-12-23,Christmas,1.521
+WTI_tradable_splice,1994-12-29,NewYear,0.454
+WTI_tradable_splice,1995-01-13,"Birthday of Martin Luther King, Jr.",-1.129
+WTI_tradable_splice,1995-02-17,Washington's Birthday,1.721
+WTI_tradable_splice,1995-04-13,Good Friday,-2.046
+WTI_tradable_splice,1995-05-25,Memorial Day,-0.773
+WTI_tradable_splice,1995-06-30,July4,-0.911
+WTI_tradable_splice,1995-09-01,Labor Day,1.121
+WTI_tradable_splice,1995-11-22,Thanksgiving Day,-0.056
+WTI_tradable_splice,1995-12-21,Christmas,-0.053
+WTI_tradable_splice,1995-12-29,NewYear,0.981
+WTI_tradable_splice,1996-02-16,Washington's Birthday,0.63
+WTI_tradable_splice,1996-04-04,Good Friday,2.155
+WTI_tradable_splice,1996-05-24,Memorial Day,0.424
+WTI_tradable_splice,1996-07-02,July4,1.004
+WTI_tradable_splice,1996-08-30,Labor Day,0.451
+WTI_tradable_splice,1996-11-27,Thanksgiving Day,0.0
+WTI_tradable_splice,1996-12-24,Christmas,1.251
+WTI_tradable_splice,1996-12-31,NewYear,2.776
+WTI_tradable_splice,1997-01-17,"Birthday of Martin Luther King, Jr.",-0.431
+WTI_tradable_splice,1997-02-14,Washington's Birthday,1.771
+WTI_tradable_splice,1997-03-27,Good Friday,0.291
+WTI_tradable_splice,1997-05-23,Memorial Day,-1.052
+WTI_tradable_splice,1997-07-03,July4,-3.835
+WTI_tradable_splice,1997-08-29,Labor Day,0.153
+WTI_tradable_splice,1997-11-25,Thanksgiving Day,-0.504
+WTI_tradable_splice,1997-12-24,Christmas,0.109
+WTI_tradable_splice,1997-12-31,NewYear,0.227
+WTI_tradable_splice,1998-01-16,"Birthday of Martin Luther King, Jr.",0.0
+WTI_tradable_splice,1998-04-09,Good Friday,0.064
+WTI_tradable_splice,1998-05-22,Memorial Day,1.025
+WTI_tradable_splice,1998-07-02,July4,0.905
+WTI_tradable_splice,1998-09-04,Labor Day,6.73
+WTI_tradable_splice,1998-11-25,Thanksgiving Day,-2.145
+WTI_tradable_splice,1998-12-24,Christmas,0.989
+WTI_tradable_splice,1998-12-31,NewYear,2.553
+WTI_tradable_splice,1999-01-15,"Birthday of Martin Luther King, Jr.",-1.625
+WTI_tradable_splice,1999-02-12,Washington's Birthday,0.253
+WTI_tradable_splice,1999-04-01,Good Friday,-0.952
+WTI_tradable_splice,1999-05-28,Memorial Day,-1.922
+WTI_tradable_splice,1999-07-02,July4,1.547
+WTI_tradable_splice,1999-09-03,Labor Day,2.373
+WTI_tradable_splice,1999-11-24,Thanksgiving Day,1.626
+WTI_tradable_splice,1999-12-23,Christmas,1.451
+WTI_tradable_splice,2000-01-14,"Birthday of Martin Luther King, Jr.",4.983
+WTI_tradable_splice,2000-02-18,Washington's Birthday,0.17
+WTI_tradable_splice,2000-04-19,Good Friday,4.749
+WTI_tradable_splice,2000-05-26,Memorial Day,-1.672
+WTI_tradable_splice,2000-09-01,Labor Day,0.785
+WTI_tradable_splice,2000-11-22,Thanksgiving Day,0.683
+WTI_tradable_splice,2000-12-22,Christmas,0.77
+WTI_tradable_splice,2000-12-29,NewYear,0.601
+WTI_tradable_splice,2001-01-12,"Birthday of Martin Luther King, Jr.",2.176
+WTI_tradable_splice,2001-02-16,Washington's Birthday,1.25
+WTI_tradable_splice,2001-04-10,Good Friday,4.399
+WTI_tradable_splice,2001-05-25,Memorial Day,-4.057
+WTI_tradable_splice,2001-07-03,July4,-2.743
+WTI_tradable_splice,2001-08-31,Labor Day,2.448
+WTI_tradable_splice,2001-11-21,Thanksgiving Day,-0.992
+WTI_tradable_splice,2001-12-31,NewYear,-2.793
+WTI_tradable_splice,2002-01-18,"Birthday of Martin Luther King, Jr.",0.167
+WTI_tradable_splice,2002-02-15,Washington's Birthday,-0.093
+WTI_tradable_splice,2002-03-28,Good Friday,3.746
+WTI_tradable_splice,2002-05-23,Memorial Day,-0.834
+WTI_tradable_splice,2002-07-03,July4,-0.037
+WTI_tradable_splice,2002-08-30,Labor Day,0.207
+WTI_tradable_splice,2002-11-27,Thanksgiving Day,1.856
+WTI_tradable_splice,2002-12-24,Christmas,0.693
+WTI_tradable_splice,2002-12-31,NewYear,-0.542
+WTI_tradable_splice,2003-01-17,"Birthday of Martin Luther King, Jr.",0.743
+WTI_tradable_splice,2003-02-14,Washington's Birthday,1.21
+WTI_tradable_splice,2003-04-17,Good Friday,4.695
+WTI_tradable_splice,2003-05-23,Memorial Day,0.448
+WTI_tradable_splice,2003-07-03,July4,0.896
+WTI_tradable_splice,2003-08-29,Labor Day,0.222
+WTI_tradable_splice,2003-11-26,Thanksgiving Day,2.15
+WTI_tradable_splice,2003-12-24,Christmas,2.848
+WTI_tradable_splice,2003-12-31,NewYear,-0.823
+WTI_tradable_splice,2004-01-16,"Birthday of Martin Luther King, Jr.",4.874
+WTI_tradable_splice,2004-02-13,Washington's Birthday,1.707
+WTI_tradable_splice,2004-04-08,Good Friday,2.739
+WTI_tradable_splice,2004-05-28,Memorial Day,1.116
+WTI_tradable_splice,2004-07-02,July4,-0.903
+WTI_tradable_splice,2004-09-02,Labor Day,0.136
+WTI_tradable_splice,2004-11-24,Thanksgiving Day,1.022
+WTI_tradable_splice,2004-12-23,Christmas,-0.136
+WTI_tradable_splice,2005-01-14,"Birthday of Martin Luther King, Jr.",0.708
+WTI_tradable_splice,2005-02-18,Washington's Birthday,1.704
+WTI_tradable_splice,2005-03-24,Good Friday,0.183
+WTI_tradable_splice,2005-05-27,Memorial Day,1.707
+WTI_tradable_splice,2005-07-01,July4,3.982
+WTI_tradable_splice,2005-09-02,Labor Day,-2.735
+WTI_tradable_splice,2005-11-23,Thanksgiving Day,-0.221
+WTI_tradable_splice,2005-12-23,Christmas,0.257
+WTI_tradable_splice,2005-12-30,NewYear,1.194
+WTI_tradable_splice,2006-01-13,"Birthday of Martin Luther King, Jr.",-0.031
+WTI_tradable_splice,2006-02-17,Washington's Birthday,-0.416
+WTI_tradable_splice,2006-04-12,Good Friday,-0.175
+WTI_tradable_splice,2006-05-26,Memorial Day,2.161
+WTI_tradable_splice,2006-09-01,Labor Day,-1.523
+WTI_tradable_splice,2006-11-22,Thanksgiving Day,-1.546
+WTI_tradable_splice,2006-12-22,Christmas,-0.399
+WTI_tradable_splice,2006-12-29,NewYear,0.859
+WTI_tradable_splice,2007-01-12,"Birthday of Martin Luther King, Jr.",2.14
+WTI_tradable_splice,2007-02-16,Washington's Birthday,2.414
+WTI_tradable_splice,2007-04-05,Good Friday,-0.155
+WTI_tradable_splice,2007-05-25,Memorial Day,1.589
+WTI_tradable_splice,2007-07-03,July4,0.45
+WTI_tradable_splice,2007-08-31,Labor Day,0.927
+WTI_tradable_splice,2007-11-21,Thanksgiving Day,0.413
+WTI_tradable_splice,2007-12-24,Christmas,0.879
+WTI_tradable_splice,2007-12-31,NewYear,-0.021
+WTI_tradable_splice,2008-01-18,"Birthday of Martin Luther King, Jr.",0.488
+WTI_tradable_splice,2008-02-15,Washington's Birthday,0.042
+WTI_tradable_splice,2008-03-20,Good Friday,-0.683
+WTI_tradable_splice,2008-05-23,Memorial Day,1.055
+WTI_tradable_splice,2008-07-03,July4,1.198
+WTI_tradable_splice,2008-08-29,Labor Day,-0.112
+WTI_tradable_splice,2008-11-26,Thanksgiving Day,7.229
+WTI_tradable_splice,2008-12-24,Christmas,-9.312
+WTI_tradable_splice,2008-12-31,NewYear,14.271
+WTI_tradable_splice,2009-01-16,"Birthday of Martin Luther King, Jr.",3.136
+WTI_tradable_splice,2009-02-13,Washington's Birthday,10.388
+WTI_tradable_splice,2009-04-09,Good Friday,5.792
+WTI_tradable_splice,2009-05-22,Memorial Day,1.016
+WTI_tradable_splice,2009-07-02,July4,-3.722
+WTI_tradable_splice,2009-09-04,Labor Day,0.088
+WTI_tradable_splice,2009-11-25,Thanksgiving Day,0.998
+WTI_tradable_splice,2009-12-24,Christmas,1.8
+WTI_tradable_splice,2009-12-31,NewYear,0.101
+WTI_tradable_splice,2010-01-15,"Birthday of Martin Luther King, Jr.",-1.751
+WTI_tradable_splice,2010-02-12,Washington's Birthday,-1.528
+WTI_tradable_splice,2010-04-01,Good Friday,1.325
+WTI_tradable_splice,2010-05-28,Memorial Day,-0.778
+WTI_tradable_splice,2010-07-02,July4,-1.11
+WTI_tradable_splice,2010-09-03,Labor Day,-0.56
+WTI_tradable_splice,2010-11-24,Thanksgiving Day,3.212
+WTI_tradable_splice,2010-12-23,Christmas,1.138
+WTI_tradable_splice,2011-01-14,"Birthday of Martin Luther King, Jr.",0.153
+WTI_tradable_splice,2011-02-18,Washington's Birthday,-0.185
+WTI_tradable_splice,2011-04-21,Good Friday,0.754
+WTI_tradable_splice,2011-05-27,Memorial Day,0.359
+WTI_tradable_splice,2011-07-01,July4,-0.503
+WTI_tradable_splice,2011-09-02,Labor Day,-2.789
+WTI_tradable_splice,2011-11-23,Thanksgiving Day,-1.877
+WTI_tradable_splice,2011-12-23,Christmas,0.151
+WTI_tradable_splice,2011-12-30,NewYear,-0.823
+WTI_tradable_splice,2012-01-13,"Birthday of Martin Luther King, Jr.",-0.404
+WTI_tradable_splice,2012-02-17,Washington's Birthday,0.909
+WTI_tradable_splice,2012-04-05,Good Friday,1.813
+WTI_tradable_splice,2012-05-25,Memorial Day,0.221
+WTI_tradable_splice,2012-07-03,July4,4.669
+WTI_tradable_splice,2012-08-31,Labor Day,1.955
+WTI_tradable_splice,2012-11-21,Thanksgiving Day,0.034
+WTI_tradable_splice,2012-12-24,Christmas,-0.056
+WTI_tradable_splice,2012-12-31,NewYear,1.123
+WTI_tradable_splice,2013-01-18,"Birthday of Martin Luther King, Jr.",0.073
+WTI_tradable_splice,2013-02-15,Washington's Birthday,-1.49
+WTI_tradable_splice,2013-03-28,Good Friday,0.673
+WTI_tradable_splice,2013-05-24,Memorial Day,-0.106
+WTI_tradable_splice,2013-07-03,July4,1.647
+WTI_tradable_splice,2013-08-30,Labor Day,-1.057
+WTI_tradable_splice,2013-11-27,Thanksgiving Day,-1.473
+WTI_tradable_splice,2013-12-24,Christmas,0.313
+WTI_tradable_splice,2013-12-31,NewYear,-0.876
+WTI_tradable_splice,2014-01-17,"Birthday of Martin Luther King, Jr.",0.436
+WTI_tradable_splice,2014-02-14,Washington's Birthday,-0.05
+WTI_tradable_splice,2014-04-17,Good Friday,0.52
+WTI_tradable_splice,2014-05-23,Memorial Day,0.588
+WTI_tradable_splice,2014-07-03,July4,-0.402
+WTI_tradable_splice,2014-08-29,Labor Day,1.491
+WTI_tradable_splice,2014-11-26,Thanksgiving Day,-0.54
+WTI_tradable_splice,2014-12-24,Christmas,-2.241
+WTI_tradable_splice,2014-12-31,NewYear,-1.571
+WTI_tradable_splice,2015-01-16,"Birthday of Martin Luther King, Jr.",4.194
+WTI_tradable_splice,2015-02-13,Washington's Birthday,3.066
+WTI_tradable_splice,2015-04-02,Good Friday,-1.897
+WTI_tradable_splice,2015-05-22,Memorial Day,-1.647
+WTI_tradable_splice,2015-07-02,July4,-0.053
+WTI_tradable_splice,2015-09-04,Labor Day,-1.497
+WTI_tradable_splice,2015-11-25,Thanksgiving Day,0.397
+WTI_tradable_splice,2015-12-24,Christmas,1.6
+WTI_tradable_splice,2015-12-31,NewYear,1.202
+WTI_tradable_splice,2016-01-15,"Birthday of Martin Luther King, Jr.",-5.705
+WTI_tradable_splice,2016-02-12,Washington's Birthday,12.324
+WTI_tradable_splice,2016-03-24,Good Friday,-0.829
+WTI_tradable_splice,2016-05-27,Memorial Day,-0.303
+WTI_tradable_splice,2016-07-01,July4,1.366
+WTI_tradable_splice,2016-09-02,Labor Day,2.966
+WTI_tradable_splice,2016-11-23,Thanksgiving Day,-0.146
+WTI_tradable_splice,2016-12-23,Christmas,0.132
+WTI_tradable_splice,2016-12-30,NewYear,-0.093
+WTI_tradable_splice,2017-01-13,"Birthday of Martin Luther King, Jr.",-1.207
+WTI_tradable_splice,2017-02-17,Washington's Birthday,0.075
+WTI_tradable_splice,2017-04-13,Good Friday,0.132
+WTI_tradable_splice,2017-05-26,Memorial Day,1.84
+WTI_tradable_splice,2017-07-03,July4,2.237
+WTI_tradable_splice,2017-09-01,Labor Day,0.127
+WTI_tradable_splice,2017-11-22,Thanksgiving Day,2.094
+WTI_tradable_splice,2017-12-22,Christmas,0.188
+WTI_tradable_splice,2017-12-29,NewYear,0.969
+WTI_tradable_splice,2018-01-12,"Birthday of Martin Luther King, Jr.",0.784
+WTI_tradable_splice,2018-02-16,Washington's Birthday,0.554
+WTI_tradable_splice,2018-03-29,Good Friday,0.87
+WTI_tradable_splice,2018-05-25,Memorial Day,-4.002
+WTI_tradable_splice,2018-07-03,July4,0.27
+WTI_tradable_splice,2018-08-31,Labor Day,-0.641
+WTI_tradable_splice,2018-11-21,Thanksgiving Day,2.246
+WTI_tradable_splice,2018-12-24,Christmas,-6.712
+WTI_tradable_splice,2018-12-31,NewYear,0.176
+WTI_tradable_splice,2019-01-18,"Birthday of Martin Luther King, Jr.",3.322
+WTI_tradable_splice,2019-02-15,Washington's Birthday,2.169
+WTI_tradable_splice,2019-04-18,Good Friday,0.376
+WTI_tradable_splice,2019-05-24,Memorial Day,1.243
+WTI_tradable_splice,2019-07-03,July4,1.938
+WTI_tradable_splice,2019-08-30,Labor Day,-2.839
+WTI_tradable_splice,2019-11-27,Thanksgiving Day,-0.514
+WTI_tradable_splice,2019-12-24,Christmas,0.975
+WTI_tradable_splice,2019-12-31,NewYear,-1.005
+WTI_tradable_splice,2020-01-17,"Birthday of Martin Luther King, Jr.",0.034
+WTI_tradable_splice,2020-02-14,Washington's Birthday,1.225
+WTI_tradable_splice,2020-07-02,July4,2.084
+WTI_tradable_splice,2020-09-04,Labor Day,-3.868
+WTI_tradable_splice,2020-11-25,Thanksgiving Day,1.781
+WTI_tradable_splice,2020-12-24,Christmas,0.229
+WTI_tradable_splice,2020-12-31,NewYear,0.248
+WTI_tradable_splice,2021-01-15,"Birthday of Martin Luther King, Jr.",-2.259
+WTI_tradable_splice,2021-02-12,Washington's Birthday,2.112
+WTI_tradable_splice,2021-04-01,Good Friday,3.871
+WTI_tradable_splice,2021-05-28,Memorial Day,-0.793
+WTI_tradable_splice,2021-07-02,July4,-0.093
+WTI_tradable_splice,2021-09-03,Labor Day,-1.0
+WTI_tradable_splice,2021-11-24,Thanksgiving Day,-0.14
+WTI_tradable_splice,2021-12-23,Christmas,1.416
+WTI_tradable_splice,2022-01-14,"Birthday of Martin Luther King, Jr.",2.07
+WTI_tradable_splice,2022-02-18,Washington's Birthday,-0.752
+WTI_tradable_splice,2022-04-14,Good Friday,2.59
+WTI_tradable_splice,2022-05-27,Memorial Day,0.859
+WTI_tradable_splice,2022-06-17,Juneteenth,-4.937
+WTI_tradable_splice,2022-07-01,July4,2.525
+WTI_tradable_splice,2022-09-02,Labor Day,0.3
+WTI_tradable_splice,2022-11-23,Thanksgiving Day,-3.718
+WTI_tradable_splice,2022-12-23,Christmas,2.671
+WTI_tradable_splice,2022-12-30,NewYear,2.372
+WTI_tradable_splice,2023-01-13,"Birthday of Martin Luther King, Jr.",1.875
+WTI_tradable_splice,2023-02-17,Washington's Birthday,-2.739
+WTI_tradable_splice,2023-04-06,Good Friday,0.112
+WTI_tradable_splice,2023-05-26,Memorial Day,1.169
+WTI_tradable_splice,2023-06-16,Juneteenth,1.643
+WTI_tradable_splice,2023-07-03,July4,-1.203
+WTI_tradable_splice,2023-09-01,Labor Day,2.296
+WTI_tradable_splice,2023-11-22,Thanksgiving Day,-0.862
+WTI_tradable_splice,2023-12-22,Christmas,-0.447
+WTI_tradable_splice,2023-12-29,NewYear,-0.167
+WTI_tradable_splice,2024-01-12,"Birthday of Martin Luther King, Jr.",0.916
+WTI_tradable_splice,2024-02-16,Washington's Birthday,1.487
+WTI_tradable_splice,2024-03-28,Good Friday,2.237
+WTI_tradable_splice,2024-05-24,Memorial Day,1.209
+WTI_tradable_splice,2024-06-18,Juneteenth,1.131
+WTI_tradable_splice,2024-07-03,July4,0.197
+WTI_tradable_splice,2024-08-30,Labor Day,-3.165
+WTI_tradable_splice,2024-11-27,Thanksgiving Day,0.154
+WTI_tradable_splice,2024-12-24,Christmas,0.808
+WTI_tradable_splice,2024-12-31,NewYear,0.976
+WTI_tradable_splice,2025-01-17,"Birthday of Martin Luther King, Jr.",-0.506
+WTI_tradable_splice,2025-02-14,Washington's Birthday,-0.746
+WTI_tradable_splice,2025-04-17,Good Friday,2.554
+WTI_tradable_splice,2025-05-23,Memorial Day,1.266
+WTI_tradable_splice,2025-06-18,Juneteenth,-0.036
+WTI_tradable_splice,2025-07-03,July4,-0.529
+WTI_tradable_splice,2025-08-29,Labor Day,-0.532
+WTI_tradable_splice,2025-11-26,Thanksgiving Day,1.141
+WTI_tradable_splice,2025-12-24,Christmas,-0.142
+WTI_tradable_splice,2025-12-31,NewYear,-0.832
+WTI_tradable_splice,2026-01-16,"Birthday of Martin Luther King, Jr.",0.731
+WTI_tradable_splice,2026-02-13,Washington's Birthday,-0.209
+WTI_tradable_splice,2026-04-02,Good Friday,11.145
+WTI_tradable_splice,2026-05-22,Memorial Day,-1.137
+WTI_tradable_splice,2026-06-18,Juneteenth,0.56
+WTI_tradable_splice,2026-07-02,July4,0.688
+WTI_tradable_splice,2026-09-04,Labor Day,-0.091
+WTI_tradable_splice,2026-11-25,Thanksgiving Day,3.293
+USO_etf,2006-04-13,Good Friday,1.445
+USO_etf,2006-05-26,Memorial Day,-0.074
+USO_etf,2006-07-03,July4,0.229
+USO_etf,2006-09-01,Labor Day,-1.62
+USO_etf,2006-11-22,Thanksgiving Day,-1.289
+USO_etf,2006-12-22,Christmas,-0.787
+USO_etf,2006-12-29,NewYear,0.585
+USO_etf,2007-01-12,"Birthday of Martin Luther King, Jr.",0.654
+USO_etf,2007-02-16,Washington's Birthday,2.068
+USO_etf,2007-04-05,Good Friday,-0.612
+USO_etf,2007-05-25,Memorial Day,1.165
+USO_etf,2007-07-03,July4,0.019
+USO_etf,2007-08-31,Labor Day,0.505
+USO_etf,2007-11-21,Thanksgiving Day,-1.164
+USO_etf,2007-12-24,Christmas,0.203
+USO_etf,2007-12-31,NewYear,-0.171
+USO_etf,2008-01-18,"Birthday of Martin Luther King, Jr.",0.718
+USO_etf,2008-02-15,Washington's Birthday,0.224
+USO_etf,2008-03-20,Good Friday,-1.203
+USO_etf,2008-05-23,Memorial Day,1.25
+USO_etf,2008-07-03,July4,-0.017
+USO_etf,2008-08-29,Labor Day,-0.557
+USO_etf,2008-11-26,Thanksgiving Day,7.689
+USO_etf,2008-12-24,Christmas,-3.267
+USO_etf,2008-12-31,NewYear,9.603
+USO_etf,2009-01-16,"Birthday of Martin Luther King, Jr.",-1.06
+USO_etf,2009-02-13,Washington's Birthday,-2.028
+USO_etf,2009-04-09,Good Friday,4.069
+USO_etf,2009-05-22,Memorial Day,0.959
+USO_etf,2009-07-02,July4,-3.764
+USO_etf,2009-09-04,Labor Day,-0.538
+USO_etf,2009-11-25,Thanksgiving Day,2.385
+USO_etf,2009-12-24,Christmas,1.219
+USO_etf,2009-12-31,NewYear,0.358
+USO_etf,2010-01-15,"Birthday of Martin Luther King, Jr.",-1.69
+USO_etf,2010-02-12,Washington's Birthday,-1.278
+USO_etf,2010-04-01,Good Friday,2.358
+USO_etf,2010-05-28,Memorial Day,-0.787
+USO_etf,2010-07-02,July4,-0.821
+USO_etf,2010-09-03,Labor Day,-0.898
+USO_etf,2010-11-24,Thanksgiving Day,3.233
+USO_etf,2010-12-23,Christmas,0.88
+USO_etf,2011-01-14,"Birthday of Martin Luther King, Jr.",0.699
+USO_etf,2011-02-18,Washington's Birthday,0.832
+USO_etf,2011-04-21,Good Friday,0.791
+USO_etf,2011-05-27,Memorial Day,0.278
+USO_etf,2011-07-01,July4,-0.242
+USO_etf,2011-09-02,Labor Day,-2.408
+USO_etf,2011-11-23,Thanksgiving Day,-1.745
+USO_etf,2011-12-23,Christmas,0.549
+USO_etf,2011-12-30,NewYear,-0.781
+USO_etf,2012-01-13,"Birthday of Martin Luther King, Jr.",0.263
+USO_etf,2012-02-17,Washington's Birthday,1.197
+USO_etf,2012-04-05,Good Friday,1.081
+USO_etf,2012-05-25,Memorial Day,-0.117
+USO_etf,2012-07-03,July4,4.804
+USO_etf,2012-08-31,Labor Day,1.787
+USO_etf,2012-11-21,Thanksgiving Day,0.532
+USO_etf,2012-12-24,Christmas,-0.371
+USO_etf,2012-12-31,NewYear,0.999
+USO_etf,2013-01-18,"Birthday of Martin Luther King, Jr.",0.288
+USO_etf,2013-02-15,Washington's Birthday,-1.559
+USO_etf,2013-03-28,Good Friday,0.579
+USO_etf,2013-05-24,Memorial Day,-0.507
+USO_etf,2013-07-03,July4,1.789
+USO_etf,2013-08-30,Labor Day,-0.259
+USO_etf,2013-11-27,Thanksgiving Day,-1.484
+USO_etf,2013-12-24,Christmas,0.368
+USO_etf,2013-12-31,NewYear,-0.591
+USO_etf,2014-01-17,"Birthday of Martin Luther King, Jr.",0.119
+USO_etf,2014-02-14,Washington's Birthday,0.112
+USO_etf,2014-04-17,Good Friday,0.48
+USO_etf,2014-05-23,Memorial Day,0.447
+USO_etf,2014-07-03,July4,-0.391
+USO_etf,2014-08-29,Labor Day,1.246
+USO_etf,2014-11-26,Thanksgiving Day,-0.464
+USO_etf,2014-12-24,Christmas,-2.365
+USO_etf,2014-12-31,NewYear,0.345
+USO_etf,2015-01-16,"Birthday of Martin Luther King, Jr.",5.043
+USO_etf,2015-02-13,Washington's Birthday,2.294
+USO_etf,2015-04-02,Good Friday,-0.114
+USO_etf,2015-05-22,Memorial Day,-1.22
+USO_etf,2015-07-02,July4,-0.89
+USO_etf,2015-09-04,Labor Day,-1.695
+USO_etf,2015-11-25,Thanksgiving Day,0.526
+USO_etf,2015-12-24,Christmas,0.355
+USO_etf,2015-12-31,NewYear,0.64
+USO_etf,2016-01-15,"Birthday of Martin Luther King, Jr.",-4.767
+USO_etf,2016-02-12,Washington's Birthday,4.255
+USO_etf,2016-03-24,Good Friday,-0.495
+USO_etf,2016-05-27,Memorial Day,0.251
+USO_etf,2016-07-01,July4,1.815
+USO_etf,2016-09-02,Labor Day,1.789
+USO_etf,2016-11-23,Thanksgiving Day,0.376
+USO_etf,2016-12-23,Christmas,0.873
+USO_etf,2016-12-30,NewYear,0.0
+USO_etf,2017-01-13,"Birthday of Martin Luther King, Jr.",-1.127
+USO_etf,2017-02-17,Washington's Birthday,-0.175
+USO_etf,2017-04-13,Good Friday,0.18
+USO_etf,2017-05-26,Memorial Day,2.39
+USO_etf,2017-07-03,July4,1.263
+USO_etf,2017-09-01,Labor Day,0.415
+USO_etf,2017-11-22,Thanksgiving Day,1.754
+USO_etf,2017-12-22,Christmas,0.172
+USO_etf,2017-12-29,NewYear,0.334
+USO_etf,2018-01-12,"Birthday of Martin Luther King, Jr.",1.339
+USO_etf,2018-02-16,Washington's Birthday,0.406
+USO_etf,2018-03-29,Good Friday,0.383
+USO_etf,2018-05-25,Memorial Day,-4.269
+USO_etf,2018-07-03,July4,-0.267
+USO_etf,2018-08-31,Labor Day,-0.271
+USO_etf,2018-11-21,Thanksgiving Day,2.218
+USO_etf,2018-12-24,Christmas,-2.926
+USO_etf,2018-12-31,NewYear,1.364
+USO_etf,2019-01-18,"Birthday of Martin Luther King, Jr.",2.539
+USO_etf,2019-02-15,Washington's Birthday,2.003
+USO_etf,2019-04-18,Good Friday,0.301
+USO_etf,2019-05-24,Memorial Day,1.158
+USO_etf,2019-07-03,July4,0.598
+USO_etf,2019-08-30,Labor Day,-2.716
+USO_etf,2019-11-27,Thanksgiving Day,-0.41
+USO_etf,2019-12-24,Christmas,0.551
+USO_etf,2019-12-31,NewYear,-0.621
+USO_etf,2020-01-17,"Birthday of Martin Luther King, Jr.",0.325
+USO_etf,2020-02-14,Washington's Birthday,1.015
+USO_etf,2020-07-02,July4,1.411
+USO_etf,2020-09-04,Labor Day,-3.812
+USO_etf,2020-11-25,Thanksgiving Day,1.851
+USO_etf,2020-12-24,Christmas,0.519
+USO_etf,2020-12-31,NewYear,0.304
+USO_etf,2021-01-15,"Birthday of Martin Luther King, Jr.",-2.483
+USO_etf,2021-02-12,Washington's Birthday,2.489
+USO_etf,2021-04-01,Good Friday,3.232
+USO_etf,2021-05-28,Memorial Day,-0.285
+USO_etf,2021-07-02,July4,0.612
+USO_etf,2021-09-03,Labor Day,-0.592
+USO_etf,2021-11-24,Thanksgiving Day,-0.569
+USO_etf,2021-12-23,Christmas,1.239
+USO_etf,2022-01-14,"Birthday of Martin Luther King, Jr.",2.917
+USO_etf,2022-02-18,Washington's Birthday,0.888
+USO_etf,2022-04-14,Good Friday,1.466
+USO_etf,2022-05-27,Memorial Day,1.028
+USO_etf,2022-06-17,Juneteenth,-4.928
+USO_etf,2022-07-01,July4,1.643
+USO_etf,2022-09-02,Labor Day,0.677
+USO_etf,2022-11-23,Thanksgiving Day,-3.672
+USO_etf,2022-12-23,Christmas,2.393
+USO_etf,2022-12-30,NewYear,2.306
+USO_etf,2023-01-13,"Birthday of Martin Luther King, Jr.",2.099
+USO_etf,2023-02-17,Washington's Birthday,-2.089
+USO_etf,2023-04-06,Good Friday,0.028
+USO_etf,2023-05-26,Memorial Day,1.108
+USO_etf,2023-06-16,Juneteenth,1.482
+USO_etf,2023-07-03,July4,-0.252
+USO_etf,2023-09-01,Labor Day,2.478
+USO_etf,2023-11-22,Thanksgiving Day,-1.268
+USO_etf,2023-12-22,Christmas,-0.493
+USO_etf,2023-12-29,NewYear,-0.789
+USO_etf,2024-01-12,"Birthday of Martin Luther King, Jr.",0.547
+USO_etf,2024-02-16,Washington's Birthday,0.783
+USO_etf,2024-03-28,Good Friday,1.574
+USO_etf,2024-05-24,Memorial Day,1.209
+USO_etf,2024-06-18,Juneteenth,1.131
+USO_etf,2024-07-03,July4,0.197
+USO_etf,2024-08-30,Labor Day,-3.165
+USO_etf,2024-11-27,Thanksgiving Day,0.154
+USO_etf,2024-12-24,Christmas,0.808
+USO_etf,2024-12-31,NewYear,0.976
+USO_etf,2025-01-17,"Birthday of Martin Luther King, Jr.",-0.506
+USO_etf,2025-02-14,Washington's Birthday,-0.746
+USO_etf,2025-04-17,Good Friday,2.554
+USO_etf,2025-05-23,Memorial Day,1.266
+USO_etf,2025-06-18,Juneteenth,-0.036
+USO_etf,2025-07-03,July4,-0.529
+USO_etf,2025-08-29,Labor Day,-0.532
+USO_etf,2025-11-26,Thanksgiving Day,1.141
+USO_etf,2025-12-24,Christmas,-0.142
+USO_etf,2025-12-31,NewYear,-0.832
+USO_etf,2026-01-16,"Birthday of Martin Luther King, Jr.",0.731
+USO_etf,2026-02-13,Washington's Birthday,-0.209
+USO_etf,2026-04-02,Good Friday,11.145
+USO_etf,2026-05-22,Memorial Day,-1.137
+USO_etf,2026-06-18,Juneteenth,0.56
+USO_etf,2026-07-02,July4,0.688
+USO_etf,2026-09-04,Labor Day,-0.091
+USO_etf,2026-11-25,Thanksgiving Day,3.293
+WTI_spot_EIA,1986-01-17,"Birthday of Martin Luther King, Jr.",-1.46
+WTI_spot_EIA,1986-02-14,Washington's Birthday,-2.435
+WTI_spot_EIA,1986-03-27,Good Friday,-5.653
+WTI_spot_EIA,1986-05-23,Memorial Day,5.673
+WTI_spot_EIA,1986-07-03,July4,-2.824
+WTI_spot_EIA,1986-08-29,Labor Day,0.632
+WTI_spot_EIA,1986-11-26,Thanksgiving Day,-0.332
+WTI_spot_EIA,1986-12-24,Christmas,1.949
+WTI_spot_EIA,1986-12-30,NewYear,2.723
+WTI_spot_EIA,1987-01-16,"Birthday of Martin Luther King, Jr.",0.21
+WTI_spot_EIA,1987-02-13,Washington's Birthday,-1.219
+WTI_spot_EIA,1987-04-16,Good Friday,0.65
+WTI_spot_EIA,1987-05-22,Memorial Day,-1.353
+WTI_spot_EIA,1987-07-01,July4,1.236
+WTI_spot_EIA,1987-09-04,Labor Day,-0.719
+WTI_spot_EIA,1987-11-25,Thanksgiving Day,-0.534
+WTI_spot_EIA,1987-12-24,Christmas,-0.361
+WTI_spot_EIA,1987-12-31,NewYear,-1.355
+WTI_spot_EIA,1988-01-15,"Birthday of Martin Luther King, Jr.",-1.053
+WTI_spot_EIA,1988-02-12,Washington's Birthday,-1.922
+WTI_spot_EIA,1988-03-31,Good Friday,0.176
+WTI_spot_EIA,1988-05-27,Memorial Day,-0.513
+WTI_spot_EIA,1988-07-01,July4,-1.842
+WTI_spot_EIA,1988-09-02,Labor Day,-1.728
+WTI_spot_EIA,1988-11-23,Thanksgiving Day,-4.533
+WTI_spot_EIA,1988-12-23,Christmas,-4.205
+WTI_spot_EIA,1988-12-30,NewYear,1.844
+WTI_spot_EIA,1989-01-13,"Birthday of Martin Luther King, Jr.",2.098
+WTI_spot_EIA,1989-02-17,Washington's Birthday,1.362
+WTI_spot_EIA,1989-03-23,Good Friday,-0.247
+WTI_spot_EIA,1989-05-26,Memorial Day,0.462
+WTI_spot_EIA,1989-07-03,July4,1.281
+WTI_spot_EIA,1989-09-01,Labor Day,0.159
+WTI_spot_EIA,1989-11-22,Thanksgiving Day,-3.509
+WTI_spot_EIA,1989-12-22,Christmas,-1.022
+WTI_spot_EIA,1989-12-29,NewYear,1.111
+WTI_spot_EIA,1990-01-12,"Birthday of Martin Luther King, Jr.",0.086
+WTI_spot_EIA,1990-02-16,Washington's Birthday,-1.75
+WTI_spot_EIA,1990-04-12,Good Friday,-2.364
+WTI_spot_EIA,1990-05-25,Memorial Day,-0.8
+WTI_spot_EIA,1990-07-03,July4,-1.24
+WTI_spot_EIA,1990-08-31,Labor Day,1.818
+WTI_spot_EIA,1990-11-21,Thanksgiving Day,1.966
+WTI_spot_EIA,1990-12-24,Christmas,-0.48
+WTI_spot_EIA,1990-12-31,NewYear,3.263
+WTI_spot_EIA,1991-01-18,"Birthday of Martin Luther King, Jr.",-6.657
+WTI_spot_EIA,1991-02-15,Washington's Birthday,-6.831
+WTI_spot_EIA,1991-03-28,Good Friday,0.925
+WTI_spot_EIA,1991-05-24,Memorial Day,0.43
+WTI_spot_EIA,1991-07-03,July4,-1.099
+WTI_spot_EIA,1991-08-30,Labor Day,1.181
+WTI_spot_EIA,1991-11-27,Thanksgiving Day,1.616
+WTI_spot_EIA,1991-12-24,Christmas,0.538
+WTI_spot_EIA,1991-12-31,NewYear,2.791
+WTI_spot_EIA,1992-01-17,"Birthday of Martin Luther King, Jr.",0.898
+WTI_spot_EIA,1992-02-14,Washington's Birthday,-1.421
+WTI_spot_EIA,1992-04-16,Good Friday,1.606
+WTI_spot_EIA,1992-05-22,Memorial Day,0.0
+WTI_spot_EIA,1992-07-02,July4,0.822
+WTI_spot_EIA,1992-09-04,Labor Day,0.369
+WTI_spot_EIA,1992-11-25,Thanksgiving Day,1.147
+WTI_spot_EIA,1992-12-24,Christmas,0.0
+WTI_spot_EIA,1992-12-31,NewYear,-0.713
+WTI_spot_EIA,1993-01-15,"Birthday of Martin Luther King, Jr.",0.962
+WTI_spot_EIA,1993-02-12,Washington's Birthday,-1.626
+WTI_spot_EIA,1993-04-08,Good Friday,-0.639
+WTI_spot_EIA,1993-05-28,Memorial Day,-0.05
+WTI_spot_EIA,1993-07-02,July4,-2.766
+WTI_spot_EIA,1993-09-03,Labor Day,-1.391
+WTI_spot_EIA,1993-11-24,Thanksgiving Day,-4.027
+WTI_spot_EIA,1993-12-23,Christmas,-0.89
+WTI_spot_EIA,1994-01-14,"Birthday of Martin Luther King, Jr.",1.717
+WTI_spot_EIA,1994-02-18,Washington's Birthday,-0.351
+WTI_spot_EIA,1994-03-29,Good Friday,-5.135
+WTI_spot_EIA,1994-05-27,Memorial Day,1.464
+WTI_spot_EIA,1994-07-01,July4,0.774
+WTI_spot_EIA,1994-09-02,Labor Day,0.286
+WTI_spot_EIA,1994-11-22,Thanksgiving Day,1.549
+WTI_spot_EIA,1994-12-22,Christmas,0.469
+WTI_spot_EIA,1994-12-30,NewYear,0.169
+WTI_spot_EIA,1995-01-12,"Birthday of Martin Luther King, Jr.",1.722
+WTI_spot_EIA,1995-02-17,Washington's Birthday,1.664
+WTI_spot_EIA,1995-04-13,Good Friday,-3.427
+WTI_spot_EIA,1995-05-26,Memorial Day,-2.197
+WTI_spot_EIA,1995-07-03,July4,-0.288
+WTI_spot_EIA,1995-09-01,Labor Day,1.062
+WTI_spot_EIA,1995-11-22,Thanksgiving Day,0.224
+WTI_spot_EIA,1995-12-22,Christmas,1.54
+WTI_spot_EIA,1995-12-29,NewYear,0.36
+WTI_spot_EIA,1996-01-11,"Birthday of Martin Luther King, Jr.",-4.018
+WTI_spot_EIA,1996-02-16,Washington's Birthday,0.736
+WTI_spot_EIA,1996-04-04,Good Friday,2.385
+WTI_spot_EIA,1996-05-24,Memorial Day,-3.445
+WTI_spot_EIA,1996-07-03,July4,1.423
+WTI_spot_EIA,1996-08-29,Labor Day,2.069
+WTI_spot_EIA,1996-11-27,Thanksgiving Day,0.0
+WTI_spot_EIA,1996-12-23,Christmas,1.149
+WTI_spot_EIA,1996-12-31,NewYear,2.17
+WTI_spot_EIA,1997-01-17,"Birthday of Martin Luther King, Jr.",-0.196
+WTI_spot_EIA,1997-03-27,Good Friday,0.242
+WTI_spot_EIA,1997-05-23,Memorial Day,-1.62
+WTI_spot_EIA,1997-07-03,July4,-4.463
+WTI_spot_EIA,1997-08-29,Labor Day,0.357
+WTI_spot_EIA,1997-11-25,Thanksgiving Day,-0.309
+WTI_spot_EIA,1997-12-24,Christmas,-0.163
+WTI_spot_EIA,1997-12-31,NewYear,0.284
+WTI_spot_EIA,1998-01-16,"Birthday of Martin Luther King, Jr.",0.795
+WTI_spot_EIA,1998-02-13,Washington's Birthday,-0.866
+WTI_spot_EIA,1998-04-09,Good Friday,-0.637
+WTI_spot_EIA,1998-05-22,Memorial Day,4.222
+WTI_spot_EIA,1998-07-02,July4,0.76
+WTI_spot_EIA,1998-09-03,Labor Day,7.143
+WTI_spot_EIA,1998-11-25,Thanksgiving Day,-5.401
+WTI_spot_EIA,1998-12-24,Christmas,0.364
+WTI_spot_EIA,1998-12-31,NewYear,2.707
+WTI_spot_EIA,1999-01-15,"Birthday of Martin Luther King, Jr.",-0.164
+WTI_spot_EIA,1999-02-12,Washington's Birthday,-0.335
+WTI_spot_EIA,1999-07-02,July4,1.914
+WTI_spot_EIA,1999-11-24,Thanksgiving Day,1.152
+WTI_spot_EIA,1999-12-22,Christmas,-3.917
+WTI_spot_EIA,2000-01-14,"Birthday of Martin Luther King, Jr.",6.502
+WTI_spot_EIA,2000-02-18,Washington's Birthday,0.477
+WTI_spot_EIA,2000-04-20,Good Friday,-0.329
+WTI_spot_EIA,2000-05-26,Memorial Day,-2.202
+WTI_spot_EIA,2000-06-30,July4,-0.886
+WTI_spot_EIA,2000-09-01,Labor Day,0.997
+WTI_spot_EIA,2000-11-22,Thanksgiving Day,1.463
+WTI_spot_EIA,2000-12-21,Christmas,0.89
+WTI_spot_EIA,2000-12-29,NewYear,3.486
+WTI_spot_EIA,2001-01-12,"Birthday of Martin Luther King, Jr.",2.209
+WTI_spot_EIA,2001-02-16,Washington's Birthday,0.898
+WTI_spot_EIA,2001-04-12,Good Friday,1.161
+WTI_spot_EIA,2001-05-25,Memorial Day,0.393
+WTI_spot_EIA,2001-07-03,July4,0.999
+WTI_spot_EIA,2001-08-31,Labor Day,0.0
+WTI_spot_EIA,2001-11-21,Thanksgiving Day,3.608
+WTI_spot_EIA,2001-12-21,Christmas,3.374
+WTI_spot_EIA,2001-12-31,NewYear,-2.253
+WTI_spot_EIA,2002-01-18,"Birthday of Martin Luther King, Jr.",-0.989
+WTI_spot_EIA,2002-02-15,Washington's Birthday,1.321
+WTI_spot_EIA,2002-03-28,Good Friday,1.629
+WTI_spot_EIA,2002-05-24,Memorial Day,0.338
+WTI_spot_EIA,2002-07-03,July4,-0.037
+WTI_spot_EIA,2002-08-30,Labor Day,0.486
+WTI_spot_EIA,2002-11-27,Thanksgiving Day,1.015
+WTI_spot_EIA,2002-12-24,Christmas,0.125
+WTI_spot_EIA,2002-12-31,NewYear,-0.637
+WTI_spot_EIA,2003-01-17,"Birthday of Martin Luther King, Jr.",0.893
+WTI_spot_EIA,2003-02-13,Washington's Birthday,3.387
+WTI_spot_EIA,2003-04-17,Good Friday,3.224
+WTI_spot_EIA,2003-05-22,Memorial Day,-1.423
+WTI_spot_EIA,2003-07-01,July4,0.862
+WTI_spot_EIA,2003-08-29,Labor Day,-0.781
+WTI_spot_EIA,2003-11-26,Thanksgiving Day,1.033
+WTI_spot_EIA,2003-12-24,Christmas,2.997
+WTI_spot_EIA,2003-12-30,NewYear,1.538
+WTI_spot_EIA,2004-01-15,"Birthday of Martin Luther King, Jr.",-2.917
+WTI_spot_EIA,2004-02-13,Washington's Birthday,4.862
+WTI_spot_EIA,2004-04-08,Good Friday,8.311
+WTI_spot_EIA,2004-05-28,Memorial Day,1.656
+WTI_spot_EIA,2004-07-02,July4,-0.493
+WTI_spot_EIA,2004-09-02,Labor Day,0.342
+WTI_spot_EIA,2004-11-24,Thanksgiving Day,0.821
+WTI_spot_EIA,2004-12-23,Christmas,-4.222
+WTI_spot_EIA,2005-01-14,"Birthday of Martin Luther King, Jr.",0.624
+WTI_spot_EIA,2005-02-18,Washington's Birthday,0.207
+WTI_spot_EIA,2005-03-23,Good Friday,-11.653
+WTI_spot_EIA,2005-05-27,Memorial Day,1.493
+WTI_spot_EIA,2005-07-01,July4,4.379
+WTI_spot_EIA,2005-09-01,Labor Day,1.268
+WTI_spot_EIA,2005-11-23,Thanksgiving Day,0.086
+WTI_spot_EIA,2005-12-23,Christmas,-0.82
+WTI_spot_EIA,2005-12-29,NewYear,0.752
+WTI_spot_EIA,2006-01-13,"Birthday of Martin Luther King, Jr.",-0.078
+WTI_spot_EIA,2006-02-16,Washington's Birthday,1.736
+WTI_spot_EIA,2006-04-12,Good Friday,-0.724
+WTI_spot_EIA,2006-05-26,Memorial Day,0.606
+WTI_spot_EIA,2006-06-30,July4,0.599
+WTI_spot_EIA,2006-09-01,Labor Day,-1.62
+WTI_spot_EIA,2006-11-22,Thanksgiving Day,-1.258
+WTI_spot_EIA,2006-12-22,Christmas,-0.387
+WTI_spot_EIA,2006-12-29,NewYear,0.762
+WTI_spot_EIA,2007-01-12,"Birthday of Martin Luther King, Jr.",2.023
+WTI_spot_EIA,2007-02-16,Washington's Birthday,2.521
+WTI_spot_EIA,2007-04-05,Good Friday,-0.217
+WTI_spot_EIA,2007-05-25,Memorial Day,1.525
+WTI_spot_EIA,2007-07-03,July4,0.422
+WTI_spot_EIA,2007-08-31,Labor Day,0.831
+WTI_spot_EIA,2007-11-21,Thanksgiving Day,-0.595
+WTI_spot_EIA,2007-12-24,Christmas,0.869
+WTI_spot_EIA,2007-12-31,NewYear,-0.083
+WTI_spot_EIA,2008-01-18,"Birthday of Martin Luther King, Jr.",0.488
+WTI_spot_EIA,2008-02-15,Washington's Birthday,0.157
+WTI_spot_EIA,2008-03-20,Good Friday,-0.659
+WTI_spot_EIA,2008-05-23,Memorial Day,1.184
+WTI_spot_EIA,2008-07-03,July4,1.092
+WTI_spot_EIA,2008-08-29,Labor Day,-0.026
+WTI_spot_EIA,2008-11-26,Thanksgiving Day,8.357
+WTI_spot_EIA,2008-12-24,Christmas,8.785
+WTI_spot_EIA,2008-12-31,NewYear,14.506
+WTI_spot_EIA,2009-01-16,"Birthday of Martin Luther King, Jr.",-0.085
+WTI_spot_EIA,2009-02-13,Washington's Birthday,10.579
+WTI_spot_EIA,2009-04-09,Good Friday,5.813
+WTI_spot_EIA,2009-05-22,Memorial Day,1.091
+WTI_spot_EIA,2009-07-02,July4,-3.808
+WTI_spot_EIA,2009-09-04,Labor Day,0.074
+WTI_spot_EIA,2009-11-25,Thanksgiving Day,3.165
+WTI_spot_EIA,2009-12-24,Christmas,1.052
+WTI_spot_EIA,2009-12-31,NewYear,0.05
+WTI_spot_EIA,2010-01-15,"Birthday of Martin Luther King, Jr.",-1.752
+WTI_spot_EIA,2010-02-12,Washington's Birthday,-1.489
+WTI_spot_EIA,2010-04-01,Good Friday,1.294
+WTI_spot_EIA,2010-05-28,Memorial Day,-0.751
+WTI_spot_EIA,2010-07-02,July4,-1.22
+WTI_spot_EIA,2010-09-03,Labor Day,-0.627
+WTI_spot_EIA,2010-11-24,Thanksgiving Day,2.995
+WTI_spot_EIA,2010-12-23,Christmas,1.124
+WTI_spot_EIA,2011-01-14,"Birthday of Martin Luther King, Jr.",0.153
+WTI_spot_EIA,2011-02-18,Washington's Birthday,-0.024
+WTI_spot_EIA,2011-04-18,Good Friday,-2.263
+WTI_spot_EIA,2011-07-01,July4,-0.514
+WTI_spot_EIA,2011-09-02,Labor Day,-2.789
+WTI_spot_EIA,2011-11-23,Thanksgiving Day,-1.637
+WTI_spot_EIA,2011-12-23,Christmas,0.302
+WTI_spot_EIA,2011-12-30,NewYear,-0.853
+WTI_spot_EIA,2012-01-13,"Birthday of Martin Luther King, Jr.",-0.343
+WTI_spot_EIA,2012-02-17,Washington's Birthday,0.919
+WTI_spot_EIA,2012-04-05,Good Friday,1.733
+WTI_spot_EIA,2012-05-25,Memorial Day,0.31
+WTI_spot_EIA,2012-07-03,July4,4.802
+WTI_spot_EIA,2012-08-31,Labor Day,1.966
+WTI_spot_EIA,2012-11-21,Thanksgiving Day,0.717
+WTI_spot_EIA,2012-12-24,Christmas,0.102
+WTI_spot_EIA,2012-12-31,NewYear,1.291
+WTI_spot_EIA,2013-01-18,"Birthday of Martin Luther King, Jr.",0.126
+WTI_spot_EIA,2013-02-15,Washington's Birthday,-1.387
+WTI_spot_EIA,2013-03-28,Good Friday,0.736
+WTI_spot_EIA,2013-05-24,Memorial Day,-0.297
+WTI_spot_EIA,2013-07-03,July4,2.278
+WTI_spot_EIA,2013-08-30,Labor Day,-0.488
+WTI_spot_EIA,2013-11-27,Thanksgiving Day,-1.456
+WTI_spot_EIA,2013-12-24,Christmas,0.253
+WTI_spot_EIA,2013-12-31,NewYear,-0.738
+WTI_spot_EIA,2014-01-17,"Birthday of Martin Luther King, Jr.",0.449
+WTI_spot_EIA,2014-02-14,Washington's Birthday,0.04
+WTI_spot_EIA,2014-04-17,Good Friday,0.598
+WTI_spot_EIA,2014-05-23,Memorial Day,0.942
+WTI_spot_EIA,2014-07-03,July4,-0.399
+WTI_spot_EIA,2014-08-29,Labor Day,1.472
+WTI_spot_EIA,2014-11-26,Thanksgiving Day,-0.459
+WTI_spot_EIA,2014-12-23,Christmas,2.769
+WTI_spot_EIA,2014-12-31,NewYear,-1.274
+WTI_spot_EIA,2015-01-16,"Birthday of Martin Luther King, Jr.",4.572
+WTI_spot_EIA,2015-02-13,Washington's Birthday,2.912
+WTI_spot_EIA,2015-04-02,Good Friday,-1.975
+WTI_spot_EIA,2015-05-22,Memorial Day,-2.16
+WTI_spot_EIA,2015-07-02,July4,-0.018
+WTI_spot_EIA,2015-09-04,Labor Day,-1.561
+WTI_spot_EIA,2015-11-25,Thanksgiving Day,0.807
+WTI_spot_EIA,2015-12-24,Christmas,2.339
+WTI_spot_EIA,2015-12-31,NewYear,1.476
+WTI_spot_EIA,2016-01-15,"Birthday of Martin Luther King, Jr.",-5.669
+WTI_spot_EIA,2016-02-12,Washington's Birthday,11.951
+WTI_spot_EIA,2016-03-24,Good Friday,-0.366
+WTI_spot_EIA,2016-05-27,Memorial Day,0.735
+WTI_spot_EIA,2016-07-01,July4,1.554
+WTI_spot_EIA,2016-09-02,Labor Day,2.826
+WTI_spot_EIA,2016-11-23,Thanksgiving Day,-2.808
+WTI_spot_EIA,2016-12-23,Christmas,0.058
+WTI_spot_EIA,2016-12-30,NewYear,-0.093
+WTI_spot_EIA,2017-01-13,"Birthday of Martin Luther King, Jr.",-1.226
+WTI_spot_EIA,2017-02-17,Washington's Birthday,0.0
+WTI_spot_EIA,2017-04-13,Good Friday,0.132
+WTI_spot_EIA,2017-05-26,Memorial Day,2.079
+WTI_spot_EIA,2017-06-30,July4,2.54
+WTI_spot_EIA,2017-09-01,Labor Day,0.127
+WTI_spot_EIA,2017-11-22,Thanksgiving Day,1.83
+WTI_spot_EIA,2017-12-22,Christmas,-0.154
+WTI_spot_EIA,2017-12-29,NewYear,1.036
+WTI_spot_EIA,2018-01-12,"Birthday of Martin Luther King, Jr.",0.643
+WTI_spot_EIA,2018-02-16,Washington's Birthday,0.667
+WTI_spot_EIA,2018-03-29,Good Friday,0.886
+WTI_spot_EIA,2018-05-25,Memorial Day,-4.027
+WTI_spot_EIA,2018-07-03,July4,0.406
+WTI_spot_EIA,2018-08-31,Labor Day,-0.584
+WTI_spot_EIA,2018-11-21,Thanksgiving Day,1.91
+WTI_spot_EIA,2018-12-21,Christmas,-0.57
+WTI_spot_EIA,2018-12-28,NewYear,1.506
+WTI_spot_EIA,2019-01-18,"Birthday of Martin Luther King, Jr.",3.415
+WTI_spot_EIA,2019-02-15,Washington's Birthday,2.169
+WTI_spot_EIA,2019-04-18,Good Friday,0.439
+WTI_spot_EIA,2019-05-24,Memorial Day,1.301
+WTI_spot_EIA,2019-07-03,July4,1.893
+WTI_spot_EIA,2019-08-30,Labor Day,-2.823
+WTI_spot_EIA,2019-11-27,Thanksgiving Day,-0.223
+WTI_spot_EIA,2019-12-24,Christmas,1.091
+WTI_spot_EIA,2019-12-31,NewYear,-0.843
+WTI_spot_EIA,2020-01-17,"Birthday of Martin Luther King, Jr.",0.051
+WTI_spot_EIA,2020-02-14,Washington's Birthday,1.206
+WTI_spot_EIA,2020-07-02,July4,1.73
+WTI_spot_EIA,2020-09-04,Labor Day,-4.107
+WTI_spot_EIA,2020-11-25,Thanksgiving Day,1.946
+WTI_spot_EIA,2020-12-24,Christmas,0.501
+WTI_spot_EIA,2020-12-31,NewYear,0.228
+WTI_spot_EIA,2021-01-15,"Birthday of Martin Luther King, Jr.",-2.282
+WTI_spot_EIA,2021-02-12,Washington's Birthday,2.199
+WTI_spot_EIA,2021-04-01,Good Friday,3.751
+WTI_spot_EIA,2021-05-28,Memorial Day,-0.837
+WTI_spot_EIA,2021-07-02,July4,0.053
+WTI_spot_EIA,2021-09-03,Labor Day,-1.042
+WTI_spot_EIA,2021-11-24,Thanksgiving Day,0.0
+WTI_spot_EIA,2021-12-23,Christmas,1.469
+WTI_spot_EIA,2022-01-14,"Birthday of Martin Luther King, Jr.",2.257
+WTI_spot_EIA,2022-02-18,Washington's Birthday,-0.567
+WTI_spot_EIA,2022-04-14,Good Friday,2.475
+WTI_spot_EIA,2022-05-27,Memorial Day,-1.059
+WTI_spot_EIA,2022-06-17,Juneteenth,-6.805
+WTI_spot_EIA,2022-07-01,July4,2.357
+WTI_spot_EIA,2022-09-02,Labor Day,0.23
+WTI_spot_EIA,2022-11-23,Thanksgiving Day,-3.588
+WTI_spot_EIA,2022-12-23,Christmas,2.433
+WTI_spot_EIA,2022-12-30,NewYear,2.206
+WTI_spot_EIA,2023-01-13,"Birthday of Martin Luther King, Jr.",2.017
+WTI_spot_EIA,2023-02-17,Washington's Birthday,-2.728
+WTI_spot_EIA,2023-04-06,Good Friday,0.012
+WTI_spot_EIA,2023-05-26,Memorial Day,0.935
+WTI_spot_EIA,2023-06-16,Juneteenth,1.699
+WTI_spot_EIA,2023-07-03,July4,-1.344
+WTI_spot_EIA,2023-09-01,Labor Day,2.358
+WTI_spot_EIA,2023-11-22,Thanksgiving Day,-1.978
+WTI_spot_EIA,2023-12-22,Christmas,-0.408
+WTI_spot_EIA,2023-12-29,NewYear,-0.181
+WTI_spot_EIA,2024-01-12,"Birthday of Martin Luther King, Jr.",1.095
+WTI_spot_EIA,2024-02-16,Washington's Birthday,1.504
+WTI_spot_EIA,2024-03-28,Good Friday,2.203
+WTI_spot_EIA,2024-05-24,Memorial Day,1.304
+WTI_spot_EIA,2024-06-18,Juneteenth,1.648
+WTI_spot_EIA,2024-07-03,July4,1.308
+WTI_spot_EIA,2024-08-30,Labor Day,-3.095
+WTI_spot_EIA,2024-11-27,Thanksgiving Day,-0.029
+WTI_spot_EIA,2024-12-24,Christmas,1.971
+WTI_spot_EIA,2024-12-31,NewYear,0.99
+WTI_spot_EIA,2025-01-17,"Birthday of Martin Luther King, Jr.",-0.996
+WTI_spot_EIA,2025-02-14,Washington's Birthday,-0.851
+WTI_spot_EIA,2025-04-17,Good Friday,3.483
+WTI_spot_EIA,2025-05-23,Memorial Day,0.544
+WTI_spot_EIA,2025-06-18,Juneteenth,0.357
+WTI_spot_EIA,2025-07-03,July4,-0.772
+WTI_spot_EIA,2025-08-29,Labor Day,-0.924
+WTI_spot_EIA,2025-11-26,Thanksgiving Day,0.961
+WTI_spot_EIA,2025-12-24,Christmas,0.29
+WTI_spot_EIA,2025-12-31,NewYear,-0.917
+WTI_spot_EIA,2026-01-16,"Birthday of Martin Luther King, Jr.",0.457
+WTI_spot_EIA,2026-02-13,Washington's Birthday,-0.048
+WTI_spot_EIA,2026-04-02,Good Friday,11.119
+WTI_spot_EIA,2026-05-22,Memorial Day,0.15
+WTI_spot_EIA,2026-06-18,Juneteenth,-0.372
+WTI_spot_EIA,2026-07-02,July4,-0.014
+WTI_spot_EIA,2026-09-04,Labor Day,0.151
+WTI_spot_EIA,2026-11-25,Thanksgiving Day,2.164
+BRENT_spot_EIA,1987-05-22,Memorial Day,0.542
+BRENT_spot_EIA,1987-07-02,July4,1.423
+BRENT_spot_EIA,1987-09-04,Labor Day,-0.275
+BRENT_spot_EIA,1987-11-25,Thanksgiving Day,-0.841
+BRENT_spot_EIA,1987-12-24,Christmas,-0.87
+BRENT_spot_EIA,1987-12-31,NewYear,-1.401
+BRENT_spot_EIA,1988-01-14,"Birthday of Martin Luther King, Jr.",1.038
+BRENT_spot_EIA,1988-02-12,Washington's Birthday,-2.174
+BRENT_spot_EIA,1988-03-31,Good Friday,-0.318
+BRENT_spot_EIA,1988-05-27,Memorial Day,0.433
+BRENT_spot_EIA,1988-07-01,July4,-1.622
+BRENT_spot_EIA,1988-09-02,Labor Day,-1.06
+BRENT_spot_EIA,1988-11-23,Thanksgiving Day,-0.15
+BRENT_spot_EIA,1988-12-23,Christmas,0.852
+BRENT_spot_EIA,1988-12-30,NewYear,2.075
+BRENT_spot_EIA,1989-01-13,"Birthday of Martin Luther King, Jr.",3.264
+BRENT_spot_EIA,1989-02-17,Washington's Birthday,0.0
+BRENT_spot_EIA,1989-03-23,Good Friday,1.684
+BRENT_spot_EIA,1989-05-26,Memorial Day,-3.022
+BRENT_spot_EIA,1989-07-03,July4,0.656
+BRENT_spot_EIA,1989-09-01,Labor Day,0.756
+BRENT_spot_EIA,1989-11-22,Thanksgiving Day,-0.428
+BRENT_spot_EIA,1989-12-22,Christmas,1.838
+BRENT_spot_EIA,1989-12-29,NewYear,0.959
+BRENT_spot_EIA,1990-01-11,"Birthday of Martin Luther King, Jr.",-0.319
+BRENT_spot_EIA,1990-02-16,Washington's Birthday,-0.101
+BRENT_spot_EIA,1990-04-12,Good Friday,3.268
+BRENT_spot_EIA,1990-05-25,Memorial Day,0.949
+BRENT_spot_EIA,1990-07-03,July4,0.519
+BRENT_spot_EIA,1990-08-31,Labor Day,1.091
+BRENT_spot_EIA,1990-11-21,Thanksgiving Day,1.827
+BRENT_spot_EIA,1990-12-24,Christmas,2.974
+BRENT_spot_EIA,1990-12-31,NewYear,3.354
+BRENT_spot_EIA,1991-01-18,"Birthday of Martin Luther King, Jr.",-9.479
+BRENT_spot_EIA,1991-02-15,Washington's Birthday,-10.488
+BRENT_spot_EIA,1991-03-28,Good Friday,-0.826
+BRENT_spot_EIA,1991-05-24,Memorial Day,0.266
+BRENT_spot_EIA,1991-07-03,July4,-0.27
+BRENT_spot_EIA,1991-08-30,Labor Day,1.133
+BRENT_spot_EIA,1991-11-27,Thanksgiving Day,-0.657
+BRENT_spot_EIA,1991-12-24,Christmas,1.023
+BRENT_spot_EIA,1991-12-31,NewYear,-1.389
+BRENT_spot_EIA,1992-01-17,"Birthday of Martin Luther King, Jr.",-1.071
+BRENT_spot_EIA,1992-02-14,Washington's Birthday,0.54
+BRENT_spot_EIA,1992-04-16,Good Friday,1.882
+BRENT_spot_EIA,1992-05-22,Memorial Day,1.556
+BRENT_spot_EIA,1992-07-02,July4,1.383
+BRENT_spot_EIA,1992-09-04,Labor Day,0.401
+BRENT_spot_EIA,1992-11-25,Thanksgiving Day,0.521
+BRENT_spot_EIA,1992-12-24,Christmas,0.274
+BRENT_spot_EIA,1992-12-31,NewYear,0.112
+BRENT_spot_EIA,1993-01-15,"Birthday of Martin Luther King, Jr.",1.647
+BRENT_spot_EIA,1993-02-12,Washington's Birthday,0.271
+BRENT_spot_EIA,1993-04-08,Good Friday,-0.909
+BRENT_spot_EIA,1993-05-28,Memorial Day,0.0
+BRENT_spot_EIA,1993-07-02,July4,-2.061
+BRENT_spot_EIA,1993-09-03,Labor Day,-1.03
+BRENT_spot_EIA,1993-11-23,Thanksgiving Day,0.0
+BRENT_spot_EIA,1993-12-22,Christmas,1.115
+BRENT_spot_EIA,1994-01-14,"Birthday of Martin Luther King, Jr.",2.545
+BRENT_spot_EIA,1994-02-18,Washington's Birthday,-0.612
+BRENT_spot_EIA,1994-03-29,Good Friday,-7.724
+BRENT_spot_EIA,1994-06-30,July4,2.768
+BRENT_spot_EIA,1994-09-01,Labor Day,1.136
+BRENT_spot_EIA,1994-11-23,Thanksgiving Day,2.614
+BRENT_spot_EIA,1995-01-12,"Birthday of Martin Luther King, Jr.",3.778
+BRENT_spot_EIA,1995-02-17,Washington's Birthday,2.173
+BRENT_spot_EIA,1995-04-13,Good Friday,-4.004
+BRENT_spot_EIA,1995-05-26,Memorial Day,-3.418
+BRENT_spot_EIA,1995-09-01,Labor Day,0.309
+BRENT_spot_EIA,1995-11-22,Thanksgiving Day,1.807
+BRENT_spot_EIA,1995-12-29,NewYear,-0.427
+BRENT_spot_EIA,1996-01-12,"Birthday of Martin Luther King, Jr.",-1.513
+BRENT_spot_EIA,1996-02-15,Washington's Birthday,-0.547
+BRENT_spot_EIA,1996-04-04,Good Friday,-0.382
+BRENT_spot_EIA,1996-05-24,Memorial Day,1.024
+BRENT_spot_EIA,1996-07-02,July4,0.258
+BRENT_spot_EIA,1996-08-30,Labor Day,2.592
+BRENT_spot_EIA,1996-11-27,Thanksgiving Day,1.273
+BRENT_spot_EIA,1996-12-24,Christmas,0.638
+BRENT_spot_EIA,1996-12-31,NewYear,-0.209
+BRENT_spot_EIA,1997-01-17,"Birthday of Martin Luther King, Jr.",-1.888
+BRENT_spot_EIA,1997-02-14,Washington's Birthday,0.44
+BRENT_spot_EIA,1997-03-27,Good Friday,-2.01
+BRENT_spot_EIA,1997-05-23,Memorial Day,0.599
+BRENT_spot_EIA,1997-07-03,July4,-3.452
+BRENT_spot_EIA,1997-08-29,Labor Day,0.391
+BRENT_spot_EIA,1997-11-25,Thanksgiving Day,0.684
+BRENT_spot_EIA,1997-12-24,Christmas,-1.73
+BRENT_spot_EIA,1997-12-30,NewYear,-6.045
+BRENT_spot_EIA,1998-01-16,"Birthday of Martin Luther King, Jr.",0.949
+BRENT_spot_EIA,1998-02-13,Washington's Birthday,0.071
+BRENT_spot_EIA,1998-05-22,Memorial Day,0.28
+BRENT_spot_EIA,1998-07-02,July4,0.929
+BRENT_spot_EIA,1998-09-04,Labor Day,3.349
+BRENT_spot_EIA,1998-11-25,Thanksgiving Day,-0.662
+BRENT_spot_EIA,1998-12-24,Christmas,0.0
+BRENT_spot_EIA,1998-12-31,NewYear,6.357
+BRENT_spot_EIA,1999-01-14,"Birthday of Martin Luther King, Jr.",1.835
+BRENT_spot_EIA,1999-02-11,Washington's Birthday,-0.607
+BRENT_spot_EIA,1999-04-01,Good Friday,-2.796
+BRENT_spot_EIA,1999-11-24,Thanksgiving Day,0.429
+BRENT_spot_EIA,1999-12-23,Christmas,0.28
+BRENT_spot_EIA,2000-01-13,"Birthday of Martin Luther King, Jr.",1.137
+BRENT_spot_EIA,2000-02-18,Washington's Birthday,-1.017
+BRENT_spot_EIA,2000-04-20,Good Friday,0.298
+BRENT_spot_EIA,2000-05-25,Memorial Day,2.244
+BRENT_spot_EIA,2000-07-03,July4,1.805
+BRENT_spot_EIA,2000-09-01,Labor Day,2.813
+BRENT_spot_EIA,2000-11-22,Thanksgiving Day,-0.66
+BRENT_spot_EIA,2000-12-28,NewYear,-1.284
+BRENT_spot_EIA,2001-01-12,"Birthday of Martin Luther King, Jr.",6.216
+BRENT_spot_EIA,2001-02-16,Washington's Birthday,1.063
+BRENT_spot_EIA,2001-04-12,Good Friday,3.988
+BRENT_spot_EIA,2001-05-25,Memorial Day,-0.555
+BRENT_spot_EIA,2001-07-03,July4,-2.48
+BRENT_spot_EIA,2001-08-30,Labor Day,0.112
+BRENT_spot_EIA,2001-11-21,Thanksgiving Day,11.42
+BRENT_spot_EIA,2001-12-24,Christmas,-0.427
+BRENT_spot_EIA,2001-12-31,NewYear,3.753
+BRENT_spot_EIA,2002-03-28,Good Friday,0.836
+BRENT_spot_EIA,2002-05-24,Memorial Day,-1.041
+BRENT_spot_EIA,2002-07-03,July4,-0.195
+BRENT_spot_EIA,2002-08-29,Labor Day,-1.561
+BRENT_spot_EIA,2002-11-25,Thanksgiving Day,3.326
+BRENT_spot_EIA,2002-12-23,Christmas,3.447
+BRENT_spot_EIA,2002-12-30,NewYear,1.683
+BRENT_spot_EIA,2003-01-17,"Birthday of Martin Luther King, Jr.",-2.23
+BRENT_spot_EIA,2003-02-14,Washington's Birthday,0.09
+BRENT_spot_EIA,2003-04-15,Good Friday,0.081
+BRENT_spot_EIA,2003-05-23,Memorial Day,-0.659
+BRENT_spot_EIA,2003-07-03,July4,1.525
+BRENT_spot_EIA,2003-08-29,Labor Day,0.93
+BRENT_spot_EIA,2003-11-26,Thanksgiving Day,0.857
+BRENT_spot_EIA,2003-12-23,Christmas,-1.668
+BRENT_spot_EIA,2003-12-31,NewYear,0.664
+BRENT_spot_EIA,2004-01-16,"Birthday of Martin Luther King, Jr.",-0.541
+BRENT_spot_EIA,2004-04-08,Good Friday,2.752
+BRENT_spot_EIA,2004-05-28,Memorial Day,-0.081
+BRENT_spot_EIA,2004-07-02,July4,-0.618
+BRENT_spot_EIA,2004-09-03,Labor Day,-3.114
+BRENT_spot_EIA,2004-11-24,Thanksgiving Day,-0.953
+BRENT_spot_EIA,2004-12-23,Christmas,-0.371
+BRENT_spot_EIA,2005-01-13,"Birthday of Martin Luther King, Jr.",4.594
+BRENT_spot_EIA,2005-02-18,Washington's Birthday,0.969
+BRENT_spot_EIA,2005-03-24,Good Friday,1.611
+BRENT_spot_EIA,2005-05-27,Memorial Day,-0.583
+BRENT_spot_EIA,2005-07-01,July4,1.897
+BRENT_spot_EIA,2005-09-02,Labor Day,-1.258
+BRENT_spot_EIA,2005-11-23,Thanksgiving Day,-0.885
+BRENT_spot_EIA,2005-12-23,Christmas,-1.78
+BRENT_spot_EIA,2005-12-30,NewYear,1.074
+BRENT_spot_EIA,2006-02-17,Washington's Birthday,2.747
+BRENT_spot_EIA,2006-04-13,Good Friday,-0.216
+BRENT_spot_EIA,2006-05-26,Memorial Day,2.0
+BRENT_spot_EIA,2006-07-03,July4,1.011
+BRENT_spot_EIA,2006-09-01,Labor Day,4.183
+BRENT_spot_EIA,2006-11-22,Thanksgiving Day,-1.461
+BRENT_spot_EIA,2006-12-22,Christmas,-0.338
+BRENT_spot_EIA,2006-12-29,NewYear,-0.757
+BRENT_spot_EIA,2007-01-12,"Birthday of Martin Luther King, Jr.",-3.348
+BRENT_spot_EIA,2007-02-16,Washington's Birthday,4.664
+BRENT_spot_EIA,2007-04-05,Good Friday,1.557
+BRENT_spot_EIA,2007-05-25,Memorial Day,-1.723
+BRENT_spot_EIA,2007-07-03,July4,1.866
+BRENT_spot_EIA,2007-08-31,Labor Day,1.161
+BRENT_spot_EIA,2007-11-21,Thanksgiving Day,0.892
+BRENT_spot_EIA,2007-12-24,Christmas,0.615
+BRENT_spot_EIA,2007-12-31,NewYear,-2.335
+BRENT_spot_EIA,2008-01-18,"Birthday of Martin Luther King, Jr.",0.787
+BRENT_spot_EIA,2008-02-15,Washington's Birthday,1.084
+BRENT_spot_EIA,2008-03-20,Good Friday,-2.796
+BRENT_spot_EIA,2008-05-23,Memorial Day,0.527
+BRENT_spot_EIA,2008-07-03,July4,1.919
+BRENT_spot_EIA,2008-08-29,Labor Day,-0.044
+BRENT_spot_EIA,2008-11-26,Thanksgiving Day,3.957
+BRENT_spot_EIA,2008-12-24,Christmas,-2.325
+BRENT_spot_EIA,2008-12-31,NewYear,1.704
+BRENT_spot_EIA,2009-01-16,"Birthday of Martin Luther King, Jr.",2.599
+BRENT_spot_EIA,2009-02-13,Washington's Birthday,-8.194
+BRENT_spot_EIA,2009-04-09,Good Friday,0.519
+BRENT_spot_EIA,2009-05-22,Memorial Day,1.172
+BRENT_spot_EIA,2009-07-02,July4,-4.057
+BRENT_spot_EIA,2009-09-04,Labor Day,-1.408
+BRENT_spot_EIA,2009-11-25,Thanksgiving Day,1.619
+BRENT_spot_EIA,2009-12-24,Christmas,1.733
+BRENT_spot_EIA,2009-12-31,NewYear,0.374
+BRENT_spot_EIA,2010-01-15,"Birthday of Martin Luther King, Jr.",-0.979
+BRENT_spot_EIA,2010-02-12,Washington's Birthday,-1.189
+BRENT_spot_EIA,2010-04-01,Good Friday,2.812
+BRENT_spot_EIA,2010-05-28,Memorial Day,-0.761
+BRENT_spot_EIA,2010-07-02,July4,0.028
+BRENT_spot_EIA,2010-09-03,Labor Day,0.133
+BRENT_spot_EIA,2010-11-24,Thanksgiving Day,2.622
+BRENT_spot_EIA,2010-12-23,Christmas,0.086
+BRENT_spot_EIA,2011-01-14,"Birthday of Martin Luther King, Jr.",0.0
+BRENT_spot_EIA,2011-02-18,Washington's Birthday,-1.208
+BRENT_spot_EIA,2011-04-21,Good Friday,-0.499
+BRENT_spot_EIA,2011-05-27,Memorial Day,-0.183
+BRENT_spot_EIA,2011-07-01,July4,-1.692
+BRENT_spot_EIA,2011-09-02,Labor Day,-0.438
+BRENT_spot_EIA,2011-11-23,Thanksgiving Day,-0.872
+BRENT_spot_EIA,2011-12-23,Christmas,0.275
+BRENT_spot_EIA,2011-12-30,NewYear,1.123
+BRENT_spot_EIA,2012-01-13,"Birthday of Martin Luther King, Jr.",-2.735
+BRENT_spot_EIA,2012-02-17,Washington's Birthday,-0.256
+BRENT_spot_EIA,2012-04-05,Good Friday,0.439
+BRENT_spot_EIA,2012-05-25,Memorial Day,0.616
+BRENT_spot_EIA,2012-07-03,July4,4.838
+BRENT_spot_EIA,2012-08-31,Labor Day,1.47
+BRENT_spot_EIA,2012-11-21,Thanksgiving Day,0.727
+BRENT_spot_EIA,2012-12-24,Christmas,-0.632
+BRENT_spot_EIA,2012-12-31,NewYear,0.682
+BRENT_spot_EIA,2013-01-18,"Birthday of Martin Luther King, Jr.",0.631
+BRENT_spot_EIA,2013-02-15,Washington's Birthday,-0.912
+BRENT_spot_EIA,2013-03-28,Good Friday,-0.046
+BRENT_spot_EIA,2013-05-24,Memorial Day,0.776
+BRENT_spot_EIA,2013-07-03,July4,2.078
+BRENT_spot_EIA,2013-08-30,Labor Day,-0.804
+BRENT_spot_EIA,2013-11-27,Thanksgiving Day,-0.643
+BRENT_spot_EIA,2013-12-24,Christmas,-0.009
+BRENT_spot_EIA,2013-12-31,NewYear,-0.471
+BRENT_spot_EIA,2014-01-17,"Birthday of Martin Luther King, Jr.",0.921
+BRENT_spot_EIA,2014-02-14,Washington's Birthday,-0.321
+BRENT_spot_EIA,2014-04-17,Good Friday,0.073
+BRENT_spot_EIA,2014-05-23,Memorial Day,-0.631
+BRENT_spot_EIA,2014-07-03,July4,-1.089
+BRENT_spot_EIA,2014-08-29,Labor Day,0.407
+BRENT_spot_EIA,2014-11-26,Thanksgiving Day,-0.296
+BRENT_spot_EIA,2014-12-24,Christmas,-0.677
+BRENT_spot_EIA,2014-12-31,NewYear,-0.594
+BRENT_spot_EIA,2015-01-16,"Birthday of Martin Luther King, Jr.",-0.587
+BRENT_spot_EIA,2015-02-13,Washington's Birthday,7.291
+BRENT_spot_EIA,2015-04-02,Good Friday,0.0
+BRENT_spot_EIA,2015-05-22,Memorial Day,0.0
+BRENT_spot_EIA,2015-07-02,July4,0.13
+BRENT_spot_EIA,2015-09-04,Labor Day,-3.61
+BRENT_spot_EIA,2015-11-25,Thanksgiving Day,-1.848
+BRENT_spot_EIA,2015-12-24,Christmas,3.996
+BRENT_spot_EIA,2015-12-31,NewYear,2.693
+BRENT_spot_EIA,2016-01-15,"Birthday of Martin Luther King, Jr.",-0.139
+BRENT_spot_EIA,2016-02-12,Washington's Birthday,10.34
+BRENT_spot_EIA,2016-03-24,Good Friday,-1.313
+BRENT_spot_EIA,2016-05-27,Memorial Day,-0.868
+BRENT_spot_EIA,2016-07-01,July4,-0.832
+BRENT_spot_EIA,2016-09-02,Labor Day,2.02
+BRENT_spot_EIA,2016-11-23,Thanksgiving Day,0.954
+BRENT_spot_EIA,2016-12-23,Christmas,-0.204
+BRENT_spot_EIA,2016-12-30,NewYear,-0.018
+BRENT_spot_EIA,2017-01-13,"Birthday of Martin Luther King, Jr.",-0.257
+BRENT_spot_EIA,2017-02-17,Washington's Birthday,0.591
+BRENT_spot_EIA,2017-04-13,Good Friday,0.548
+BRENT_spot_EIA,2017-05-26,Memorial Day,-2.699
+BRENT_spot_EIA,2017-07-03,July4,4.354
+BRENT_spot_EIA,2017-09-01,Labor Day,0.873
+BRENT_spot_EIA,2017-11-22,Thanksgiving Day,1.028
+BRENT_spot_EIA,2017-12-22,Christmas,-0.046
+BRENT_spot_EIA,2017-12-29,NewYear,-0.105
+BRENT_spot_EIA,2018-01-12,"Birthday of Martin Luther King, Jr.",-1.023
+BRENT_spot_EIA,2018-02-16,Washington's Birthday,2.291
+BRENT_spot_EIA,2018-03-29,Good Friday,1.306
+BRENT_spot_EIA,2018-05-25,Memorial Day,-2.915
+BRENT_spot_EIA,2018-07-03,July4,-1.095
+BRENT_spot_EIA,2018-08-31,Labor Day,-0.143
+BRENT_spot_EIA,2018-11-21,Thanksgiving Day,0.244
+BRENT_spot_EIA,2018-12-21,Christmas,-1.722
+BRENT_spot_EIA,2018-12-28,NewYear,-1.787
+BRENT_spot_EIA,2019-01-18,"Birthday of Martin Luther King, Jr.",3.659
+BRENT_spot_EIA,2019-02-15,Washington's Birthday,2.578
+BRENT_spot_EIA,2019-04-18,Good Friday,-0.604
+BRENT_spot_EIA,2019-05-24,Memorial Day,-0.57
+BRENT_spot_EIA,2019-07-03,July4,1.291
+BRENT_spot_EIA,2019-08-30,Labor Day,0.743
+BRENT_spot_EIA,2019-11-27,Thanksgiving Day,0.324
+BRENT_spot_EIA,2019-12-24,Christmas,2.623
+BRENT_spot_EIA,2019-12-31,NewYear,-0.776
+BRENT_spot_EIA,2020-01-17,"Birthday of Martin Luther King, Jr.",-0.897
+BRENT_spot_EIA,2020-02-14,Washington's Birthday,1.828
+BRENT_spot_EIA,2020-07-02,July4,2.394
+BRENT_spot_EIA,2020-09-04,Labor Day,-3.792
+BRENT_spot_EIA,2020-11-25,Thanksgiving Day,1.437
+BRENT_spot_EIA,2020-12-24,Christmas,-0.333
+BRENT_spot_EIA,2020-12-31,NewYear,0.946
+BRENT_spot_EIA,2021-01-15,"Birthday of Martin Luther King, Jr.",-1.722
+BRENT_spot_EIA,2021-02-12,Washington's Birthday,2.259
+BRENT_spot_EIA,2021-04-01,Good Friday,0.52
+BRENT_spot_EIA,2021-05-28,Memorial Day,-0.101
+BRENT_spot_EIA,2021-07-02,July4,1.069
+BRENT_spot_EIA,2021-09-03,Labor Day,-0.666
+BRENT_spot_EIA,2021-11-24,Thanksgiving Day,-1.271
+BRENT_spot_EIA,2021-12-23,Christmas,2.102
+BRENT_spot_EIA,2022-01-14,"Birthday of Martin Luther King, Jr.",1.597
+BRENT_spot_EIA,2022-02-18,Washington's Birthday,0.945
+BRENT_spot_EIA,2022-04-14,Good Friday,2.157
+BRENT_spot_EIA,2022-05-27,Memorial Day,1.152
+BRENT_spot_EIA,2022-06-17,Juneteenth,-5.215
+BRENT_spot_EIA,2022-07-01,July4,-0.476
+BRENT_spot_EIA,2022-09-02,Labor Day,0.922
+BRENT_spot_EIA,2022-11-23,Thanksgiving Day,-3.102
+BRENT_spot_EIA,2022-12-23,Christmas,3.606
+BRENT_spot_EIA,2022-12-30,NewYear,2.297
+BRENT_spot_EIA,2023-01-13,"Birthday of Martin Luther King, Jr.",1.017
+BRENT_spot_EIA,2023-02-17,Washington's Birthday,-2.23
+BRENT_spot_EIA,2023-04-06,Good Friday,0.78
+BRENT_spot_EIA,2023-05-26,Memorial Day,0.886
+BRENT_spot_EIA,2023-06-16,Juneteenth,1.333
+BRENT_spot_EIA,2023-07-03,July4,0.013
+BRENT_spot_EIA,2023-09-01,Labor Day,3.082
+BRENT_spot_EIA,2023-11-22,Thanksgiving Day,-0.801
+BRENT_spot_EIA,2023-12-22,Christmas,-0.619
+BRENT_spot_EIA,2023-12-29,NewYear,-1.708
+BRENT_spot_EIA,2024-01-12,"Birthday of Martin Luther King, Jr.",-0.399
+BRENT_spot_EIA,2024-02-16,Washington's Birthday,0.652
+BRENT_spot_EIA,2024-03-28,Good Friday,1.448
+BRENT_spot_EIA,2024-05-24,Memorial Day,-0.416
+BRENT_spot_EIA,2024-06-18,Juneteenth,2.838
+BRENT_spot_EIA,2024-07-03,July4,-0.034
+BRENT_spot_EIA,2024-08-30,Labor Day,-1.655
+BRENT_spot_EIA,2024-11-27,Thanksgiving Day,-0.872
+BRENT_spot_EIA,2024-12-24,Christmas,1.913
+BRENT_spot_EIA,2024-12-31,NewYear,0.458
+BRENT_spot_EIA,2025-01-17,"Birthday of Martin Luther King, Jr.",0.765
+BRENT_spot_EIA,2025-02-14,Washington's Birthday,-0.555
+BRENT_spot_EIA,2025-04-17,Good Friday,2.046
+BRENT_spot_EIA,2025-05-23,Memorial Day,0.832
+BRENT_spot_EIA,2025-06-18,Juneteenth,-0.407
+BRENT_spot_EIA,2025-07-03,July4,-0.537
+BRENT_spot_EIA,2025-08-29,Labor Day,-1.137
+BRENT_spot_EIA,2025-11-26,Thanksgiving Day,1.281
+BRENT_spot_EIA,2025-12-24,Christmas,0.0
+BRENT_spot_EIA,2025-12-31,NewYear,-1.525
+BRENT_spot_EIA,2026-01-16,"Birthday of Martin Luther King, Jr.",1.224
+BRENT_spot_EIA,2026-02-13,Washington's Birthday,0.229
+BRENT_spot_EIA,2026-04-02,Good Friday,6.733
+BRENT_spot_EIA,2026-05-22,Memorial Day,1.002
+BRENT_spot_EIA,2026-06-18,Juneteenth,-1.22
+BRENT_spot_EIA,2026-07-02,July4,-1.025
+BRENT_spot_EIA,2026-09-04,Labor Day,1.711
+BRENT_spot_EIA,2026-11-25,Thanksgiving Day,4.695
+BNO_etf,2010-07-02,July4,-0.652
+BNO_etf,2010-09-03,Labor Day,-0.292
+BNO_etf,2010-11-24,Thanksgiving Day,1.489
+BNO_etf,2010-12-23,Christmas,0.818
+BNO_etf,2011-01-14,"Birthday of Martin Luther King, Jr.",1.611
+BNO_etf,2011-02-18,Washington's Birthday,-0.204
+BNO_etf,2011-04-21,Good Friday,0.085
+BNO_etf,2011-05-27,Memorial Day,-0.052
+BNO_etf,2011-07-01,July4,-0.441
+BNO_etf,2011-09-02,Labor Day,-1.428
+BNO_etf,2011-11-23,Thanksgiving Day,-1.757
+BNO_etf,2011-12-23,Christmas,0.0
+BNO_etf,2011-12-30,NewYear,-0.387
+BNO_etf,2012-01-13,"Birthday of Martin Luther King, Jr.",0.455
+BNO_etf,2012-02-17,Washington's Birthday,-0.441
+BNO_etf,2012-04-05,Good Friday,0.615
+BNO_etf,2012-05-25,Memorial Day,0.146
+BNO_etf,2012-07-03,July4,3.609
+BNO_etf,2012-08-31,Labor Day,1.625
+BNO_etf,2012-11-21,Thanksgiving Day,0.832
+BNO_etf,2012-12-24,Christmas,-0.385
+BNO_etf,2012-12-31,NewYear,0.502
+BNO_etf,2013-01-18,"Birthday of Martin Luther King, Jr.",0.786
+BNO_etf,2013-02-15,Washington's Birthday,-0.169
+BNO_etf,2013-03-28,Good Friday,0.144
+BNO_etf,2013-05-24,Memorial Day,0.038
+BNO_etf,2013-07-03,July4,1.785
+BNO_etf,2013-08-30,Labor Day,-0.227
+BNO_etf,2013-11-27,Thanksgiving Day,0.641
+BNO_etf,2013-12-24,Christmas,0.568
+BNO_etf,2013-12-31,NewYear,1.412
+BNO_etf,2014-01-17,"Birthday of Martin Luther King, Jr.",0.645
+BNO_etf,2014-02-14,Washington's Birthday,0.347
+BNO_etf,2014-04-17,Good Friday,0.137
+BNO_etf,2014-05-23,Memorial Day,0.09
+BNO_etf,2014-07-03,July4,-0.201
+BNO_etf,2014-08-29,Labor Day,0.511
+BNO_etf,2014-11-26,Thanksgiving Day,-0.716
+BNO_etf,2014-12-24,Christmas,-2.198
+BNO_etf,2014-12-31,NewYear,1.024
+BNO_etf,2015-01-16,"Birthday of Martin Luther King, Jr.",3.846
+BNO_etf,2015-02-13,Washington's Birthday,3.502
+BNO_etf,2015-04-02,Good Friday,-2.746
+BNO_etf,2015-05-22,Memorial Day,-1.462
+BNO_etf,2015-07-02,July4,-0.407
+BNO_etf,2015-09-04,Labor Day,-2.597
+BNO_etf,2015-11-25,Thanksgiving Day,0.392
+BNO_etf,2015-12-24,Christmas,-0.322
+BNO_etf,2015-12-31,NewYear,2.17
+BNO_etf,2016-01-15,"Birthday of Martin Luther King, Jr.",-5.583
+BNO_etf,2016-02-12,Washington's Birthday,4.747
+BNO_etf,2016-03-24,Good Friday,-0.318
+BNO_etf,2016-05-27,Memorial Day,0.066
+BNO_etf,2016-07-01,July4,1.747
+BNO_etf,2016-09-02,Labor Day,1.862
+BNO_etf,2016-11-23,Thanksgiving Day,0.143
+BNO_etf,2016-12-23,Christmas,0.783
+BNO_etf,2016-12-30,NewYear,-0.064
+BNO_etf,2017-01-13,"Birthday of Martin Luther King, Jr.",-0.775
+BNO_etf,2017-02-17,Washington's Birthday,0.131
+BNO_etf,2017-04-13,Good Friday,0.133
+BNO_etf,2017-05-26,Memorial Day,1.888
+BNO_etf,2017-07-03,July4,1.0
+BNO_etf,2017-09-01,Labor Day,-0.071
+BNO_etf,2017-11-22,Thanksgiving Day,1.071
+BNO_etf,2017-12-22,Christmas,0.458
+BNO_etf,2017-12-29,NewYear,0.556
+BNO_etf,2018-01-12,"Birthday of Martin Luther King, Jr.",0.851
+BNO_etf,2018-02-16,Washington's Birthday,0.68
+BNO_etf,2018-03-29,Good Friday,0.631
+BNO_etf,2018-05-25,Memorial Day,-3.097
+BNO_etf,2018-07-03,July4,-0.092
+BNO_etf,2018-08-31,Labor Day,-0.092
+BNO_etf,2018-11-21,Thanksgiving Day,1.467
+BNO_etf,2018-12-24,Christmas,-3.098
+BNO_etf,2018-12-31,NewYear,2.268
+BNO_etf,2019-01-18,"Birthday of Martin Luther King, Jr.",2.316
+BNO_etf,2019-02-15,Washington's Birthday,2.568
+BNO_etf,2019-04-18,Good Friday,0.442
+BNO_etf,2019-05-24,Memorial Day,1.753
+BNO_etf,2019-07-03,July4,1.081
+BNO_etf,2019-08-30,Labor Day,-2.759
+BNO_etf,2019-11-27,Thanksgiving Day,-0.355
+BNO_etf,2019-12-24,Christmas,0.577
+BNO_etf,2019-12-31,NewYear,-1.091
+BNO_etf,2020-01-17,"Birthday of Martin Luther King, Jr.",0.537
+BNO_etf,2020-02-14,Washington's Birthday,1.322
+BNO_etf,2020-07-02,July4,2.011
+BNO_etf,2020-09-04,Labor Day,-3.635
+BNO_etf,2020-11-25,Thanksgiving Day,1.676
+BNO_etf,2020-12-24,Christmas,0.314
+BNO_etf,2020-12-31,NewYear,0.39
+BNO_etf,2021-01-15,"Birthday of Martin Luther King, Jr.",-2.495
+BNO_etf,2021-02-12,Washington's Birthday,2.835
+BNO_etf,2021-04-01,Good Friday,2.708
+BNO_etf,2021-05-28,Memorial Day,-0.17
+BNO_etf,2021-07-02,July4,0.925
+BNO_etf,2021-09-03,Labor Day,-0.316
+BNO_etf,2021-11-24,Thanksgiving Day,-0.731
+BNO_etf,2021-12-23,Christmas,1.53
+BNO_etf,2022-01-14,"Birthday of Martin Luther King, Jr.",3.024
+BNO_etf,2022-02-18,Washington's Birthday,0.756
+BNO_etf,2022-04-14,Good Friday,2.225
+BNO_etf,2022-05-27,Memorial Day,1.351
+BNO_etf,2022-06-17,Juneteenth,-4.91
+BNO_etf,2022-07-01,July4,1.833
+BNO_etf,2022-09-02,Labor Day,1.034
+BNO_etf,2022-11-23,Thanksgiving Day,-3.833
+BNO_etf,2022-12-23,Christmas,2.961
+BNO_etf,2022-12-30,NewYear,2.762
+BNO_etf,2023-01-13,"Birthday of Martin Luther King, Jr.",1.737
+BNO_etf,2023-02-17,Washington's Birthday,-2.006
+BNO_etf,2023-04-06,Good Friday,0.177
+BNO_etf,2023-05-26,Memorial Day,1.207
+BNO_etf,2023-06-16,Juneteenth,1.253
+BNO_etf,2023-07-03,July4,-0.196
+BNO_etf,2023-09-01,Labor Day,2.423
+BNO_etf,2023-11-22,Thanksgiving Day,-1.195
+BNO_etf,2023-12-22,Christmas,-0.427
+BNO_etf,2023-12-29,NewYear,-0.619
+BNO_etf,2024-01-12,"Birthday of Martin Luther King, Jr.",0.722
+BNO_etf,2024-02-16,Washington's Birthday,0.504
+BNO_etf,2024-03-28,Good Friday,1.398
+BNO_etf,2024-05-24,Memorial Day,0.99
+BNO_etf,2024-06-18,Juneteenth,1.076
+BNO_etf,2024-07-03,July4,0.214
+BNO_etf,2024-08-30,Labor Day,-2.475
+BNO_etf,2024-11-27,Thanksgiving Day,0.208
+BNO_etf,2024-12-24,Christmas,0.683
+BNO_etf,2024-12-31,NewYear,0.1
+BNO_etf,2025-01-17,"Birthday of Martin Luther King, Jr.",-0.73
+BNO_etf,2025-02-14,Washington's Birthday,-0.584
+BNO_etf,2025-04-17,Good Friday,2.286
+BNO_etf,2025-05-23,Memorial Day,1.138
+BNO_etf,2025-06-18,Juneteenth,-0.061
+BNO_etf,2025-07-03,July4,-0.397
+BNO_etf,2025-08-29,Labor Day,-0.361
+BNO_etf,2025-11-26,Thanksgiving Day,1.052
+BNO_etf,2025-12-24,Christmas,-0.243
+BNO_etf,2025-12-31,NewYear,-0.701
+BNO_etf,2026-01-16,"Birthday of Martin Luther King, Jr.",0.879
+BNO_etf,2026-02-13,Washington's Birthday,0.031
+BNO_etf,2026-04-02,Good Friday,7.53
+BNO_etf,2026-05-22,Memorial Day,-1.008
+BNO_etf,2026-06-18,Juneteenth,0.897
+BNO_etf,2026-07-02,July4,0.66
+BNO_etf,2026-09-04,Labor Day,0.376
+BNO_etf,2026-11-25,Thanksgiving Day,2.857

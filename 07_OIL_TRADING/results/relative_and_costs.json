@@ -1,0 +1,70 @@
+{
+ "weekend_gap_Fri_close_to_Mon_open": {
+  "n": 962,
+  "mean_pct": -0.126,
+  "t": -2.09
+ },
+ "weekday_overnight_gap": {
+  "n": 4168,
+  "mean_pct": 0.023,
+  "t": 0.89
+ },
+ "weekend_note": "going flat Fri->Mon saves ~0.04% swap (3 of 7 nights) but costs 0.07% spread; worth it only if the weekend gap averages below about -0.03%",
+ "brent_wti_rv": {
+  "z20_h5": {
+   "IS_t": -2.9,
+   "OOS_t": -2.16,
+   "OOS_ann_return": -0.1203,
+   "OOS_time_in_market": 0.48,
+   "p_family": 0.825
+  },
+  "z20_h10": {
+   "IS_t": -2.82,
+   "OOS_t": -0.47,
+   "OOS_ann_return": -0.0266,
+   "OOS_time_in_market": 0.63,
+   "p_family": 0.273
+  },
+  "z20_h20": {
+   "IS_t": -2.28,
+   "OOS_t": -2.41,
+   "OOS_ann_return": -0.1393,
+   "OOS_time_in_market": 0.8,
+   "p_family": 0.907
+  },
+  "z60_h5": {
+   "IS_t": -2.53,
+   "OOS_t": -1.66,
+   "OOS_ann_return": -0.0922,
+   "OOS_time_in_market": 0.43,
+   "p_family": 0.54
+  },
+  "z60_h10": {
+   "IS_t": -2.62,
+   "OOS_t": -1.91,
+   "OOS_ann_return": -0.1078,
+   "OOS_time_in_market": 0.52,
+   "p_family": 0.68
+  },
+  "z60_h20": {
+   "IS_t": -2.54,
+   "OOS_t": -1.85,
+   "OOS_ann_return": -0.1052,
+   "OOS_time_in_market": 0.64,
+   "p_family": 0.647
+  }
+ },
+ "brent_wti_daily_relative_vol_pct": 0.97,
+ "carry_with_swap_0.02pct_day": {
+  "OOS_ann_return": 0.0965,
+  "OOS_sharpe": 0.54,
+  "full_ann_return": 0.0658,
+  "full_sharpe": 0.43
+ },
+ "carry_swap_free": {
+  "OOS_ann_return": 0.1157,
+  "OOS_sharpe": 0.65,
+  "full_ann_return": 0.0819,
+  "full_sharpe": 0.54
+ }
+}

@@ -1,0 +1,5 @@
+{
+ "n_null": 3000,
+ "null_best_oos_net_t_95pct": 2.22,
+ "null_best_all_abs_t_95pct": 3.28
+}
