@@ -11,10 +11,12 @@ Rule (tested in carry_final.py):
 The front contract switches to the next one 5 business days before its last trading day,
 roughly when CFD brokers roll.
 
-Pre-holiday trade (holiday_effect.py, calendar_micro.py, holiday_overlay.py):
-  buy just before the 14:30 New York settlement on the session BEFORE the last session before a NYMEX holiday,
-  sell just before the 14:30 settlement of that last session (one night). Same size as the carry position,
-  added on top of it. 40 years: +0.47% per trade before costs, 62% winners, ~10 trades a year.
+Pre-holiday trade (holiday_effect.py, calendar_micro.py, holiday_overlay.py, exness_practical.py):
+  on the last session before a NYMEX holiday, buy at 11:00 New York and sell just before the 14:30 settlement
+  (13:15 on the early-close days Dec 24 and Jul 3). Same size as the carry position, added on top of it.
+  40 years of daily data: the rise is in that last session (+0.47% per trade before costs, 62% winners, ~10 a year).
+  Exness's own bid/ask, 2019-2026 (67 trades): 11:00 -> 14:25 made +0.45% a trade after the spread, 69% winners,
+  in both halves, with half the swings of the old overnight version (in at 14:25 the session before).
 """
 import argparse
 import datetime as dt
@@ -146,15 +148,17 @@ def main():
     if long:
         print(f"⚠️ يوم التحويل ده الفرق حوالي {spread * barrels:.2f}$ على حجمك. اتأكد إن البروكر بيرجّعه (Rollover adjustment)، "
               "ولو مش بيرجّعه اقفل الصفقة قبل التحويل وافتحها بعده (roll_adjustment.py).")
+        print("   لو البروكر Exness: مفيش قفزة يوم التحويل، السعر بيتنقل للعقد الجديد بالتدريج كل يوم. "
+              "فمكسب الـ Backwardation مش في السعر، وبييجي من الـ Swap بس (exness_price_construction.py).")
 
     hb = exposure * a.equity / p1
-    print("\n🎯 صفقة ما قبل الإجازة (شراء ليلة واحدة، فوق صفقة الـ carry لو موجودة):")
+    print("\n🎯 صفقة ما قبل الإجازة (شراء كام ساعة في نفس اليوم، فوق صفقة الـ carry لو موجودة):")
     for entry_day, exit_day, name, h in holiday_trades(today):
         tag = "  ⬅️ النهارده!" if today in (entry_day, exit_day) else ""
         early = (exit_day.month, exit_day.day) in {(12, 24), (7, 3)}       # early-close sessions: exit sooner
         out_t = cairo(exit_day, "13:15" if early else "14:25")
-        print(f"  • {HOL_AR.get(name, name)} ({h}): اشتري {entry_day} الساعة {cairo(entry_day)} بتوقيت القاهرة، "
-              f"وبيع {exit_day} الساعة {out_t}{' (السوق بيقفل بدري اليوم ده)' if early else ''}. الحجم {hb:.2f} برميل.{tag}")
+        print(f"  • {HOL_AR.get(name, name)} ({h}): يوم {exit_day} اشتري الساعة {cairo(exit_day, '11:00')} بتوقيت القاهرة "
+              f"وبيع الساعة {out_t}{' (السوق بيقفل بدري اليوم ده، والأثر فيه ضعيف)' if early else ''}. الحجم {hb:.2f} برميل.{tag}")
 
 
 if __name__ == "__main__":

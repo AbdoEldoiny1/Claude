@@ -1,10 +1,12 @@
 """Phase B (hourly): intraday 'small edges' on the WTI CFD itself, with REAL bid/ask, 2018-2026.
 
 Data: Dukascopy hourly BID and ASK candles of LIGHTCMDUSD (the CFD), from duka_hourly.py.
-    python3 intraday_hourly.py <folder with LIGHTCMDUSD_H1.parquet> [output.json]
+    python3 intraday_hourly.py <folder with LIGHTCMDUSD_H1.parquet> [output.json]   (roll gaps go to cfd_roll_gaps<suffix>.csv next to it)
 Preview on Yahoo's hourly front future (2024-07 on; no bid/ask, so an assumed 0.05% spread; split in the middle;
 the two sessions around each contract switch are removed):
     python3 intraday_hourly.py --yahoo ../data/CLF_1h.csv [output.json]
+    python3 intraday_hourly.py <folder> [output.json] --continuous   for a CFD whose price has no contract-switch jumps
+        (Exness USOIL, see exness_price_construction.py): the roll search still runs and is reported, nothing is removed.
 Times are New York time. A long buys at the ASK and sells at the BID (the real spread of that hour).
 Split: IS 2018-2022, OOS 2023-2026. 2020-03-15 .. 2020-06-15 (negative prices) is left out everywhere.
 
@@ -41,6 +43,7 @@ from calendars import nymex_holidays, pre_holiday_days  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 YAHOO = "--yahoo" in sys.argv
+CONTINUOUS = "--continuous" in sys.argv                             # a CFD price with no contract-switch jumps (Exness)
 ARGS = [a for a in sys.argv[1:] if not a.startswith("--")]
 SRC = ARGS[0] if ARGS else "."
 OUT = ARGS[1] if len(ARGS) > 1 else os.path.join(ROOT, "results", "intraday_yahoo_preview.json" if YAHOO else "intraday_hourly.json")
@@ -77,7 +80,10 @@ bad = np.asarray((naive >= SKIP[0]) & (naive < SKIP[1]))
 HOL = nymex_holidays("2016-01-01", "2027-12-31").index
 tdays = pd.bdate_range("2016-01-01", "2027-06-30")
 tdays = tdays[~tdays.isin(HOL)]
-res = {"data": dict(source="Yahoo CL=F hourly (preview, assumed 0.05% spread)" if YAHOO else "Dukascopy LIGHTCMDUSD hourly bid/ask",
+LABEL = "Dukascopy LIGHTCMDUSD hourly bid/ask"
+if not YAHOO and os.path.exists(os.path.join(SRC, "SOURCE")):                # e.g. exness_ticks.py writes its own label
+    LABEL = open(os.path.join(SRC, "SOURCE")).read().strip()
+res = {"data": dict(source="Yahoo CL=F hourly (preview, assumed 0.05% spread)" if YAHOO else LABEL,
                     first=str(h.index[0]), last=str(h.index[-1]), bars=int(len(h)), IS_OOS_split=str(CUT.date()),
                     median_spread_usd=r2(h.spr.median(), 4), median_spread_pct=r2((h.spr / h.mc).median() * 100, 4))}
 
@@ -158,7 +164,7 @@ else:
     M = np.array(M).reshape(-1, 2)
     # one row per contract roll: the gap is log(next contract / expiring one), a monthly reading of the curve
     pd.DataFrame(GAPS, columns=["last_trading_day", "roll_bar_new_york", "gap_log", "eia_c2_c1_log"]).to_csv(
-        os.path.join(os.path.dirname(os.path.abspath(OUT)), "cfd_roll_gaps.csv"), index=False)
+        os.path.join(os.path.dirname(os.path.abspath(OUT)), "cfd_roll_gaps" + (lambda s: s[len("intraday_hourly"):] if s.startswith("intraday_hourly") else "_" + s)(os.path.splitext(os.path.basename(OUT))[0]) + ".csv"), index=False)
 
     yahoo = {}
     try:                                                            # later years: CFD vs Yahoo's hourly front contract
@@ -192,6 +198,10 @@ else:
                  if use_rule else "no consistent roll schedule found; only bars that look like a roll gap are removed"),
         median_abs_gap_pct=r2(np.nanmedian(np.abs(M[:, 0])) * 100, 3) if len(M) else None,
         yahoo_check_2024_on=yahoo)
+if CONTINUOUS and not YAHOO:                                        # exness_price_construction.py: the price slides
+    res["H6_roll"]["continuous_source"] = (f"--continuous: no bar removed (the {len(set(roll_bars))} bars the search flagged are "
+                                           "market moves; this CFD price slides between contracts with no jump)")
+    roll_bars = []
 h["jump"] = False
 h.iloc[roll_bars, h.columns.get_loc("jump")] = True
 excl = h.jump.values | bad
