@@ -4,6 +4,8 @@ Account assumption (to be checked in MT5 -> XAUUSDc -> Specification): 1 lot = 1
 on a standard account), smallest order 0.01 lot = 0.01 oz, so one step is 0.01 oz: about 38$ of gold at 3,800$
 (1.2 times a 31$ account). Positions are whole steps; a size that rounds to zero steps is not traded.
 Parts:
+  yearend   the holiday trade on Christmas and New Year only: the part that holds against normal days near it in
+            every sample (holiday_placebo_gold.py)
   holiday   on each CME/NYSE holiday (holiday_timing_gold.py): buy at the ask at 16:00 New York (23:00 Cairo) on the
             session before the pre-holiday session, sell at the bid at 03:00 New York (10:00 Cairo) on the session
             after the holiday. Size: exposure = min(cap, target / realised vol), target and cap per risk level.
@@ -54,31 +56,37 @@ trend = trend_gld.reindex(X.index.union(trend_gld.index)).ffill().reindex(X.inde
 
 # holiday events: P0 = the session before the pre-holiday one, Q = the session after the holiday
 hol = nymex_holidays("2015-08-01", "2026-12-31")
+YEAR_END = {"Christmas", "NewYear"}
 EV = []
-for h in hol.index:
+for h, hname in hol.items():
     before, after = S[S < h], S[S > h]
     if len(before) >= 2 and len(after) and (h - before[-1]).days <= 4 and (after[0] - h).days <= 4:
         p0, q = before[-2], after[0]
         ja, jb = at(p0 + pd.Timedelta(hours=16)), at(q + pd.Timedelta(hours=3))
         if ja >= 0 and jb >= 0:
-            EV.append(dict(entry_day=p0, exit_day=q, ask=AO[ja], bid=BO[jb],
+            EV.append(dict(entry_day=p0, exit_day=q, ask=AO[ja], bid=BO[jb], holiday=hname,
                            days=(q + pd.Timedelta(hours=3) - p0 - pd.Timedelta(hours=16)).total_seconds() / 86400))
 EV = pd.DataFrame(EV)
 
 
 def run(start, parts, level, swap_year, end=None):
-    """Equity path from 31$ at `start`: parts = {"holiday", "trend"}."""
+    """Equity path from 31$ at `start`: parts = {"holiday" (every holiday) or "yearend" (Christmas and New Year
+    only, holiday_placebo_gold.py), "trend"}."""
     xs = X.loc[start:end]
     eq, oz, peak, mdd = EQUITY, 0.0, EQUITY, 0.0
     path, trades = {}, []
-    ev = EV[(EV.entry_day >= xs.index[0]) & (EV.exit_day <= xs.index[-1])].set_index("exit_day")
+    ev = EV[(EV.entry_day >= xs.index[0]) & (EV.exit_day <= xs.index[-1])]
+    if "yearend" in parts:
+        ev = ev[ev["holiday"].isin(YEAR_END)]
+    ev = ev.set_index("exit_day")
+    hol_on = "holiday" in parts or "yearend" in parts
     tgt_h, cap_h = LEVELS[level]
     tgt_t, cap_t = TREND_LEVELS[level]
     prev_mid = None
     for d, row in xs.iterrows():
         if prev_mid is not None and oz:
             eq += oz * (row.mid - prev_mid) - oz * prev_mid * swap_year / 365 * max(1, (d - prev_d).days)
-        if "holiday" in parts and d in ev.index:
+        if hol_on and d in ev.index:
             e = ev.loc[[d]].iloc[0]
             v = rv.get(e.entry_day, np.nan)
             eq_in = path.get(e.entry_day, eq)                   # sized on the equity at the entry
@@ -115,7 +123,7 @@ res = {"data": f"Exness XAUUSDc 15:59 marks {X.index[0].date()} .. {X.index[-1].
 starts = ["2016-02-01", "2019-01-01", "2021-01-01", "2024-01-01", "2025-01-01"]
 for swap in (0.0, 0.03, 0.06):
     block = {}
-    for parts in (("holiday",), ("trend",), ("holiday", "trend")):
+    for parts in (("holiday",), ("yearend",), ("trend",), ("holiday", "trend")):
         for level in LEVELS:
             key = "+".join(parts) + "_" + level
             block[key] = {s: run(s, parts, level, swap)[0] for s in starts}
@@ -134,7 +142,7 @@ for swap in (0.0, 0.03, 0.06):
 # every 12-month stretch (no swap and 3%)
 roll = {}
 for swap in (0.0, 0.03):
-    for parts in (("holiday",), ("trend",), ("holiday", "trend")):
+    for parts in (("holiday",), ("yearend",), ("trend",), ("holiday", "trend")):
         for level in ("medium", "high"):
             finals = []
             for s in pd.date_range("2016-02-01", X.index[-1] - pd.DateOffset(months=12), freq="MS"):

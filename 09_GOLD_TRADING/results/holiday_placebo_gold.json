@@ -1,0 +1,980 @@
+{
+ "exness_trade": {
+  "what": "buy XAUUSDc at the ask 16:00 New York on P0, sell at the bid 03:00 on Q; log return after the spread",
+  "holidays": 105,
+  "normal_windows": 2281,
+  "holiday_mean": {
+   "n": 105,
+   "mean_pct": 0.356,
+   "median_pct": 0.407,
+   "t": 3.341,
+   "winners": 0.676
+  },
+  "normal_mean": {
+   "n": 2281,
+   "mean_pct": 0.044,
+   "median_pct": 0.045,
+   "t": 1.782,
+   "winners": 0.52
+  },
+  "all": {
+   "within_21_days": {
+    "events": 105,
+    "holiday_mean_pct": 0.356,
+    "nearby_normal_mean_pct": 0.049,
+    "nearby_windows_median": 23,
+    "excess": {
+     "n": 105,
+     "mean_pct": 0.307,
+     "median_pct": 0.27,
+     "t": 2.893,
+     "winners": 0.648
+    },
+    "placebo_p": 0.003
+   },
+   "within_45_days": {
+    "events": 105,
+    "holiday_mean_pct": 0.356,
+    "nearby_normal_mean_pct": 0.066,
+    "nearby_windows_median": 47,
+    "excess": {
+     "n": 105,
+     "mean_pct": 0.29,
+     "median_pct": 0.308,
+     "t": 2.712,
+     "winners": 0.638
+    },
+    "placebo_p": 0.005
+   },
+   "within_90_days": {
+    "events": 105,
+    "holiday_mean_pct": 0.356,
+    "nearby_normal_mean_pct": 0.049,
+    "nearby_windows_median": 99,
+    "excess": {
+     "n": 105,
+     "mean_pct": 0.307,
+     "median_pct": 0.329,
+     "t": 2.88,
+     "winners": 0.657
+    },
+    "placebo_p": 0.004
+   }
+  },
+  "first_half": {
+   "within_21_days": {
+    "events": 49,
+    "holiday_mean_pct": 0.258,
+    "nearby_normal_mean_pct": 0.035,
+    "nearby_windows_median": 25,
+    "excess": {
+     "n": 49,
+     "mean_pct": 0.224,
+     "median_pct": 0.27,
+     "t": 1.419,
+     "winners": 0.612
+    },
+    "placebo_p": 0.042
+   },
+   "within_45_days": {
+    "events": 49,
+    "holiday_mean_pct": 0.258,
+    "nearby_normal_mean_pct": 0.03,
+    "nearby_windows_median": 47,
+    "excess": {
+     "n": 49,
+     "mean_pct": 0.228,
+     "median_pct": 0.259,
+     "t": 1.432,
+     "winners": 0.612
+    },
+    "placebo_p": 0.042
+   },
+   "within_90_days": {
+    "events": 49,
+    "holiday_mean_pct": 0.258,
+    "nearby_normal_mean_pct": 0.013,
+    "nearby_windows_median": 99,
+    "excess": {
+     "n": 49,
+     "mean_pct": 0.245,
+     "median_pct": 0.314,
+     "t": 1.572,
+     "winners": 0.633
+    },
+    "placebo_p": 0.034
+   }
+  },
+  "second_half": {
+   "within_21_days": {
+    "events": 56,
+    "holiday_mean_pct": 0.441,
+    "nearby_normal_mean_pct": 0.061,
+    "nearby_windows_median": 22,
+    "excess": {
+     "n": 56,
+     "mean_pct": 0.379,
+     "median_pct": 0.268,
+     "t": 2.639,
+     "winners": 0.679
+    },
+    "placebo_p": 0.018
+   },
+   "within_45_days": {
+    "events": 56,
+    "holiday_mean_pct": 0.441,
+    "nearby_normal_mean_pct": 0.097,
+    "nearby_windows_median": 47,
+    "excess": {
+     "n": 56,
+     "mean_pct": 0.344,
+     "median_pct": 0.356,
+     "t": 2.373,
+     "winners": 0.661
+    },
+    "placebo_p": 0.032
+   },
+   "within_90_days": {
+    "events": 56,
+    "holiday_mean_pct": 0.441,
+    "nearby_normal_mean_pct": 0.081,
+    "nearby_windows_median": 99,
+    "excess": {
+     "n": 56,
+     "mean_pct": 0.36,
+     "median_pct": 0.384,
+     "t": 2.459,
+     "winners": 0.679
+    },
+    "placebo_p": 0.025
+   }
+  },
+  "without_christmas_new_year": {
+   "within_21_days": {
+    "events": 84,
+    "holiday_mean_pct": 0.248,
+    "nearby_normal_mean_pct": 0.034,
+    "nearby_windows_median": 25,
+    "excess": {
+     "n": 84,
+     "mean_pct": 0.215,
+     "median_pct": 0.18,
+     "t": 1.69,
+     "winners": 0.583
+    },
+    "placebo_p": 0.059
+   },
+   "within_45_days": {
+    "events": 84,
+    "holiday_mean_pct": 0.248,
+    "nearby_normal_mean_pct": 0.054,
+    "nearby_windows_median": 48,
+    "excess": {
+     "n": 84,
+     "mean_pct": 0.194,
+     "median_pct": 0.226,
+     "t": 1.515,
+     "winners": 0.571
+    },
+    "placebo_p": 0.068
+   },
+   "within_90_days": {
+    "events": 84,
+    "holiday_mean_pct": 0.248,
+    "nearby_normal_mean_pct": 0.041,
+    "nearby_windows_median": 98,
+    "excess": {
+     "n": 84,
+     "mean_pct": 0.208,
+     "median_pct": 0.153,
+     "t": 1.625,
+     "winners": 0.583
+    },
+    "placebo_p": 0.057
+   }
+  },
+  "without_christmas_new_year_first_half": {
+   "within_21_days": {
+    "events": 37,
+    "holiday_mean_pct": 0.082,
+    "nearby_normal_mean_pct": 0.042,
+    "nearby_windows_median": 25,
+    "excess": {
+     "n": 37,
+     "mean_pct": 0.04,
+     "median_pct": 0.02,
+     "t": 0.21,
+     "winners": 0.514
+    },
+    "placebo_p": 0.386
+   },
+   "within_45_days": {
+    "events": 37,
+    "holiday_mean_pct": 0.082,
+    "nearby_normal_mean_pct": 0.035,
+    "nearby_windows_median": 48,
+    "excess": {
+     "n": 37,
+     "mean_pct": 0.047,
+     "median_pct": 0.033,
+     "t": 0.238,
+     "winners": 0.514
+    },
+    "placebo_p": 0.38
+   },
+   "within_90_days": {
+    "events": 37,
+    "holiday_mean_pct": 0.082,
+    "nearby_normal_mean_pct": 0.016,
+    "nearby_windows_median": 98,
+    "excess": {
+     "n": 37,
+     "mean_pct": 0.066,
+     "median_pct": 0.085,
+     "t": 0.344,
+     "winners": 0.541
+    },
+    "placebo_p": 0.332
+   }
+  },
+  "without_christmas_new_year_second_half": {
+   "within_21_days": {
+    "events": 47,
+    "holiday_mean_pct": 0.379,
+    "nearby_normal_mean_pct": 0.027,
+    "nearby_windows_median": 25,
+    "excess": {
+     "n": 47,
+     "mean_pct": 0.352,
+     "median_pct": 0.234,
+     "t": 2.092,
+     "winners": 0.638
+    },
+    "placebo_p": 0.047
+   },
+   "within_45_days": {
+    "events": 47,
+    "holiday_mean_pct": 0.379,
+    "nearby_normal_mean_pct": 0.069,
+    "nearby_windows_median": 47,
+    "excess": {
+     "n": 47,
+     "mean_pct": 0.311,
+     "median_pct": 0.338,
+     "t": 1.833,
+     "winners": 0.617
+    },
+    "placebo_p": 0.055
+   },
+   "within_90_days": {
+    "events": 47,
+    "holiday_mean_pct": 0.379,
+    "nearby_normal_mean_pct": 0.06,
+    "nearby_windows_median": 99,
+    "excess": {
+     "n": 47,
+     "mean_pct": 0.319,
+     "median_pct": 0.238,
+     "t": 1.863,
+     "winners": 0.617
+    },
+    "placebo_p": 0.05
+   }
+  },
+  "christmas_new_year_only": {
+   "within_21_days": {
+    "events": 21,
+    "holiday_mean_pct": 0.784,
+    "nearby_normal_mean_pct": 0.11,
+    "nearby_windows_median": 16,
+    "excess": {
+     "n": 21,
+     "mean_pct": 0.674,
+     "median_pct": 0.755,
+     "t": 5.402,
+     "winners": 0.905
+    },
+    "placebo_p": 0.0
+   },
+   "within_45_days": {
+    "events": 21,
+    "holiday_mean_pct": 0.784,
+    "nearby_normal_mean_pct": 0.112,
+    "nearby_windows_median": 42,
+    "excess": {
+     "n": 21,
+     "mean_pct": 0.672,
+     "median_pct": 0.676,
+     "t": 5.53,
+     "winners": 0.905
+    },
+    "placebo_p": 0.008
+   },
+   "within_90_days": {
+    "events": 21,
+    "holiday_mean_pct": 0.784,
+    "nearby_normal_mean_pct": 0.083,
+    "nearby_windows_median": 99,
+    "excess": {
+     "n": 21,
+     "mean_pct": 0.702,
+     "median_pct": 0.705,
+     "t": 6.026,
+     "winners": 0.952
+    },
+    "placebo_p": 0.004
+   }
+  },
+  "christmas_new_year_first_half": {
+   "within_21_days": {
+    "events": 12,
+    "holiday_mean_pct": 0.801,
+    "nearby_normal_mean_pct": 0.013,
+    "nearby_windows_median": 15,
+    "excess": {
+     "n": 12,
+     "mean_pct": 0.788,
+     "median_pct": 0.962,
+     "t": 4.546,
+     "winners": 0.917
+    },
+    "placebo_p": 0.0
+   },
+   "within_45_days": {
+    "events": 12,
+    "holiday_mean_pct": 0.801,
+    "nearby_normal_mean_pct": 0.014,
+    "nearby_windows_median": 41,
+    "excess": {
+     "n": 12,
+     "mean_pct": 0.787,
+     "median_pct": 0.878,
+     "t": 4.839,
+     "winners": 0.917
+    },
+    "placebo_p": 0.0
+   },
+   "within_90_days": {
+    "events": 12,
+    "holiday_mean_pct": 0.801,
+    "nearby_normal_mean_pct": 0.003,
+    "nearby_windows_median": 99,
+    "excess": {
+     "n": 12,
+     "mean_pct": 0.799,
+     "median_pct": 0.893,
+     "t": 4.951,
+     "winners": 0.917
+    },
+    "placebo_p": 0.002
+   }
+  },
+  "christmas_new_year_second_half": {
+   "within_21_days": {
+    "events": 9,
+    "holiday_mean_pct": 0.762,
+    "nearby_normal_mean_pct": 0.239,
+    "nearby_windows_median": 17,
+    "excess": {
+     "n": 9,
+     "mean_pct": 0.522,
+     "median_pct": 0.383,
+     "t": 2.981,
+     "winners": 0.889
+    },
+    "placebo_p": 0.049
+   },
+   "within_45_days": {
+    "events": 9,
+    "holiday_mean_pct": 0.762,
+    "nearby_normal_mean_pct": 0.243,
+    "nearby_windows_median": 42,
+    "excess": {
+     "n": 9,
+     "mean_pct": 0.519,
+     "median_pct": 0.472,
+     "t": 2.877,
+     "winners": 0.889
+    },
+    "placebo_p": 0.161
+   },
+   "within_90_days": {
+    "events": 9,
+    "holiday_mean_pct": 0.762,
+    "nearby_normal_mean_pct": 0.189,
+    "nearby_windows_median": 100,
+    "excess": {
+     "n": 9,
+     "mean_pct": 0.573,
+     "median_pct": 0.537,
+     "t": 3.437,
+     "winners": 1.0
+    },
+    "placebo_p": 0.113
+   }
+  },
+  "leave_one_holiday_out_within_45_days": {
+   "without Birthday of Martin Luther King, Jr.": {
+    "n": 94,
+    "mean_pct": 0.264,
+    "median_pct": 0.283,
+    "t": 2.28,
+    "winners": 0.628
+   },
+   "without Christmas": {
+    "n": 94,
+    "mean_pct": 0.247,
+    "median_pct": 0.268,
+    "t": 2.103,
+    "winners": 0.606
+   },
+   "without Good Friday": {
+    "n": 94,
+    "mean_pct": 0.264,
+    "median_pct": 0.293,
+    "t": 2.429,
+    "winners": 0.628
+   },
+   "without July4": {
+    "n": 94,
+    "mean_pct": 0.267,
+    "median_pct": 0.321,
+    "t": 2.418,
+    "winners": 0.638
+   },
+   "without Juneteenth": {
+    "n": 100,
+    "mean_pct": 0.331,
+    "median_pct": 0.336,
+    "t": 3.027,
+    "winners": 0.66
+   },
+   "without Labor Day": {
+    "n": 93,
+    "mean_pct": 0.313,
+    "median_pct": 0.334,
+    "t": 2.729,
+    "winners": 0.667
+   },
+   "without Memorial Day": {
+    "n": 94,
+    "mean_pct": 0.307,
+    "median_pct": 0.342,
+    "t": 2.607,
+    "winners": 0.638
+   },
+   "without NewYear": {
+    "n": 95,
+    "mean_pct": 0.248,
+    "median_pct": 0.307,
+    "t": 2.144,
+    "winners": 0.611
+   },
+   "without Thanksgiving Day": {
+    "n": 93,
+    "mean_pct": 0.285,
+    "median_pct": 0.308,
+    "t": 2.577,
+    "winners": 0.634
+   },
+   "without Washington's Birthday": {
+    "n": 94,
+    "mean_pct": 0.372,
+    "median_pct": 0.336,
+    "t": 3.509,
+    "winners": 0.67
+   }
+  }
+ },
+ "gld_daily": {
+  "what": "GLD close the day before the pre-holiday day -> close the day after the holiday; normal: two-day sums of days not next to a holiday",
+  "holidays": 201,
+  "normal_windows": 4939,
+  "holiday_mean": {
+   "n": 201,
+   "mean_pct": 0.432,
+   "median_pct": 0.293,
+   "t": 4.043,
+   "winners": 0.617
+  },
+  "normal_mean": {
+   "n": 4939,
+   "mean_pct": 0.041,
+   "median_pct": 0.085,
+   "t": 1.748,
+   "winners": 0.525
+  },
+  "all": {
+   "within_21_days": {
+    "events": 201,
+    "holiday_mean_pct": 0.432,
+    "nearby_normal_mean_pct": 0.021,
+    "nearby_windows_median": 27,
+    "excess": {
+     "n": 201,
+     "mean_pct": 0.411,
+     "median_pct": 0.311,
+     "t": 3.751,
+     "winners": 0.597
+    },
+    "placebo_p": 0.0
+   },
+   "within_45_days": {
+    "events": 201,
+    "holiday_mean_pct": 0.432,
+    "nearby_normal_mean_pct": 0.041,
+    "nearby_windows_median": 53,
+    "excess": {
+     "n": 201,
+     "mean_pct": 0.391,
+     "median_pct": 0.306,
+     "t": 3.681,
+     "winners": 0.577
+    },
+    "placebo_p": 0.0
+   },
+   "within_90_days": {
+    "events": 201,
+    "holiday_mean_pct": 0.432,
+    "nearby_normal_mean_pct": 0.04,
+    "nearby_windows_median": 109,
+    "excess": {
+     "n": 201,
+     "mean_pct": 0.392,
+     "median_pct": 0.287,
+     "t": 3.694,
+     "winners": 0.597
+    },
+    "placebo_p": 0.0
+   }
+  },
+  "first_half": {
+   "within_21_days": {
+    "events": 91,
+    "holiday_mean_pct": 0.515,
+    "nearby_normal_mean_pct": -0.01,
+    "nearby_windows_median": 27,
+    "excess": {
+     "n": 91,
+     "mean_pct": 0.525,
+     "median_pct": 0.526,
+     "t": 2.9,
+     "winners": 0.593
+    },
+    "placebo_p": 0.002
+   },
+   "within_45_days": {
+    "events": 91,
+    "holiday_mean_pct": 0.515,
+    "nearby_normal_mean_pct": 0.006,
+    "nearby_windows_median": 53,
+    "excess": {
+     "n": 91,
+     "mean_pct": 0.509,
+     "median_pct": 0.49,
+     "t": 2.986,
+     "winners": 0.593
+    },
+    "placebo_p": 0.003
+   },
+   "within_90_days": {
+    "events": 91,
+    "holiday_mean_pct": 0.515,
+    "nearby_normal_mean_pct": 0.02,
+    "nearby_windows_median": 109,
+    "excess": {
+     "n": 91,
+     "mean_pct": 0.494,
+     "median_pct": 0.57,
+     "t": 2.889,
+     "winners": 0.626
+    },
+    "placebo_p": 0.004
+   }
+  },
+  "second_half": {
+   "within_21_days": {
+    "events": 110,
+    "holiday_mean_pct": 0.364,
+    "nearby_normal_mean_pct": 0.047,
+    "nearby_windows_median": 27,
+    "excess": {
+     "n": 110,
+     "mean_pct": 0.317,
+     "median_pct": 0.191,
+     "t": 2.382,
+     "winners": 0.6
+    },
+    "placebo_p": 0.009
+   },
+   "within_45_days": {
+    "events": 110,
+    "holiday_mean_pct": 0.364,
+    "nearby_normal_mean_pct": 0.07,
+    "nearby_windows_median": 53,
+    "excess": {
+     "n": 110,
+     "mean_pct": 0.294,
+     "median_pct": 0.155,
+     "t": 2.201,
+     "winners": 0.564
+    },
+    "placebo_p": 0.017
+   },
+   "within_90_days": {
+    "events": 110,
+    "holiday_mean_pct": 0.364,
+    "nearby_normal_mean_pct": 0.057,
+    "nearby_windows_median": 109,
+    "excess": {
+     "n": 110,
+     "mean_pct": 0.307,
+     "median_pct": 0.167,
+     "t": 2.316,
+     "winners": 0.573
+    },
+    "placebo_p": 0.015
+   }
+  },
+  "without_christmas_new_year": {
+   "within_21_days": {
+    "events": 160,
+    "holiday_mean_pct": 0.259,
+    "nearby_normal_mean_pct": 0.031,
+    "nearby_windows_median": 27,
+    "excess": {
+     "n": 160,
+     "mean_pct": 0.228,
+     "median_pct": 0.139,
+     "t": 1.831,
+     "winners": 0.537
+    },
+    "placebo_p": 0.036
+   },
+   "within_45_days": {
+    "events": 160,
+    "holiday_mean_pct": 0.259,
+    "nearby_normal_mean_pct": 0.034,
+    "nearby_windows_median": 55,
+    "excess": {
+     "n": 160,
+     "mean_pct": 0.225,
+     "median_pct": 0.044,
+     "t": 1.844,
+     "winners": 0.519
+    },
+    "placebo_p": 0.038
+   },
+   "within_90_days": {
+    "events": 160,
+    "holiday_mean_pct": 0.259,
+    "nearby_normal_mean_pct": 0.038,
+    "nearby_windows_median": 109,
+    "excess": {
+     "n": 160,
+     "mean_pct": 0.221,
+     "median_pct": 0.097,
+     "t": 1.817,
+     "winners": 0.537
+    },
+    "placebo_p": 0.041
+   }
+  },
+  "without_christmas_new_year_first_half": {
+   "within_21_days": {
+    "events": 71,
+    "holiday_mean_pct": 0.287,
+    "nearby_normal_mean_pct": 0.042,
+    "nearby_windows_median": 27,
+    "excess": {
+     "n": 71,
+     "mean_pct": 0.245,
+     "median_pct": 0.303,
+     "t": 1.207,
+     "winners": 0.521
+    },
+    "placebo_p": 0.116
+   },
+   "within_45_days": {
+    "events": 71,
+    "holiday_mean_pct": 0.287,
+    "nearby_normal_mean_pct": 0.008,
+    "nearby_windows_median": 57,
+    "excess": {
+     "n": 71,
+     "mean_pct": 0.279,
+     "median_pct": 0.149,
+     "t": 1.448,
+     "winners": 0.535
+    },
+    "placebo_p": 0.088
+   },
+   "within_90_days": {
+    "events": 71,
+    "holiday_mean_pct": 0.287,
+    "nearby_normal_mean_pct": 0.024,
+    "nearby_windows_median": 110,
+    "excess": {
+     "n": 71,
+     "mean_pct": 0.263,
+     "median_pct": 0.198,
+     "t": 1.358,
+     "winners": 0.577
+    },
+    "placebo_p": 0.105
+   }
+  },
+  "without_christmas_new_year_second_half": {
+   "within_21_days": {
+    "events": 89,
+    "holiday_mean_pct": 0.237,
+    "nearby_normal_mean_pct": 0.022,
+    "nearby_windows_median": 27,
+    "excess": {
+     "n": 89,
+     "mean_pct": 0.215,
+     "median_pct": 0.111,
+     "t": 1.377,
+     "winners": 0.551
+    },
+    "placebo_p": 0.087
+   },
+   "within_45_days": {
+    "events": 89,
+    "holiday_mean_pct": 0.237,
+    "nearby_normal_mean_pct": 0.055,
+    "nearby_windows_median": 53,
+    "excess": {
+     "n": 89,
+     "mean_pct": 0.182,
+     "median_pct": 0.003,
+     "t": 1.157,
+     "winners": 0.506
+    },
+    "placebo_p": 0.122
+   },
+   "within_90_days": {
+    "events": 89,
+    "holiday_mean_pct": 0.237,
+    "nearby_normal_mean_pct": 0.049,
+    "nearby_windows_median": 109,
+    "excess": {
+     "n": 89,
+     "mean_pct": 0.188,
+     "median_pct": 0.019,
+     "t": 1.204,
+     "winners": 0.506
+    },
+    "placebo_p": 0.113
+   }
+  },
+  "christmas_new_year_only": {
+   "within_21_days": {
+    "events": 41,
+    "holiday_mean_pct": 1.107,
+    "nearby_normal_mean_pct": -0.016,
+    "nearby_windows_median": 21,
+    "excess": {
+     "n": 41,
+     "mean_pct": 1.123,
+     "median_pct": 0.922,
+     "t": 5.846,
+     "winners": 0.829
+    },
+    "placebo_p": 0.0
+   },
+   "within_45_days": {
+    "events": 41,
+    "holiday_mean_pct": 1.107,
+    "nearby_normal_mean_pct": 0.066,
+    "nearby_windows_median": 49,
+    "excess": {
+     "n": 41,
+     "mean_pct": 1.041,
+     "median_pct": 1.023,
+     "t": 5.721,
+     "winners": 0.805
+    },
+    "placebo_p": 0.0
+   },
+   "within_90_days": {
+    "events": 41,
+    "holiday_mean_pct": 1.107,
+    "nearby_normal_mean_pct": 0.049,
+    "nearby_windows_median": 109,
+    "excess": {
+     "n": 41,
+     "mean_pct": 1.058,
+     "median_pct": 1.025,
+     "t": 5.93,
+     "winners": 0.829
+    },
+    "placebo_p": 0.0
+   }
+  },
+  "christmas_new_year_first_half": {
+   "within_21_days": {
+    "events": 20,
+    "holiday_mean_pct": 1.324,
+    "nearby_normal_mean_pct": -0.193,
+    "nearby_windows_median": 20,
+    "excess": {
+     "n": 20,
+     "mean_pct": 1.517,
+     "median_pct": 1.55,
+     "t": 4.814,
+     "winners": 0.85
+    },
+    "placebo_p": 0.0
+   },
+   "within_45_days": {
+    "events": 20,
+    "holiday_mean_pct": 1.324,
+    "nearby_normal_mean_pct": -0.002,
+    "nearby_windows_median": 49,
+    "excess": {
+     "n": 20,
+     "mean_pct": 1.326,
+     "median_pct": 1.606,
+     "t": 4.263,
+     "winners": 0.8
+    },
+    "placebo_p": 0.001
+   },
+   "within_90_days": {
+    "events": 20,
+    "holiday_mean_pct": 1.324,
+    "nearby_normal_mean_pct": 0.008,
+    "nearby_windows_median": 109,
+    "excess": {
+     "n": 20,
+     "mean_pct": 1.315,
+     "median_pct": 1.389,
+     "t": 4.264,
+     "winners": 0.8
+    },
+    "placebo_p": 0.0
+   }
+  },
+  "christmas_new_year_second_half": {
+   "within_21_days": {
+    "events": 21,
+    "holiday_mean_pct": 0.901,
+    "nearby_normal_mean_pct": 0.153,
+    "nearby_windows_median": 21,
+    "excess": {
+     "n": 21,
+     "mean_pct": 0.749,
+     "median_pct": 0.869,
+     "t": 3.744,
+     "winners": 0.81
+    },
+    "placebo_p": 0.001
+   },
+   "within_45_days": {
+    "events": 21,
+    "holiday_mean_pct": 0.901,
+    "nearby_normal_mean_pct": 0.132,
+    "nearby_windows_median": 49,
+    "excess": {
+     "n": 21,
+     "mean_pct": 0.77,
+     "median_pct": 0.811,
+     "t": 4.159,
+     "winners": 0.81
+    },
+    "placebo_p": 0.005
+   },
+   "within_90_days": {
+    "events": 21,
+    "holiday_mean_pct": 0.901,
+    "nearby_normal_mean_pct": 0.088,
+    "nearby_windows_median": 109,
+    "excess": {
+     "n": 21,
+     "mean_pct": 0.813,
+     "median_pct": 0.843,
+     "t": 4.538,
+     "winners": 0.857
+    },
+    "placebo_p": 0.007
+   }
+  },
+  "leave_one_holiday_out_within_45_days": {
+   "without Birthday of Martin Luther King, Jr.": {
+    "n": 179,
+    "mean_pct": 0.339,
+    "median_pct": 0.257,
+    "t": 2.987,
+    "winners": 0.564
+   },
+   "without Christmas": {
+    "n": 179,
+    "mean_pct": 0.324,
+    "median_pct": 0.104,
+    "t": 2.779,
+    "winners": 0.536
+   },
+   "without Good Friday": {
+    "n": 179,
+    "mean_pct": 0.378,
+    "median_pct": 0.315,
+    "t": 3.39,
+    "winners": 0.564
+   },
+   "without July4": {
+    "n": 179,
+    "mean_pct": 0.448,
+    "median_pct": 0.344,
+    "t": 4.072,
+    "winners": 0.592
+   },
+   "without Juneteenth": {
+    "n": 196,
+    "mean_pct": 0.412,
+    "median_pct": 0.315,
+    "t": 3.816,
+    "winners": 0.587
+   },
+   "without Labor Day": {
+    "n": 179,
+    "mean_pct": 0.411,
+    "median_pct": 0.315,
+    "t": 3.718,
+    "winners": 0.592
+   },
+   "without Memorial Day": {
+    "n": 179,
+    "mean_pct": 0.46,
+    "median_pct": 0.364,
+    "t": 3.969,
+    "winners": 0.598
+   },
+   "without NewYear": {
+    "n": 182,
+    "mean_pct": 0.311,
+    "median_pct": 0.187,
+    "t": 2.818,
+    "winners": 0.566
+   },
+   "without Thanksgiving Day": {
+    "n": 178,
+    "mean_pct": 0.414,
+    "median_pct": 0.315,
+    "t": 3.652,
+    "winners": 0.584
+   },
+   "without Washington's Birthday": {
+    "n": 179,
+    "mean_pct": 0.415,
+    "median_pct": 0.306,
+    "t": 3.763,
+    "winners": 0.587
+   }
+  }
+ },
+ "halves": {
+  "exness": "first_half 2015-08..2020, second_half 2021..2026-11",
+  "gld": "first_half 2004-11..2014, second_half 2015..2026"
+ }
+}

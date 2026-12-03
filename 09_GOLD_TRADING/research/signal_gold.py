@@ -5,12 +5,17 @@
     python3 signal_gold.py --oz-per-lot 1 --min-lot 0.01    # MT5 -> XAUUSDc -> Specification: Contract size and
                                                             # Minimal volume (the defaults are a cent account's)
     python3 signal_gold.py --swap-free yes                  # the account pays no swap on gold: trend part on
+    python3 signal_gold.py --year-end-only                  # Christmas and New Year only
 
 Holiday trade (holiday_gold.py, holiday_timing_gold.py, plan_gold.py): before each CME/NYSE holiday, buy at 16:00 New
 York (23:00 Cairo) on the trading day BEFORE the last trading day before the holiday, and sell at 03:00 New York
 (10:00 Cairo) on the first trading day after it. Exness XAUUSDc, 2015-2026, 105 holidays: +0.36% a holiday after the
 spread (t 3.3), up in 10 of 12 years; 109 of 110 nearby entry/exit times were positive in both halves; GLD's daily
-version over 2004-2014, years the test never saw: +0.52% a holiday. Size: exposure = min(cap, target / realised vol).
+version over 2004-2014, years the timing grid never saw: +0.52% a holiday. Against normal days near each holiday
+(holiday_placebo_gold.py) the strong part is Christmas and New Year: +0.5% to +1.3% more than the days around them in
+each of four samples (Exness 2015-2020, 2021-2026, GLD 2004-2014, 2015-2026), 20 of 21 up on Exness; the other eight
+holidays are positive in all four but strong in none. --year-end-only keeps the two. Size: exposure = min(cap,
+target / realised vol).
 Trend (strategies_daily.py): long while gold is above its level 126 sessions ago, sized to a lower target. It holds
 gold for months, so a swap of 3-6% a year eats much of it (plan_gold.py); shown only with --swap-free yes.
 """
@@ -37,6 +42,7 @@ HOL_AR = {"Christmas": "الكريسماس", "NewYear": "رأس السنة", "Bi
 DAYS_AR = ["الاتنين", "التلات", "الأربع", "الخميس", "الجمعة", "السبت", "الحد"]
 HOLIDAY_LEVELS = {"low": (0.25, 3.0), "medium": (0.5, 3.0), "high": (1.0, 6.0)}
 TREND_LEVELS = {"low": (0.15, 1.5), "medium": (0.25, 2.5), "high": (0.5, 4.0)}
+YEAR_END = {"Christmas", "NewYear"}
 
 
 def download(ticker, **kw):
@@ -59,11 +65,13 @@ def trading_days(a, b):
     return d[~d.isin(hol.index)], hol
 
 
-def holiday_trades(today, n=3):
+def holiday_trades(today, n=3, year_end_only=False):
     """Next holiday trades: (entry day, exit day, holiday name, holiday date)."""
-    td, hol = trading_days(today - dt.timedelta(days=15), today + dt.timedelta(days=400))
+    td, hol = trading_days(today - dt.timedelta(days=15), today + dt.timedelta(days=800))
     out = []
     for h, name in hol.items():
+        if year_end_only and name not in YEAR_END:
+            continue
         j = td.searchsorted(h) - 1                      # last trading day before the holiday
         if j < 1 or j + 1 >= len(td):
             continue
@@ -106,6 +114,7 @@ def main():
                                                                   "a cent account shows 100 for 1 cent lot = 1 oz in dollars)")
     ap.add_argument("--min-lot", type=float, default=0.01, help="smallest lot and lot step (MT5: Minimal volume)")
     ap.add_argument("--swap-free", choices=["yes", "no", "unknown"], default="unknown")
+    ap.add_argument("--year-end-only", action="store_true", help="list Christmas and New Year only")
     a = ap.parse_args()
     today = dt.date.today()
 
@@ -120,16 +129,22 @@ def main():
           f"تقلب آخر 20 يوم: {rv:.0%} في السنة.")
 
     tgt, cap = HOLIDAY_LEVELS[a.risk]
-    expo = min(cap, tgt / rv)
-    lots, txt = size_text(expo, a, price)
+    lots, txt = size_text(min(cap, tgt / rv), a, price)
+    tgt_hi, cap_hi = HOLIDAY_LEVELS["high"]
+    hi_lots, hi_txt = size_text(min(cap_hi, tgt_hi / rv), a, price)
     print(f"\n🟡 صفقة الأجازات (الأساس). الحجم ({a.risk}): {txt}")
-    for entry, exit_, name, h in holiday_trades(today):
+    for entry, exit_, name, h in holiday_trades(today, year_end_only=a.year_end_only):
         nm = HOL_AR.get(name, name)
-        print(f"  • أجازة {nm} ({h}): اشتري {cairo(entry, '16:00')} (أو من {cairo(entry, '15:00', True)} لـ "
+        strong = name in YEAR_END
+        tag = "⭐ الأقوى: كسبت 20 مرة من 21" if strong else "أضعف: ممكن تكون صدفة، اختياري"
+        print(f"  • أجازة {nm} ({h}) [{tag}]: اشتري {cairo(entry, '16:00')} (أو من {cairo(entry, '15:00', True)} لـ "
               f"{cairo(entry, '16:30', True)})، وبيع {cairo(exit_, '03:00')} (أو من {cairo(exit_, '02:00', True)} لـ "
               f"{cairo(exit_, '06:00', True)}).")
+        if strong and a.risk != "high" and hi_lots and hi_lots > (lots or 0):
+            print(f"    لو عايز مخاطرة أعلى في الصفقة دي بالذات: {hi_txt}.")
     print("  النتيجة كانت قريبة في كل الأوقات دي (holiday_timing_gold.py).")
-    print("  من غير ستوب: الصفقة اتعملت كده في الاختبار. أسوأ مرة نزلت 4% في سعر الدهب.")
+    print("  من غير ستوب: الصفقة اتعملت كده في الاختبار. أسوأ مرة في كل الأجازات نزلت 4% في سعر الدهب، "
+          "وفي الكريسماس ورأس السنة −0.4% بس.")
 
     tgt, cap = TREND_LEVELS[a.risk]
     print("\n📈 مركز الاتجاه (اختياري):", "الدهب فوق مستواه من 6 شهور، يعني الاتجاه طالع." if trend_up
