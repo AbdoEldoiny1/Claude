@@ -11,7 +11,8 @@
 Writes <out>/LIGHTCMDUSD_H1.parquet with ts in UTC, like duka_hourly.py, and <out>/truth_rolls.csv.
 Options (environment): ROLL_K=4 (roll that many trading days before the last trading day), ROLL_UTC=0 (roll at that
 UTC hour instead of 18:00 New York, i.e. inside a bar), NO_ROLL_GAP=1 (an adjusted CFD with no roll gaps),
-PLANT_EIA=1 (after the Wednesday 10:30 report the price keeps going in the direction of the 10:00 bar: +0.15% by 14:00).
+PLANT_EIA=1 (after the Wednesday 10:30 report the price keeps going in the direction of the 10:00 bar: +0.15% by 14:00),
+PLANT_MOMO=1 (intraday momentum: the 13:00 bar repeats 30% of the 09:00 bar's move).
     python3 synth_hourly.py /tmp/synth && python3 intraday_hourly.py /tmp/synth /tmp/synth/out.json
 """
 import os
@@ -69,6 +70,12 @@ step = rng.normal(0, 1, len(grid)) * np.where(np.r_[False, is_open[:-1]], 0.0028
 W = np.cumsum(step)
 bridge = W - np.interp(gs, gs[np.searchsorted(gs, ss).clip(0, len(gs) - 1)], W[np.searchsorted(gs, ss).clip(0, len(gs) - 1)])
 X = base + bridge
+if os.environ.get("PLANT_MOMO"):                                     # the 13:00 bar repeats 30% of the 09:00 bar's move
+    pos_m = {t: i for i, t in enumerate(loc.tz_localize(None))}
+    for d in tdays:
+        i9, i10, i14 = (pos_m.get(d + pd.Timedelta(hours=x)) for x in (9, 10, 14))
+        if None not in (i9, i10, i14):
+            X[i14:] += 0.3 * (X[i10] - X[i9])
 if os.environ.get("PLANT_EIA"):                                      # follow the EIA reaction: +0.15% by 14:00
     from pandas.tseries.holiday import USFederalHolidayCalendar
     fed = USFederalHolidayCalendar().holidays("2017-01-01", "2027-12-31")

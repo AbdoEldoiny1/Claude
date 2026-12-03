@@ -24,6 +24,9 @@ Split: IS 2018-2022, OOS 2023-2026. 2020-03-15 .. 2020-06-15 (negative prices) i
       follow or fade it from the 18:00 reopen to 10:00 Wednesday (before EIA). Weeks with a federal holiday on
       Monday-Wednesday are left out (the reports move). Control: the same hours on the other weekdays.
       The side (follow or fade) is chosen on IS and tested on OOS.
+  H8  intraday momentum, published for crude oil futures (the first part of the New York day predicts the last part
+      before the settlement). Signals: previous session 14:00 -> 10:00 today, and the 09:00 bar alone. Trades:
+      12:00 -> 14:00, 13:00 -> 14:00 (the hour before the 14:28-14:30 settlement), 14:00 -> 15:00. Side chosen on IS.
 """
 import json
 import os
@@ -387,6 +390,50 @@ res["H7_EIA_wednesday_10_30"] = summarize(report_table(sessions[wd == 2], (0, 10
 res["H7_EIA_control_tue_thu"] = summarize(report_table(sessions[(wd == 1) | (wd == 3)], (0, 10), EIA_LEGS), EIA_LEGS)
 res["H7_API_tuesday_16_30"] = summarize(report_table(sessions[wd == 1], (0, 16), API_LEGS), API_LEGS)
 res["H7_API_control_mon_wed_thu"] = summarize(report_table(sessions[(wd == 0) | (wd == 2) | (wd == 3)], (0, 16), API_LEGS), API_LEGS)
+
+# ------------------------------------------------------------------------------- H8 intraday momentum
+sess_all = pd.DatetimeIndex(sorted(set(h.sess)))
+sess_all = sess_all[~sess_all.isin(HOL)]
+SIGS = {"prev14_to_10": lambda jp, j9: np.log(mc_[j9] / mc_[jp]), "first_hour_9_to_10": lambda jp, j9: np.log(mc_[j9] / mo_[j9])}
+TRADES = {"12_to_14": (12, 13), "13_to_14": (13, 13), "14_to_15": (14, 14)}       # (entry bar, exit bar)
+rows = []
+for p in range(1, len(sess_all)):
+    d, prev = sess_all[p], sess_all[p - 1]
+    jp, j9 = at.get((prev, 13)), at.get((d, 9))
+    if jp is None or j9 is None or naive[j9] - naive[jp] > pd.Timedelta(hours=96):
+        continue
+    row = dict(day=d, wed=d.dayofweek == 2)
+    for s_name, f in SIGS.items():
+        s = f(jp, j9)
+        row[s_name] = s
+        for t_name, (h_in, h_out) in TRADES.items():
+            ji, jo = at.get((d, h_in)), at.get((d, h_out))
+            if ji is None or jo is None or jo < ji or ji <= j9 or excl[jp:jo + 1].any() or not np.isfinite(s) or s == 0:
+                continue
+            k = 1 if s > 0 else -1
+            raw = np.log(mc_[jo] / mo_[ji])
+            row[f"{s_name}|{t_name}|raw"], row[f"{s_name}|{t_name}|gross"] = raw, raw * k
+            row[f"{s_name}|{t_name}|follow"], row[f"{s_name}|{t_name}|fade"] = trade(ji, jo, k), trade(ji, jo, -k)
+    rows.append(row)
+M8 = pd.DataFrame(rows).set_index("day") if rows else pd.DataFrame()
+res["H8_intraday_momentum"] = {"n_days": int(len(M8))}
+nz = lambda s: s.dropna().values
+for s_name in SIGS:
+    for t_name in TRADES:
+        key = f"{s_name}|{t_name}"
+        if f"{key}|follow" not in M8:
+            continue
+        isd, osd = M8.index < CUT, M8.index >= CUT
+        fo, fa, g = M8[f"{key}|follow"], M8[f"{key}|fade"], M8[f"{key}|gross"]
+        pick = "follow" if np.nanmean(fo[isd]) >= np.nanmean(fa[isd]) else "fade"
+        x = M8[f"{key}|{pick}"]
+        cc = M8[[s_name, f"{key}|raw"]].dropna()
+        res["H8_intraday_momentum"][key] = dict(
+            corr_IS=r2(cc[cc.index < CUT].corr().iloc[0, 1]), corr_OOS=r2(cc[cc.index >= CUT].corr().iloc[0, 1]),
+            gross_follow_IS_pct=r2(np.nanmean(g[isd]) * 100), gross_follow_OOS_pct=r2(np.nanmean(g[osd]) * 100),
+            chosen_on_IS=pick, IS_net_pct=r2(np.nanmean(x[isd]) * 100), IS_net_t=r2(tt(nz(x[isd])), 2),
+            OOS_net_pct=r2(np.nanmean(x[osd]) * 100), OOS_net_t=r2(tt(nz(x[osd])), 2),
+            OOS_net_wednesdays_pct=r2(np.nanmean(x[osd & M8.wed.values]) * 100), n_OOS=int(np.isfinite(x[osd]).sum()))
 
 os.makedirs(os.path.dirname(os.path.abspath(OUT)), exist_ok=True)
 json.dump(res, open(OUT, "w"), indent=1, default=str)

@@ -500,5 +500,86 @@
    "OOS_mean_pct": -0.328,
    "OOS_t": -1.27
   }
+ },
+ "H8_intraday_momentum": {
+  "n_days": 594,
+  "prev14_to_10|12_to_14": {
+   "corr_IS": -0.118,
+   "corr_OOS": -0.036,
+   "gross_follow_IS_pct": -0.041,
+   "gross_follow_OOS_pct": -0.006,
+   "chosen_on_IS": "fade",
+   "IS_net_pct": -0.008,
+   "IS_net_t": -0.17,
+   "OOS_net_pct": -0.045,
+   "OOS_net_t": -0.75,
+   "OOS_net_wednesdays_pct": 0.054,
+   "n_OOS": 248
+  },
+  "prev14_to_10|13_to_14": {
+   "corr_IS": -0.138,
+   "corr_OOS": 0.021,
+   "gross_follow_IS_pct": -0.027,
+   "gross_follow_OOS_pct": 0.048,
+   "chosen_on_IS": "fade",
+   "IS_net_pct": -0.021,
+   "IS_net_t": -0.52,
+   "OOS_net_pct": -0.098,
+   "OOS_net_t": -2.48,
+   "OOS_net_wednesdays_pct": 0.056,
+   "n_OOS": 248
+  },
+  "prev14_to_10|14_to_15": {
+   "corr_IS": 0.14,
+   "corr_OOS": -0.109,
+   "gross_follow_IS_pct": 0.076,
+   "gross_follow_OOS_pct": -0.075,
+   "chosen_on_IS": "follow",
+   "IS_net_pct": 0.026,
+   "IS_net_t": 0.98,
+   "OOS_net_pct": -0.125,
+   "OOS_net_t": -2.81,
+   "OOS_net_wednesdays_pct": -0.104,
+   "n_OOS": 248
+  },
+  "first_hour_9_to_10|12_to_14": {
+   "corr_IS": 0.062,
+   "corr_OOS": 0.101,
+   "gross_follow_IS_pct": 0.009,
+   "gross_follow_OOS_pct": 0.072,
+   "chosen_on_IS": "follow",
+   "IS_net_pct": -0.04,
+   "IS_net_t": -0.8,
+   "OOS_net_pct": 0.021,
+   "OOS_net_t": 0.35,
+   "OOS_net_wednesdays_pct": -0.026,
+   "n_OOS": 248
+  },
+  "first_hour_9_to_10|13_to_14": {
+   "corr_IS": 0.05,
+   "corr_OOS": -0.004,
+   "gross_follow_IS_pct": 0.038,
+   "gross_follow_OOS_pct": -0.025,
+   "chosen_on_IS": "follow",
+   "IS_net_pct": -0.011,
+   "IS_net_t": -0.27,
+   "OOS_net_pct": -0.075,
+   "OOS_net_t": -1.9,
+   "OOS_net_wednesdays_pct": -0.195,
+   "n_OOS": 248
+  },
+  "first_hour_9_to_10|14_to_15": {
+   "corr_IS": 0.072,
+   "corr_OOS": -0.03,
+   "gross_follow_IS_pct": 0.049,
+   "gross_follow_OOS_pct": -0.031,
+   "chosen_on_IS": "follow",
+   "IS_net_pct": -0.001,
+   "IS_net_t": -0.04,
+   "OOS_net_pct": -0.081,
+   "OOS_net_t": -1.82,
+   "OOS_net_wednesdays_pct": -0.093,
+   "n_OOS": 248
+  }
  }
 }
