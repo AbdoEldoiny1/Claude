@@ -1,0 +1,127 @@
+{
+ "sizing": {
+  "2007_2015": {
+   "realized_20d (used)": {
+    "sharpe": 0.34,
+    "ann_return": 0.0445,
+    "ann_vol": 0.131,
+    "maxdd": -0.396
+   },
+   "OVX_implied": {
+    "sharpe": 0.35,
+    "ann_return": 0.0368,
+    "ann_vol": 0.105,
+    "maxdd": -0.335
+   },
+   "average_of_both": {
+    "sharpe": 0.35,
+    "ann_return": 0.0407,
+    "ann_vol": 0.116,
+    "maxdd": -0.366
+   }
+  },
+  "2016_2024": {
+   "realized_20d (used)": {
+    "sharpe": 0.54,
+    "ann_return": 0.0965,
+    "ann_vol": 0.179,
+    "maxdd": -0.329
+   },
+   "OVX_implied": {
+    "sharpe": 0.47,
+    "ann_return": 0.0641,
+    "ann_vol": 0.137,
+    "maxdd": -0.255
+   },
+   "average_of_both": {
+    "sharpe": 0.51,
+    "ann_return": 0.0773,
+    "ann_vol": 0.151,
+    "maxdd": -0.284
+   }
+  }
+ },
+ "by_backwardation_depth": {
+  "1986_2005": {
+   "contango": {
+    "days": 1964,
+    "ann_return_pct": 1.9,
+    "t": 0.14
+   },
+   "0_to_0.5pct": {
+    "days": 436,
+    "ann_return_pct": 32.2,
+    "t": 1.19
+   },
+   "0.5_to_1pct": {
+    "days": 503,
+    "ann_return_pct": 29.5,
+    "t": 1.5
+   },
+   "1_to_2pct": {
+    "days": 702,
+    "ann_return_pct": 29.4,
+    "t": 1.48
+   },
+   "over_2pct": {
+    "days": 1072,
+    "ann_return_pct": 38.2,
+    "t": 1.6
+   }
+  },
+  "2006_2015": {
+   "contango": {
+    "days": 1966,
+    "ann_return_pct": -18.1,
+    "t": -1.29
+   },
+   "0_to_0.5pct": {
+    "days": 196,
+    "ann_return_pct": 68.6,
+    "t": 2.05
+   },
+   "0.5_to_1pct": {
+    "days": 237,
+    "ann_return_pct": -20.4,
+    "t": -0.75
+   },
+   "1_to_2pct": {
+    "days": 84,
+    "ann_return_pct": 103.8,
+    "t": 1.59
+   },
+   "over_2pct": {
+    "days": 4,
+    "ann_return_pct": -311.6,
+    "t": -1.83
+   }
+  },
+  "2016_2024": {
+   "contango": {
+    "days": 1212,
+    "ann_return_pct": 11.1,
+    "t": 0.44
+   },
+   "0_to_0.5pct": {
+    "days": 450,
+    "ann_return_pct": 40.0,
+    "t": 1.68
+   },
+   "0.5_to_1pct": {
+    "days": 171,
+    "ann_return_pct": 10.9,
+    "t": 0.27
+   },
+   "1_to_2pct": {
+    "days": 158,
+    "ann_return_pct": 66.3,
+    "t": 1.33
+   },
+   "over_2pct": {
+    "days": 88,
+    "ann_return_pct": -79.5,
+    "t": -0.87
+   }
+  }
+ }
+}
