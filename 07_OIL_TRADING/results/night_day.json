@@ -1,0 +1,45 @@
+{
+ "night_close_to_open": {
+  "all_mean_pct": -0.005,
+  "all_t": -0.21,
+  "IS_2006_2015_mean_pct": -0.069,
+  "IS_t": -2.54,
+  "OOS_2016_2026_mean_pct": 0.054,
+  "OOS_t": 1.41
+ },
+ "day_open_to_close": {
+  "all_mean_pct": 0.008,
+  "all_t": 0.35,
+  "IS_2006_2015_mean_pct": 0.017,
+  "IS_t": 0.53,
+  "OOS_2016_2026_mean_pct": -0.001,
+  "OOS_t": -0.03
+ },
+ "night_by_weekday": {
+  "Mon": {
+   "mean_pct": -0.126,
+   "t": -2.09,
+   "n": 962
+  },
+  "Tue": {
+   "mean_pct": -0.004,
+   "t": -0.06,
+   "n": 1054
+  },
+  "Wed": {
+   "mean_pct": 0.046,
+   "t": 1.06,
+   "n": 1054
+  },
+  "Thu": {
+   "mean_pct": 0.084,
+   "t": 1.82,
+   "n": 1032
+  },
+  "Fri": {
+   "mean_pct": -0.034,
+   "t": -0.7,
+   "n": 1028
+  }
+ }
+}

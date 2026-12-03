@@ -1,0 +1,653 @@
+{
+ "WTI_futures_rolled_EIA": {
+  "period": "1993-06-01..2024-04-05",
+  "FOMC_day": {
+   "all": {
+    "n": 226,
+    "mean_pct": 0.092,
+    "median_pct": 0.074,
+    "win": 0.504,
+    "t": 0.57,
+    "sign_p": 0.4735,
+    "net_mean_pct": 0.008
+   },
+   "placebo_p_same_weekday": 0.4563,
+   "IS_1994_2010": {
+    "n": 123,
+    "mean_pct": 0.056,
+    "median_pct": -0.172,
+    "win": 0.472,
+    "t": 0.24,
+    "sign_p": 0.7646,
+    "net_mean_pct": -0.028
+   },
+   "OOS_2011_2026": {
+    "n": 103,
+    "mean_pct": 0.133,
+    "median_pct": 0.347,
+    "win": 0.544,
+    "t": 0.63,
+    "sign_p": 0.2153,
+    "net_mean_pct": 0.049
+   }
+  },
+  "day_before": {
+   "all": {
+    "n": 226,
+    "mean_pct": 0.06,
+    "median_pct": 0.19,
+    "win": 0.527,
+    "t": 0.4,
+    "sign_p": 0.2322,
+    "net_mean_pct": -0.024
+   },
+   "placebo_p_same_weekday": 0.3305,
+   "IS_1994_2010": {
+    "n": 123,
+    "mean_pct": 0.155,
+    "median_pct": 0.646,
+    "win": 0.545,
+    "t": 0.75,
+    "sign_p": 0.1836,
+    "net_mean_pct": 0.071
+   },
+   "OOS_2011_2026": {
+    "n": 103,
+    "mean_pct": -0.055,
+    "median_pct": 0.03,
+    "win": 0.505,
+    "t": -0.25,
+    "sign_p": 0.5,
+    "net_mean_pct": -0.139
+   }
+  },
+  "day_after": {
+   "all": {
+    "n": 226,
+    "mean_pct": -0.034,
+    "median_pct": 0.223,
+    "win": 0.527,
+    "t": -0.19,
+    "sign_p": 0.2322,
+    "net_mean_pct": -0.118
+   },
+   "placebo_p_same_weekday": 0.8125,
+   "IS_1994_2010": {
+    "n": 123,
+    "mean_pct": 0.226,
+    "median_pct": 0.422,
+    "win": 0.577,
+    "t": 0.89,
+    "sign_p": 0.0521,
+    "net_mean_pct": 0.142
+   },
+   "OOS_2011_2026": {
+    "n": 103,
+    "mean_pct": -0.344,
+    "median_pct": -0.274,
+    "win": 0.466,
+    "t": -1.38,
+    "sign_p": 0.7847,
+    "net_mean_pct": -0.428
+   }
+  }
+ },
+ "WTI_tradable_splice": {
+  "period": "1993-06-01..2026-12-02",
+  "FOMC_day": {
+   "all": {
+    "n": 247,
+    "mean_pct": 0.146,
+    "median_pct": 0.111,
+    "win": 0.51,
+    "t": 0.93,
+    "sign_p": 0.3996,
+    "net_mean_pct": 0.062
+   },
+   "placebo_p_same_weekday": 0.2809,
+   "IS_1994_2010": {
+    "n": 123,
+    "mean_pct": 0.056,
+    "median_pct": -0.172,
+    "win": 0.472,
+    "t": 0.24,
+    "sign_p": 0.7646,
+    "net_mean_pct": -0.028
+   },
+   "OOS_2011_2026": {
+    "n": 124,
+    "mean_pct": 0.235,
+    "median_pct": 0.341,
+    "win": 0.548,
+    "t": 1.15,
+    "sign_p": 0.1616,
+    "net_mean_pct": 0.151
+   }
+  },
+  "day_before": {
+   "all": {
+    "n": 247,
+    "mean_pct": 0.106,
+    "median_pct": 0.19,
+    "win": 0.526,
+    "t": 0.72,
+    "sign_p": 0.2226,
+    "net_mean_pct": 0.022
+   },
+   "placebo_p_same_weekday": 0.1977,
+   "IS_1994_2010": {
+    "n": 123,
+    "mean_pct": 0.155,
+    "median_pct": 0.646,
+    "win": 0.545,
+    "t": 0.75,
+    "sign_p": 0.1836,
+    "net_mean_pct": 0.071
+   },
+   "OOS_2011_2026": {
+    "n": 124,
+    "mean_pct": 0.056,
+    "median_pct": 0.033,
+    "win": 0.508,
+    "t": 0.28,
+    "sign_p": 0.4642,
+    "net_mean_pct": -0.028
+   }
+  },
+  "day_after": {
+   "all": {
+    "n": 247,
+    "mean_pct": -0.042,
+    "median_pct": 0.108,
+    "win": 0.51,
+    "t": -0.25,
+    "sign_p": 0.3996,
+    "net_mean_pct": -0.126
+   },
+   "placebo_p_same_weekday": 0.9047,
+   "IS_1994_2010": {
+    "n": 123,
+    "mean_pct": 0.226,
+    "median_pct": 0.422,
+    "win": 0.577,
+    "t": 0.89,
+    "sign_p": 0.0521,
+    "net_mean_pct": 0.142
+   },
+   "OOS_2011_2026": {
+    "n": 124,
+    "mean_pct": -0.308,
+    "median_pct": -0.276,
+    "win": 0.444,
+    "t": -1.41,
+    "sign_p": 0.9111,
+    "net_mean_pct": -0.392
+   }
+  }
+ },
+ "USO_etf": {
+  "period": "2006-04-11..2026-12-02",
+  "FOMC_day": {
+   "all": {
+    "n": 162,
+    "mean_pct": 0.329,
+    "median_pct": 0.357,
+    "win": 0.574,
+    "t": 1.9,
+    "sign_p": 0.0352,
+    "net_mean_pct": 0.245
+   },
+   "placebo_p_same_weekday": 0.0199,
+   "IS_1994_2010": {
+    "n": 38,
+    "mean_pct": 0.429,
+    "median_pct": 0.64,
+    "win": 0.605,
+    "t": 1.24,
+    "sign_p": 0.1279,
+    "net_mean_pct": 0.345
+   },
+   "OOS_2011_2026": {
+    "n": 124,
+    "mean_pct": 0.298,
+    "median_pct": 0.334,
+    "win": 0.565,
+    "t": 1.48,
+    "sign_p": 0.0889,
+    "net_mean_pct": 0.214
+   }
+  },
+  "day_before": {
+   "all": {
+    "n": 162,
+    "mean_pct": -0.039,
+    "median_pct": 0.064,
+    "win": 0.519,
+    "t": -0.21,
+    "sign_p": 0.3473,
+    "net_mean_pct": -0.123
+   },
+   "placebo_p_same_weekday": 0.5302,
+   "IS_1994_2010": {
+    "n": 38,
+    "mean_pct": -0.323,
+    "median_pct": 0.182,
+    "win": 0.526,
+    "t": -0.67,
+    "sign_p": 0.4357,
+    "net_mean_pct": -0.407
+   },
+   "OOS_2011_2026": {
+    "n": 124,
+    "mean_pct": 0.048,
+    "median_pct": 0.064,
+    "win": 0.516,
+    "t": 0.25,
+    "sign_p": 0.3939,
+    "net_mean_pct": -0.036
+   }
+  },
+  "day_after": {
+   "all": {
+    "n": 162,
+    "mean_pct": -0.205,
+    "median_pct": -0.172,
+    "win": 0.475,
+    "t": -1.17,
+    "sign_p": 0.7602,
+    "net_mean_pct": -0.289
+   },
+   "placebo_p_same_weekday": 0.9948,
+   "IS_1994_2010": {
+    "n": 38,
+    "mean_pct": 0.093,
+    "median_pct": 0.23,
+    "win": 0.526,
+    "t": 0.26,
+    "sign_p": 0.4357,
+    "net_mean_pct": 0.009
+   },
+   "OOS_2011_2026": {
+    "n": 124,
+    "mean_pct": -0.296,
+    "median_pct": -0.34,
+    "win": 0.46,
+    "t": -1.47,
+    "sign_p": 0.8384,
+    "net_mean_pct": -0.38
+   }
+  }
+ },
+ "WTI_spot_EIA": {
+  "period": "1993-06-01..2026-12-01",
+  "FOMC_day": {
+   "all": {
+    "n": 240,
+    "mean_pct": 0.199,
+    "median_pct": 0.069,
+    "win": 0.504,
+    "t": 1.24,
+    "sign_p": 0.4743,
+    "net_mean_pct": 0.115
+   },
+   "placebo_p_same_weekday": 0.1046,
+   "IS_1994_2010": {
+    "n": 118,
+    "mean_pct": 0.008,
+    "median_pct": -0.282,
+    "win": 0.449,
+    "t": 0.03,
+    "sign_p": 0.8844,
+    "net_mean_pct": -0.076
+   },
+   "OOS_2011_2026": {
+    "n": 122,
+    "mean_pct": 0.383,
+    "median_pct": 0.373,
+    "win": 0.557,
+    "t": 1.73,
+    "sign_p": 0.1195,
+    "net_mean_pct": 0.299
+   }
+  },
+  "day_before": {
+   "all": {
+    "n": 240,
+    "mean_pct": -0.119,
+    "median_pct": 0.027,
+    "win": 0.504,
+    "t": -0.72,
+    "sign_p": 0.4743,
+    "net_mean_pct": -0.203
+   },
+   "placebo_p_same_weekday": 0.7661,
+   "IS_1994_2010": {
+    "n": 118,
+    "mean_pct": -0.245,
+    "median_pct": -0.17,
+    "win": 0.492,
+    "t": -0.97,
+    "sign_p": 0.6087,
+    "net_mean_pct": -0.329
+   },
+   "OOS_2011_2026": {
+    "n": 122,
+    "mean_pct": 0.004,
+    "median_pct": 0.041,
+    "win": 0.516,
+    "t": 0.02,
+    "sign_p": 0.393,
+    "net_mean_pct": -0.08
+   }
+  },
+  "day_after": {
+   "all": {
+    "n": 240,
+    "mean_pct": -0.127,
+    "median_pct": -0.012,
+    "win": 0.492,
+    "t": -0.69,
+    "sign_p": 0.6265,
+    "net_mean_pct": -0.211
+   },
+   "placebo_p_same_weekday": 0.9725,
+   "IS_1994_2010": {
+    "n": 118,
+    "mean_pct": 0.123,
+    "median_pct": 0.344,
+    "win": 0.559,
+    "t": 0.42,
+    "sign_p": 0.1156,
+    "net_mean_pct": 0.039
+   },
+   "OOS_2011_2026": {
+    "n": 122,
+    "mean_pct": -0.369,
+    "median_pct": -0.285,
+    "win": 0.426,
+    "t": -1.66,
+    "sign_p": 0.9575,
+    "net_mean_pct": -0.453
+   }
+  }
+ },
+ "BRENT_spot_EIA": {
+  "period": "1993-06-01..2026-12-01",
+  "FOMC_day": {
+   "all": {
+    "n": 237,
+    "mean_pct": 0.118,
+    "median_pct": 0.118,
+    "win": 0.532,
+    "t": 0.72,
+    "sign_p": 0.1816,
+    "net_mean_pct": 0.034
+   },
+   "placebo_p_same_weekday": 0.2517,
+   "IS_1994_2010": {
+    "n": 113,
+    "mean_pct": -0.015,
+    "median_pct": 0.112,
+    "win": 0.504,
+    "t": -0.06,
+    "sign_p": 0.5,
+    "net_mean_pct": -0.099
+   },
+   "OOS_2011_2026": {
+    "n": 124,
+    "mean_pct": 0.239,
+    "median_pct": 0.136,
+    "win": 0.556,
+    "t": 1.25,
+    "sign_p": 0.1215,
+    "net_mean_pct": 0.155
+   }
+  },
+  "day_before": {
+   "all": {
+    "n": 237,
+    "mean_pct": -0.1,
+    "median_pct": -0.106,
+    "win": 0.456,
+    "t": -0.62,
+    "sign_p": 0.9236,
+    "net_mean_pct": -0.184
+   },
+   "placebo_p_same_weekday": 0.6962,
+   "IS_1994_2010": {
+    "n": 113,
+    "mean_pct": -0.29,
+    "median_pct": -0.322,
+    "win": 0.434,
+    "t": -1.17,
+    "sign_p": 0.934,
+    "net_mean_pct": -0.374
+   },
+   "OOS_2011_2026": {
+    "n": 124,
+    "mean_pct": 0.073,
+    "median_pct": -0.037,
+    "win": 0.476,
+    "t": 0.35,
+    "sign_p": 0.7351,
+    "net_mean_pct": -0.011
+   }
+  },
+  "day_after": {
+   "all": {
+    "n": 237,
+    "mean_pct": 0.074,
+    "median_pct": 0.123,
+    "win": 0.523,
+    "t": 0.44,
+    "sign_p": 0.258,
+    "net_mean_pct": -0.01
+   },
+   "placebo_p_same_weekday": 0.7554,
+   "IS_1994_2010": {
+    "n": 113,
+    "mean_pct": 0.373,
+    "median_pct": 0.389,
+    "win": 0.566,
+    "t": 1.35,
+    "sign_p": 0.0938,
+    "net_mean_pct": 0.289
+   },
+   "OOS_2011_2026": {
+    "n": 124,
+    "mean_pct": -0.199,
+    "median_pct": -0.022,
+    "win": 0.484,
+    "t": -1.01,
+    "sign_p": 0.6732,
+    "net_mean_pct": -0.283
+   }
+  }
+ },
+ "BNO_etf": {
+  "period": "2010-06-03..2026-12-02",
+  "FOMC_day": {
+   "all": {
+    "n": 129,
+    "mean_pct": 0.294,
+    "median_pct": 0.33,
+    "win": 0.543,
+    "t": 1.55,
+    "sign_p": 0.1893,
+    "net_mean_pct": 0.21
+   },
+   "placebo_p_same_weekday": 0.0583,
+   "IS_1994_2010": {
+    "n": 5,
+    "mean_pct": -0.9,
+    "median_pct": -0.656,
+    "win": 0.2,
+    "t": -1.94,
+    "sign_p": 0.9688,
+    "net_mean_pct": -0.984
+   },
+   "OOS_2011_2026": {
+    "n": 124,
+    "mean_pct": 0.343,
+    "median_pct": 0.435,
+    "win": 0.556,
+    "t": 1.75,
+    "sign_p": 0.1215,
+    "net_mean_pct": 0.259
+   }
+  },
+  "day_before": {
+   "all": {
+    "n": 129,
+    "mean_pct": -0.005,
+    "median_pct": 0.0,
+    "win": 0.488,
+    "t": -0.03,
+    "sign_p": 0.6376,
+    "net_mean_pct": -0.089
+   },
+   "placebo_p_same_weekday": 0.5864,
+   "IS_1994_2010": {
+    "n": 5,
+    "mean_pct": 0.362,
+    "median_pct": 0.459,
+    "win": 0.6,
+    "t": 1.07,
+    "sign_p": 0.5,
+    "net_mean_pct": 0.278
+   },
+   "OOS_2011_2026": {
+    "n": 124,
+    "mean_pct": -0.02,
+    "median_pct": 0.0,
+    "win": 0.484,
+    "t": -0.11,
+    "sign_p": 0.6732,
+    "net_mean_pct": -0.104
+   }
+  },
+  "day_after": {
+   "all": {
+    "n": 129,
+    "mean_pct": -0.169,
+    "median_pct": -0.023,
+    "win": 0.488,
+    "t": -0.89,
+    "sign_p": 0.6376,
+    "net_mean_pct": -0.253
+   },
+   "placebo_p_same_weekday": 0.9813,
+   "IS_1994_2010": {
+    "n": 5,
+    "mean_pct": 0.303,
+    "median_pct": 0.29,
+    "win": 0.6,
+    "t": 0.31,
+    "sign_p": 0.5,
+    "net_mean_pct": 0.219
+   },
+   "OOS_2011_2026": {
+    "n": 124,
+    "mean_pct": -0.188,
+    "median_pct": -0.203,
+    "win": 0.484,
+    "t": -0.97,
+    "sign_p": 0.6732,
+    "net_mean_pct": -0.272
+   }
+  }
+ },
+ "SP500 (date check)": {
+  "period": "1993-06-01..2026-12-02",
+  "FOMC_day": {
+   "all": {
+    "n": 260,
+    "mean_pct": 0.227,
+    "median_pct": 0.086,
+    "win": 0.546,
+    "t": 3.18,
+    "sign_p": 0.0768,
+    "net_mean_pct": 0.143
+   },
+   "placebo_p_same_weekday": 0.0032,
+   "IS_1994_2010": {
+    "n": 136,
+    "mean_pct": 0.348,
+    "median_pct": 0.299,
+    "win": 0.61,
+    "t": 3.52,
+    "sign_p": 0.0063,
+    "net_mean_pct": 0.264
+   },
+   "OOS_2011_2026": {
+    "n": 124,
+    "mean_pct": 0.095,
+    "median_pct": -0.015,
+    "win": 0.476,
+    "t": 0.93,
+    "sign_p": 0.7351,
+    "net_mean_pct": 0.011
+   }
+  },
+  "day_before": {
+   "all": {
+    "n": 260,
+    "mean_pct": 0.136,
+    "median_pct": 0.089,
+    "win": 0.562,
+    "t": 1.78,
+    "sign_p": 0.0272,
+    "net_mean_pct": 0.052
+   },
+   "placebo_p_same_weekday": 0.0835,
+   "IS_1994_2010": {
+    "n": 136,
+    "mean_pct": 0.212,
+    "median_pct": 0.099,
+    "win": 0.566,
+    "t": 1.75,
+    "sign_p": 0.0723,
+    "net_mean_pct": 0.128
+   },
+   "OOS_2011_2026": {
+    "n": 124,
+    "mean_pct": 0.053,
+    "median_pct": 0.066,
+    "win": 0.556,
+    "t": 0.59,
+    "sign_p": 0.1215,
+    "net_mean_pct": -0.031
+   }
+  },
+  "day_after": {
+   "all": {
+    "n": 260,
+    "mean_pct": -0.018,
+    "median_pct": 0.064,
+    "win": 0.538,
+    "t": -0.24,
+    "sign_p": 0.1193,
+    "net_mean_pct": -0.102
+   },
+   "placebo_p_same_weekday": 0.7277,
+   "IS_1994_2010": {
+    "n": 136,
+    "mean_pct": 0.061,
+    "median_pct": 0.179,
+    "win": 0.574,
+    "t": 0.53,
+    "sign_p": 0.0515,
+    "net_mean_pct": -0.023
+   },
+   "OOS_2011_2026": {
+    "n": 124,
+    "mean_pct": -0.106,
+    "median_pct": -0.006,
+    "win": 0.5,
+    "t": -1.04,
+    "sign_p": 0.5358,
+    "net_mean_pct": -0.19
+   }
+  }
+ }
+}
