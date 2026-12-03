@@ -1,0 +1,308 @@
+{
+ "series": "WTI tradable splice (EIA rolled front to 2024-04, USO after)",
+ "cot_last_report": "2026-11-24",
+ "how_to_read": "diff_pct > 0: Friday rises more when speculators hold more shorts than usual (what short covering before the weekend says); the same split on Monday-Thursday should show no such gap",
+ "1_daily_settlement_to_settlement": {
+  "all": {
+   "fridays_all": {
+    "n": 1682,
+    "mean_pct": 0.112,
+    "t": 2.096,
+    "winners": 0.523
+   },
+   "monday_to_thursday_all": {
+    "n": 7454,
+    "mean_pct": 0.021,
+    "t": 0.741,
+    "winners": 0.509
+   },
+   "fridays_split": {
+    "more_shorts_than_usual": {
+     "n": 723,
+     "mean_pct": 0.032,
+     "t": 0.357,
+     "winners": 0.494
+    },
+    "fewer_shorts_than_usual": {
+     "n": 876,
+     "mean_pct": 0.154,
+     "t": 2.295,
+     "winners": 0.547
+    },
+    "diff_pct": -0.122,
+    "p_two_sided": 0.261
+   },
+   "monday_to_thursday_split": {
+    "more_shorts_than_usual": {
+     "n": 3230,
+     "mean_pct": 0.047,
+     "t": 1.021,
+     "winners": 0.516
+    },
+    "fewer_shorts_than_usual": {
+     "n": 3852,
+     "mean_pct": 0.007,
+     "t": 0.189,
+     "winners": 0.506
+    },
+    "diff_pct": 0.04,
+    "p_two_sided": 0.485
+   }
+  },
+  "y1986_2005": {
+   "fridays_all": {
+    "n": 762,
+    "mean_pct": 0.182,
+    "t": 2.271,
+    "winners": 0.518
+   },
+   "monday_to_thursday_all": {
+    "n": 3417,
+    "mean_pct": 0.066,
+    "t": 1.494,
+    "winners": 0.505
+   },
+   "fridays_split": {
+    "more_shorts_than_usual": {
+     "n": 291,
+     "mean_pct": 0.148,
+     "t": 1.161,
+     "winners": 0.491
+    },
+    "fewer_shorts_than_usual": {
+     "n": 388,
+     "mean_pct": 0.166,
+     "t": 1.514,
+     "winners": 0.539
+    },
+    "diff_pct": -0.018,
+    "p_two_sided": 0.912
+   },
+   "monday_to_thursday_split": {
+    "more_shorts_than_usual": {
+     "n": 1311,
+     "mean_pct": 0.014,
+     "t": 0.195,
+     "winners": 0.506
+    },
+    "fewer_shorts_than_usual": {
+     "n": 1734,
+     "mean_pct": 0.131,
+     "t": 2.243,
+     "winners": 0.51
+    },
+    "diff_pct": -0.118,
+    "p_two_sided": 0.189
+   }
+  },
+  "y2006_2026": {
+   "fridays_all": {
+    "n": 920,
+    "mean_pct": 0.054,
+    "t": 0.755,
+    "winners": 0.526
+   },
+   "monday_to_thursday_all": {
+    "n": 4037,
+    "mean_pct": -0.016,
+    "t": -0.439,
+    "winners": 0.513
+   },
+   "fridays_split": {
+    "more_shorts_than_usual": {
+     "n": 432,
+     "mean_pct": -0.047,
+     "t": -0.387,
+     "winners": 0.495
+    },
+    "fewer_shorts_than_usual": {
+     "n": 488,
+     "mean_pct": 0.143,
+     "t": 1.737,
+     "winners": 0.553
+    },
+    "diff_pct": -0.19,
+    "p_two_sided": 0.185
+   },
+   "monday_to_thursday_split": {
+    "more_shorts_than_usual": {
+     "n": 1919,
+     "mean_pct": 0.07,
+     "t": 1.139,
+     "winners": 0.523
+    },
+    "fewer_shorts_than_usual": {
+     "n": 2118,
+     "mean_pct": -0.095,
+     "t": -2.15,
+     "winners": 0.503
+    },
+    "diff_pct": 0.165,
+    "p_two_sided": 0.027
+   }
+  }
+ },
+ "2_exness_friday_11_00_to_14_25": {
+  "fridays": {
+   "mid_all": {
+    "n": 334,
+    "mean_pct": 0.064,
+    "t": 1.174,
+    "winners": 0.554
+   },
+   "trade_after_spread_all": {
+    "n": 334,
+    "mean_pct": 0.012,
+    "t": 0.222,
+    "winners": 0.542
+   },
+   "mid_split": {
+    "more_shorts_than_usual": {
+     "n": 188,
+     "mean_pct": 0.155,
+     "t": 2.273,
+     "winners": 0.585
+    },
+    "fewer_shorts_than_usual": {
+     "n": 146,
+     "mean_pct": -0.054,
+     "t": -0.619,
+     "winners": 0.514
+    },
+    "diff_pct": 0.209,
+    "p_two_sided": 0.053
+   },
+   "trade_after_spread_split": {
+    "more_shorts_than_usual": {
+     "n": 188,
+     "mean_pct": 0.107,
+     "t": 1.565,
+     "winners": 0.58
+    },
+    "fewer_shorts_than_usual": {
+     "n": 146,
+     "mean_pct": -0.111,
+     "t": -1.269,
+     "winners": 0.493
+    },
+    "diff_pct": 0.218,
+    "p_two_sided": 0.047
+   },
+   "trade_y2019_2022_split": {
+    "more_shorts_than_usual": {
+     "n": 63,
+     "mean_pct": -0.048,
+     "t": -0.442,
+     "winners": 0.508
+    },
+    "fewer_shorts_than_usual": {
+     "n": 97,
+     "mean_pct": -0.058,
+     "t": -0.583,
+     "winners": 0.505
+    },
+    "diff_pct": 0.01,
+    "p_two_sided": 0.945
+   },
+   "trade_y2023_2026_split": {
+    "more_shorts_than_usual": {
+     "n": 125,
+     "mean_pct": 0.186,
+     "t": 2.13,
+     "winners": 0.616
+    },
+    "fewer_shorts_than_usual": {
+     "n": 49,
+     "mean_pct": -0.215,
+     "t": -1.262,
+     "winners": 0.469
+    },
+    "diff_pct": 0.4,
+    "p_two_sided": 0.023
+   }
+  },
+  "monday_to_thursday": {
+   "mid_all": {
+    "n": 1477,
+    "mean_pct": -0.045,
+    "t": -1.424,
+    "winners": 0.504
+   },
+   "trade_after_spread_all": {
+    "n": 1477,
+    "mean_pct": -0.097,
+    "t": -3.074,
+    "winners": 0.476
+   },
+   "mid_split": {
+    "more_shorts_than_usual": {
+     "n": 841,
+     "mean_pct": 0.026,
+     "t": 0.649,
+     "winners": 0.522
+    },
+    "fewer_shorts_than_usual": {
+     "n": 636,
+     "mean_pct": -0.139,
+     "t": -2.808,
+     "winners": 0.48
+    },
+    "diff_pct": 0.165,
+    "p_two_sided": 0.011
+   },
+   "trade_after_spread_split": {
+    "more_shorts_than_usual": {
+     "n": 841,
+     "mean_pct": -0.023,
+     "t": -0.561,
+     "winners": 0.496
+    },
+    "fewer_shorts_than_usual": {
+     "n": 636,
+     "mean_pct": -0.195,
+     "t": -3.938,
+     "winners": 0.45
+    },
+    "diff_pct": 0.172,
+    "p_two_sided": 0.007
+   },
+   "trade_y2019_2022_split": {
+    "more_shorts_than_usual": {
+     "n": 287,
+     "mean_pct": -0.006,
+     "t": -0.092,
+     "winners": 0.481
+    },
+    "fewer_shorts_than_usual": {
+     "n": 426,
+     "mean_pct": -0.194,
+     "t": -3.041,
+     "winners": 0.467
+    },
+    "diff_pct": 0.188,
+    "p_two_sided": 0.051
+   },
+   "trade_y2023_2026_split": {
+    "more_shorts_than_usual": {
+     "n": 554,
+     "mean_pct": -0.031,
+     "t": -0.619,
+     "winners": 0.504
+    },
+    "fewer_shorts_than_usual": {
+     "n": 210,
+     "mean_pct": -0.197,
+     "t": -2.593,
+     "winners": 0.414
+    },
+    "diff_pct": 0.166,
+    "p_two_sided": 0.079
+   }
+  },
+  "friday_gap_minus_monday_to_thursday_gap_pct": {
+   "mid_split": 0.044,
+   "trade_after_spread_split": 0.046
+  }
+ },
+ "reading": "No weekend version of the holiday short covering. Daily, 1986-2026: Fridays are a little up (+0.11%, fading to +0.05% since 2006), and not more when speculators hold more shorts: about equal in 1986-2005, lower in 2006-2026. On Exness 2019-2026 the Friday afternoon is higher with more shorts, but Monday-Thursday afternoons split the same way by about as much, so nothing is Friday's own. That general split (afternoons weak when speculators hold fewer shorts than usual) shows in both halves of 2019-2026, but the daily data turn it around between 1986-2005 and 2006-2026, and a 3-year reading changes slowly (the days come in long runs, so they are far fewer independent cases than they look): not a trade."
+}
