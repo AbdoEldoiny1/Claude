@@ -178,6 +178,7 @@ def main():
         early = (exit_day.month, exit_day.day) in {(12, 24), (7, 3)}       # early-close sessions: exit sooner
         out_t = cairo(exit_day, "13:15" if early else "14:25")
         print(f"  • {HOL_AR.get(name, name)} ({h}): يوم {exit_day} اشتري الساعة {cairo(exit_day, '11:00')} بتوقيت القاهرة "
+              f"(أو أي وقت من {cairo(exit_day, '10:40')} لـ {cairo(exit_day, '11:20')}) "
               f"وبيع الساعة {out_t}{' (السوق بيقفل بدري اليوم ده، والأثر فيه ضعيف)' if early else ''}. الحجم {hb:.2f} برميل{lots_text(hb, a)}.{tag}")
 
 
