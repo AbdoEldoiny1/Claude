@@ -201,6 +201,10 @@ for a, b in (("09:30", "11:00"), ("11:00", "14:25")):
 # 14:30 settlement; the later ones only check that nothing is left after it.
 sec["exit_grid_from_11:00_without_early_closes"] = {x: summary([trade(hhmm(P, "11:00"), hhmm(P, x)) for P in normal])
                                                     for x in ("12:00", "13:00", "13:30", "14:00", "14:25", "14:35", "15:00", "16:00")}
+# how exact must the entry be? Every 5 minutes 10:00 .. 12:00 to the usual exit (all events, early closes included)
+Ps = list(E.pre_holiday_day.map(pd.Timestamp))
+sec["entry_every_5_minutes_to_usual_exit"] = {f"{k // 60:02d}:{k % 60:02d}": summary([trade(P + pd.Timedelta(minutes=k), out_t(P)) for P in Ps])
+                                              for k in range(600, 721, 5)}
 sec["events"] = E.round(5).to_dict("records")
 res["5_holiday_trade_on_exness"] = sec
 

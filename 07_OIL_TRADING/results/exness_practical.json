@@ -1347,6 +1347,208 @@
     "sd_pct": 1.089
    }
   },
+  "entry_every_5_minutes_to_usual_exit": {
+   "10:00": {
+    "n": 67,
+    "mean_pct": 0.174,
+    "t": 1.073,
+    "winners": 0.552,
+    "median_pct": 0.196,
+    "sd_pct": 1.326
+   },
+   "10:05": {
+    "n": 67,
+    "mean_pct": 0.168,
+    "t": 1.083,
+    "winners": 0.567,
+    "median_pct": 0.199,
+    "sd_pct": 1.271
+   },
+   "10:10": {
+    "n": 67,
+    "mean_pct": 0.212,
+    "t": 1.359,
+    "winners": 0.522,
+    "median_pct": 0.117,
+    "sd_pct": 1.277
+   },
+   "10:15": {
+    "n": 67,
+    "mean_pct": 0.226,
+    "t": 1.533,
+    "winners": 0.537,
+    "median_pct": 0.204,
+    "sd_pct": 1.206
+   },
+   "10:20": {
+    "n": 67,
+    "mean_pct": 0.252,
+    "t": 1.742,
+    "winners": 0.537,
+    "median_pct": 0.176,
+    "sd_pct": 1.183
+   },
+   "10:25": {
+    "n": 67,
+    "mean_pct": 0.289,
+    "t": 2.06,
+    "winners": 0.552,
+    "median_pct": 0.266,
+    "sd_pct": 1.15
+   },
+   "10:30": {
+    "n": 67,
+    "mean_pct": 0.311,
+    "t": 2.257,
+    "winners": 0.552,
+    "median_pct": 0.165,
+    "sd_pct": 1.127
+   },
+   "10:35": {
+    "n": 67,
+    "mean_pct": 0.383,
+    "t": 2.818,
+    "winners": 0.642,
+    "median_pct": 0.198,
+    "sd_pct": 1.112
+   },
+   "10:40": {
+    "n": 67,
+    "mean_pct": 0.428,
+    "t": 2.988,
+    "winners": 0.627,
+    "median_pct": 0.311,
+    "sd_pct": 1.172
+   },
+   "10:45": {
+    "n": 67,
+    "mean_pct": 0.441,
+    "t": 3.145,
+    "winners": 0.657,
+    "median_pct": 0.308,
+    "sd_pct": 1.148
+   },
+   "10:50": {
+    "n": 67,
+    "mean_pct": 0.417,
+    "t": 3.001,
+    "winners": 0.657,
+    "median_pct": 0.294,
+    "sd_pct": 1.136
+   },
+   "10:55": {
+    "n": 67,
+    "mean_pct": 0.445,
+    "t": 3.242,
+    "winners": 0.701,
+    "median_pct": 0.302,
+    "sd_pct": 1.123
+   },
+   "11:00": {
+    "n": 67,
+    "mean_pct": 0.446,
+    "t": 3.403,
+    "winners": 0.687,
+    "median_pct": 0.337,
+    "sd_pct": 1.074
+   },
+   "11:05": {
+    "n": 67,
+    "mean_pct": 0.438,
+    "t": 3.363,
+    "winners": 0.687,
+    "median_pct": 0.347,
+    "sd_pct": 1.065
+   },
+   "11:10": {
+    "n": 67,
+    "mean_pct": 0.44,
+    "t": 3.348,
+    "winners": 0.672,
+    "median_pct": 0.295,
+    "sd_pct": 1.075
+   },
+   "11:15": {
+    "n": 67,
+    "mean_pct": 0.441,
+    "t": 3.501,
+    "winners": 0.687,
+    "median_pct": 0.189,
+    "sd_pct": 1.032
+   },
+   "11:20": {
+    "n": 67,
+    "mean_pct": 0.422,
+    "t": 3.267,
+    "winners": 0.627,
+    "median_pct": 0.304,
+    "sd_pct": 1.058
+   },
+   "11:25": {
+    "n": 67,
+    "mean_pct": 0.389,
+    "t": 3.101,
+    "winners": 0.672,
+    "median_pct": 0.243,
+    "sd_pct": 1.028
+   },
+   "11:30": {
+    "n": 67,
+    "mean_pct": 0.347,
+    "t": 2.852,
+    "winners": 0.612,
+    "median_pct": 0.164,
+    "sd_pct": 0.997
+   },
+   "11:35": {
+    "n": 67,
+    "mean_pct": 0.313,
+    "t": 2.775,
+    "winners": 0.642,
+    "median_pct": 0.182,
+    "sd_pct": 0.923
+   },
+   "11:40": {
+    "n": 67,
+    "mean_pct": 0.314,
+    "t": 2.731,
+    "winners": 0.612,
+    "median_pct": 0.166,
+    "sd_pct": 0.941
+   },
+   "11:45": {
+    "n": 67,
+    "mean_pct": 0.311,
+    "t": 2.732,
+    "winners": 0.627,
+    "median_pct": 0.204,
+    "sd_pct": 0.932
+   },
+   "11:50": {
+    "n": 67,
+    "mean_pct": 0.322,
+    "t": 2.9,
+    "winners": 0.642,
+    "median_pct": 0.136,
+    "sd_pct": 0.908
+   },
+   "11:55": {
+    "n": 67,
+    "mean_pct": 0.311,
+    "t": 2.894,
+    "winners": 0.582,
+    "median_pct": 0.136,
+    "sd_pct": 0.881
+   },
+   "12:00": {
+    "n": 67,
+    "mean_pct": 0.289,
+    "t": 2.785,
+    "winners": 0.612,
+    "median_pct": 0.196,
+    "sd_pct": 0.849
+   }
+  },
   "events": [
    {
     "pre_holiday_day": "2019-04-18",
