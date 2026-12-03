@@ -20,6 +20,7 @@ import argparse
 import datetime as dt
 import os
 import sys
+import time
 import warnings
 from zoneinfo import ZoneInfo
 
@@ -41,15 +42,33 @@ NAMES_AR = ["يناير", "فبراير", "مارس", "أبريل", "مايو", 
 def last_trade(year, month):
     """NYMEX CL: 3 business days before the 25th of the prior month (4 if the 25th is not a business day)."""
     py, pm = (year, month - 1) if month > 1 else (year - 1, 12)
-    d25 = dt.date(py, pm, 25)
-    not_bd = d25.weekday() >= 5 or (pm == 12)          # Dec 25 is a holiday
-    days = pd.bdate_range(end=d25 - dt.timedelta(days=1), periods=10)
-    return days[-(4 if not_bd else 3)].date()
+    d25 = pd.Timestamp(py, pm, 25)
+    bd = pd.bdate_range(d25 - pd.Timedelta(days=40), d25)
+    bd = bd[~bd.isin(nymex_holidays(str(bd[0].date()), str(d25.date())).index)]
+    prior = bd[bd < d25]
+    return (prior[-3] if d25 in bd else prior[-4]).date()
+
+
+def download(ticker, **kw):
+    """yfinance with two retries: Yahoo sometimes refuses for a while (429, too many requests)."""
+    for wait in (0, 5, 20):
+        time.sleep(wait)
+        try:
+            d = yf.download(ticker, progress=False, **kw)
+        except Exception:
+            d = None
+        if d is not None and len(d):
+            return d
+    return None
+
+
+def no_data():
+    sys.exit("⚠️ ياهو مش بيرد دلوقتي (أو رافض الطلبات). استنى 10 دقايق وجرّب تاني.")
 
 
 def close(ticker):
-    d = yf.download(ticker, period="10d", interval="1d", progress=False, auto_adjust=False)
-    if not len(d):
+    d = download(ticker, period="10d", interval="1d", auto_adjust=False)
+    if d is None:
         return None, None
     c = d["Close"].iloc[:, 0] if isinstance(d.columns, pd.MultiIndex) else d["Close"]
     return float(c.iloc[-1]), c.index[-1].date()
@@ -95,11 +114,15 @@ def main():
     px = []
     for y, m, lt in chain:
         p, d = close(f"CL{MONTHS[m - 1]}{str(y)[2:]}.NYM")
+        if p is None:
+            no_data()
         px.append((y, m, lt, p, d))
     (y1, m1, lt1, p1, d1), (y2, m2, _, p2, _), (y3, m3, _, p3, _) = px
     spread = p1 - p2
 
-    uso = yf.download("USO", period="3mo", interval="1d", progress=False, auto_adjust=True)
+    uso = download("USO", period="3mo", interval="1d", auto_adjust=True)
+    if uso is None:
+        no_data()
     uc = uso["Close"].iloc[:, 0] if isinstance(uso.columns, pd.MultiIndex) else uso["Close"]
     rv = float(uc.pct_change().tail(20).std() * np.sqrt(252))
     ovx, _ = close("^OVX")
@@ -112,7 +135,7 @@ def main():
     print(f"📅 {d1}  (آخر إغلاق)")
     print(f"المنحنى: {NAMES_AR[m1-1]} {p1:.2f} | {NAMES_AR[m2-1]} {p2:.2f} | {NAMES_AR[m3-1]} {p3:.2f}")
     print(f"الفرق ({NAMES_AR[m1-1]} − {NAMES_AR[m2-1]}) = {spread:+.2f}$  →  {'Backwardation' if long else 'Contango'}")
-    print(f"التذبذب: آخر 20 يوم {rv:.0%} في السنة | مؤشر الخوف OVX {ovx:.1f}")
+    print(f"التذبذب: آخر 20 يوم {rv:.0%} في السنة | مؤشر الخوف OVX " + (f"{ovx:.1f}" if ovx else "مش متاح"))
     if long:
         print(f"الإشارة: 🟢 شراء (LONG). لو إنت داخل شراء، خليك.")
         print(f"الحجم لحساب {a.equity:.0f}$ (مخاطرة {'متوسطة' if a.risk == 'medium' else 'عالية'}): "
@@ -120,6 +143,9 @@ def main():
     else:
         print("الإشارة: ⚪ برّه (FLAT). اقفل أي شراء ومتفتحش صفقة.")
     print(f"العقد الأول ({NAMES_AR[m1-1]}) آخر تداول له حوالي {lt1}. قبلها بـ 5 أيام عمل الحساب بيتنقل للعقد اللي بعده.")
+    if long:
+        print(f"⚠️ يوم التحويل ده الفرق حوالي {spread * barrels:.2f}$ على حجمك. اتأكد إن البروكر بيرجّعه (Rollover adjustment)، "
+              "ولو مش بيرجّعه اقفل الصفقة قبل التحويل وافتحها بعده (roll_adjustment.py).")
 
     hb = exposure * a.equity / p1
     print("\n🎯 صفقة ما قبل الإجازة (شراء ليلة واحدة، فوق صفقة الـ carry لو موجودة):")
