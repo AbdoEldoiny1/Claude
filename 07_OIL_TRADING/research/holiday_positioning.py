@@ -8,7 +8,8 @@ If shorts are covered so as not to be stuck while NYMEX is shut, the rise should
   2) bigger after a fall in the 10 sessions before (shorts sitting on profits);
   3) bigger when oil is unusually volatile (more risk in being stuck over the closure);
   4) partly given back after the holiday, more so after a big rise (shorts come back): the correlation between
-     the pre-holiday return and the next session's return, against the same correlation on all other days.
+     the pre-holiday return and the next session's return, against the same correlation on all other days;
+  5) and given back mainly when shorts were crowded: the first session after the holiday split by the same reading.
 Fixed cut-offs, nothing fitted: z above/below 0, prior return below/above 0, 20-day volatility above/below its
 median of the last year. Difference of means with a label-shuffle p-value (two-sided, 20,000 shuffles), and the
 same split in 1986-2005 and 2006-2026. Series: the tradable WTI splice of holiday_effect.py (1986-2026).
@@ -154,6 +155,29 @@ res["given_back_after_holiday"] = dict(
 sims = np.array([np.corrcoef(ok.ret.values, rng.permutation(ok.after.values))[0, 1] for _ in range(20000)])
 res["given_back_after_holiday"]["p_corr_below"] = round(float((sims <= res["given_back_after_holiday"]["corr_pre_vs_after"]).mean()), 4)
 
+# 5) if shorts are bought back before the closure, they may come back after it: the first session after the holiday,
+#    split by the same speculator-shorts reading (added after seeing 1-4; the natural next prediction, still a new test)
+d5 = ev.dropna(subset=["spec_short_z", "after"])
+hi5 = d5.spec_short_z >= 0
+a5, k5 = d5.after.values, int(hi5.sum())
+diff5 = d5.after[hi5].mean() - d5.after[~hi5].mean()
+sims5 = np.array([(lambda p: a5[p[:k5]].mean() - a5[p[k5:]].mean())(rng.permutation(len(a5))) for _ in range(20000)])
+w5 = d5.after.clip(-0.05, 0.05)
+pct = lambda x: round(float(x.mean() * 100), 3)
+res["after_holiday_by_spec_shorts"] = dict(
+    more_shorts=dict(n=k5, mean_pct=pct(d5.after[hi5]), t=round(tstat(d5.after[hi5]), 2)),
+    fewer_shorts=dict(n=int((~hi5).sum()), mean_pct=pct(d5.after[~hi5]), t=round(tstat(d5.after[~hi5]), 2)),
+    diff_pct=round(float(diff5 * 100), 3), p_two_sided=round(float((np.abs(sims5) >= abs(diff5)).mean()), 4),
+    trimmed_5pct=[pct(w5[hi5]), pct(w5[~hi5])], median_pct=[round(float(d5.after[hi5].median() * 100), 3),
+                                                       round(float(d5.after[~hi5].median() * 100), 3)],
+    win=[round(float((d5.after[hi5] > 0).mean()), 2), round(float((d5.after[~hi5] > 0).mean()), 2)],
+    by_decade={f"{a}_{b}": [pct(x.after[x.spec_short_z >= 0]), pct(x.after[x.spec_short_z < 0])]
+               for a, b in (("1986", "1995"), ("1996", "2005"), ("2006", "2015"), ("2016", "2026"))
+               for x in [d5.loc[a:b]]},
+    pre_and_after_more_shorts_pct=[pct(d5.ret[hi5]), pct(d5.after[hi5])],
+    pre_and_after_fewer_shorts_pct=[pct(d5.ret[~hi5]), pct(d5.after[~hi5])],
+    note="lists are [more shorts than usual, fewer shorts than usual] unless named pre/after")
+
 os.makedirs(os.path.dirname(os.path.abspath(OUTJ)), exist_ok=True)
 json.dump(res, open(OUTJ, "w"), indent=1)
 for var in TESTS:
@@ -166,3 +190,4 @@ for var in TESTS:
               f" p={s.get('p_two_sided')} rho={s.get('spearman')}")
 print("== given back:", res["given_back_after_holiday"])
 print("== robustness:", json.dumps(res["spec_short_robustness"]))
+print("== after the holiday by shorts:", json.dumps(res["after_holiday_by_spec_shorts"]))

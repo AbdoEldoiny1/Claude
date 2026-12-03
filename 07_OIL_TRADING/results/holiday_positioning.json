@@ -368,5 +368,58 @@
   "y1986_2005_corr": 0.078,
   "y2006_2026_corr": -0.114,
   "p_corr_below": 0.3024
+ },
+ "after_holiday_by_spec_shorts": {
+  "more_shorts": {
+   "n": 153,
+   "mean_pct": -0.414,
+   "t": -1.71
+  },
+  "fewer_shorts": {
+   "n": 186,
+   "mean_pct": 0.276,
+   "t": 1.28
+  },
+  "diff_pct": -0.69,
+  "p_two_sided": 0.0338,
+  "trimmed_5pct": [
+   -0.359,
+   0.257
+  ],
+  "median_pct": [
+   -0.289,
+   0.365
+  ],
+  "win": [
+   0.42,
+   0.56
+  ],
+  "by_decade": {
+   "1986_1995": [
+    -1.018,
+    0.778
+   ],
+   "1996_2005": [
+    0.258,
+    0.247
+   ],
+   "2006_2015": [
+    -0.773,
+    0.467
+   ],
+   "2016_2026": [
+    -0.677,
+    -0.457
+   ]
+  },
+  "pre_and_after_more_shorts_pct": [
+   0.804,
+   -0.414
+  ],
+  "pre_and_after_fewer_shorts_pct": [
+   0.267,
+   0.276
+  ],
+  "note": "lists are [more shorts than usual, fewer shorts than usual] unless named pre/after"
  }
 }
