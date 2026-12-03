@@ -1,0 +1,184 @@
+{
+ "WTI_tradable_splice": {
+  "period": "1986-01-03..2026-12-02",
+  "all_days": {
+   "n": 9494,
+   "mean_pct": 0.054,
+   "median_pct": 0.083,
+   "win": 0.516,
+   "t": 2.18
+  },
+  "pre_holiday": {
+   "n": 358,
+   "mean_pct": 0.47,
+   "median_pct": 0.295,
+   "win": 0.617,
+   "t": 3.78
+  },
+  "placebo_p": 0.0004,
+  "pre_1986_2005": {
+   "n": 171,
+   "mean_pct": 0.419,
+   "median_pct": 0.396,
+   "win": 0.637,
+   "t": 2.65
+  },
+  "pre_2006_2026": {
+   "n": 187,
+   "mean_pct": 0.516,
+   "median_pct": 0.229,
+   "win": 0.599,
+   "t": 2.73
+  }
+ },
+ "GASOLINE_NYH_spot": {
+  "period": "1986-06-03..2026-12-01",
+  "all_days": {
+   "n": 9111,
+   "mean_pct": 0.052,
+   "median_pct": 0.062,
+   "win": 0.504,
+   "t": 1.84
+  },
+  "pre_holiday": {
+   "n": 351,
+   "mean_pct": 0.401,
+   "median_pct": 0.447,
+   "win": 0.57,
+   "t": 2.95
+  },
+  "placebo_p": 0.0091,
+  "pre_1986_2005": {
+   "n": 166,
+   "mean_pct": 0.331,
+   "median_pct": 0.244,
+   "win": 0.524,
+   "t": 1.58
+  },
+  "pre_2006_2026": {
+   "n": 185,
+   "mean_pct": 0.464,
+   "median_pct": 0.582,
+   "win": 0.611,
+   "t": 2.62
+  }
+ },
+ "HEATING_OIL_NYH_spot": {
+  "period": "1986-06-03..2026-12-01",
+  "all_days": {
+   "n": 8758,
+   "mean_pct": 0.065,
+   "median_pct": 0.0,
+   "win": 0.499,
+   "t": 2.17
+  },
+  "pre_holiday": {
+   "n": 345,
+   "mean_pct": 0.16,
+   "median_pct": 0.146,
+   "win": 0.519,
+   "t": 1.26
+  },
+  "placebo_p": 0.2675,
+  "pre_1986_2005": {
+   "n": 157,
+   "mean_pct": 0.186,
+   "median_pct": 0.391,
+   "win": 0.561,
+   "t": 0.92
+  },
+  "pre_2006_2026": {
+   "n": 188,
+   "mean_pct": 0.139,
+   "median_pct": 0.0,
+   "win": 0.484,
+   "t": 0.86
+  }
+ },
+ "NATGAS_HenryHub_spot": {
+  "period": "1997-01-08..2026-12-01",
+  "all_days": {
+   "n": 5654,
+   "mean_pct": 0.289,
+   "median_pct": 0.0,
+   "win": 0.453,
+   "t": 2.45
+  },
+  "pre_holiday": {
+   "n": 235,
+   "mean_pct": 0.841,
+   "median_pct": -0.279,
+   "win": 0.34,
+   "t": 0.55
+  },
+  "placebo_p": 0.1495,
+  "pre_1986_2005": {
+   "n": 52,
+   "mean_pct": -1.463,
+   "median_pct": -0.218,
+   "win": 0.423,
+   "t": -1.26
+  },
+  "pre_2006_2026": {
+   "n": 183,
+   "mean_pct": 1.496,
+   "median_pct": -0.279,
+   "win": 0.317,
+   "t": 0.78
+  }
+ },
+ "SP500": {
+  "period": "1985-12-03..2026-12-02",
+  "all_days": {
+   "n": 10253,
+   "mean_pct": 0.041,
+   "median_pct": 0.065,
+   "win": 0.539,
+   "t": 3.64
+  },
+  "pre_holiday": {
+   "n": 367,
+   "mean_pct": 0.118,
+   "median_pct": 0.133,
+   "win": 0.586,
+   "t": 2.53
+  },
+  "placebo_p": 0.0869,
+  "pre_1986_2005": {
+   "n": 179,
+   "mean_pct": 0.087,
+   "median_pct": 0.049,
+   "win": 0.542,
+   "t": 1.28
+  },
+  "pre_2006_2026": {
+   "n": 188,
+   "mean_pct": 0.147,
+   "median_pct": 0.167,
+   "win": 0.628,
+   "t": 2.31
+  }
+ },
+ "WTI_on_SP500_same_day": {
+  "n": 358,
+  "alpha_pct": 0.408,
+  "alpha_t": 3.32,
+  "beta": 0.51,
+  "beta_t": 3.78,
+  "corr": 0.2
+ },
+ "WTI_when_stocks_fell": {
+  "n": 148,
+  "mean_pct": 0.216,
+  "median_pct": 0.168,
+  "win": 0.554,
+  "t": 1.27
+ },
+ "WTI_when_stocks_rose": {
+  "n": 210,
+  "mean_pct": 0.649,
+  "median_pct": 0.466,
+  "win": 0.662,
+  "t": 3.73
+ }
+}
