@@ -114,12 +114,13 @@ for typ, x in MEAS.items():                                         # which (typ
 SC = pd.DataFrame(score).sort_values("corr", ascending=False).reset_index(drop=True)
 top = SC.iloc[0] if len(SC) else None
 use_rule = top is not None and top["corr"] >= 0.6 and 0.5 <= top["slope"] <= 1.5
-roll_bars, M = [], []
+roll_bars, M, GAPS = [], [], []
 for L in cyc:
     if use_rule:
         j = rule_bar(L, int(top.k), int(top.sh), MEAS[top.type])
         if j is not None:
             roll_bars.append(j)
+            GAPS.append((L.date(), naive[j], float(MEAS[top.type][j]), float(expected_gap(naive[[j]])[0])))
             if L in testable:
                 M.append((MEAS[top.type][j], expected_gap(naive[[j]])[0]))
     elif L in testable:                                             # no clear rule: drop every bar that looks like it
@@ -127,6 +128,9 @@ for L in cyc:
         q = sel[qualifies(glog[sel], expected_gap(naive[sel]))]
         roll_bars += [int(j) for j in q]
 M = np.array(M).reshape(-1, 2)
+# one row per contract roll: the gap is log(next contract / expiring one), a monthly reading of the curve (carry_oos.py)
+pd.DataFrame(GAPS, columns=["last_trading_day", "roll_bar_new_york", "gap_log", "eia_c2_c1_log"]).to_csv(
+    os.path.join(os.path.dirname(os.path.abspath(OUT)), "cfd_roll_gaps.csv"), index=False)
 h["jump"] = False
 h.iloc[roll_bars, h.columns.get_loc("jump")] = True
 excl = h.jump.values | bad
