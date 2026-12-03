@@ -1213,7 +1213,24 @@
     "median_pct": -0.118,
     "sd_pct": 1.497
    },
-   "difference_t": 1.354
+   "difference_t": 1.354,
+   "control_fridays_not_pre_holiday": {
+    "n": 211,
+    "mean_pct": 0.093,
+    "t": 1.163,
+    "winners": 0.502,
+    "median_pct": 0.002,
+    "sd_pct": 1.156
+   },
+   "control_monday_to_thursday": {
+    "n": 915,
+    "mean_pct": -0.122,
+    "t": -2.359,
+    "winners": 0.451,
+    "median_pct": -0.164,
+    "sd_pct": 1.563
+   },
+   "fridays_minus_mon_thu_t": 2.26
   },
   "mid_move_11:00_to_14:25_without_early_closes": {
    "pre_holiday": {
@@ -1232,7 +1249,24 @@
     "median_pct": -0.047,
     "sd_pct": 1.87
    },
-   "difference_t": -1.209
+   "difference_t": -1.209,
+   "control_fridays_not_pre_holiday": {
+    "n": 206,
+    "mean_pct": 0.035,
+    "t": 0.275,
+    "winners": 0.476,
+    "median_pct": -0.055,
+    "sd_pct": 1.842
+   },
+   "control_monday_to_thursday": {
+    "n": 914,
+    "mean_pct": -0.002,
+    "t": -0.026,
+    "winners": 0.486,
+    "median_pct": -0.03,
+    "sd_pct": 1.877
+   },
+   "fridays_minus_mon_thu_t": 0.259
   },
   "events": [
    {

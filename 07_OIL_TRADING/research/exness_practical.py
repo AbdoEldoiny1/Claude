@@ -189,9 +189,14 @@ for a, b in (("09:30", "11:00"), ("11:00", "14:25")):
     e = np.array([mid_move(P, a, b) for P in normal])
     o = np.array([mid_move(d, a, b) for d in others])
     e, o = e[np.isfinite(e)], o[np.isfinite(o)]
+    f = np.array([mid_move(d, a, b) for d in others if d.dayofweek == 4])   # a normal weekend ahead: a smaller version?
+    w = np.array([mid_move(d, a, b) for d in others if d.dayofweek < 4])
+    f, w = f[np.isfinite(f)], w[np.isfinite(w)]
     sec[f"mid_move_{a}_to_{b}_without_early_closes"] = dict(
         pre_holiday=summary(e), other_days=summary(o),
-        difference_t=r3((e.mean() - o.mean()) / np.sqrt(e.var(ddof=1) / len(e) + o.var(ddof=1) / len(o))) if len(e) > 2 else None)
+        difference_t=r3((e.mean() - o.mean()) / np.sqrt(e.var(ddof=1) / len(e) + o.var(ddof=1) / len(o))) if len(e) > 2 else None,
+        control_fridays_not_pre_holiday=summary(f), control_monday_to_thursday=summary(w),
+        fridays_minus_mon_thu_t=r3((f.mean() - w.mean()) / np.sqrt(f.var(ddof=1) / len(f) + w.var(ddof=1) / len(w))) if len(f) > 2 else None)
 sec["events"] = E.round(5).to_dict("records")
 res["5_holiday_trade_on_exness"] = sec
 

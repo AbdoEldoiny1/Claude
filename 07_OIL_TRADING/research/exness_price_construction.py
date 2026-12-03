@@ -20,6 +20,8 @@ come through the swap, or it does not come.
    with Exness's own 2024-2026 spread (half-spread 0.01%). Exness's real swap is not in its public data.
 4) the swap a long needs to get back what the price leaves out, per barrel per day, at the average backwardation of
    the long days and at today's curve.
+5) when in the day the weight moves: each New York hour's Exness return against the curve known before the
+   session (2019-2024). A one-step daily shift would show as one hour with a slope near -0.046.
 2020-03-15 .. 2020-06-15 (negative prices) is left out.
     python3 exness_price_construction.py [output.json]   (default results/exness_price_construction.json)
 """
@@ -189,6 +191,49 @@ res["4_swap_needed_by_a_long"] = dict(
     avg_log_C1_over_C2_on_those_days_pct=r3(g.slope_pct.mean()),
     rule_of_thumb="per calendar day, about (contract 1 - contract 2) / 30 per barrel; with C1 - C2 = 1.16$ that is about 0.039$ "
                   "a barrel a day (39 points of 0.001$). A swap long below that keeps part of the roll yield from you; a negative one keeps all of it")
+# 5) when in the day the weight moves ------------------------------------------------------------------------------------
+# If the slide happened in one step a day (say at the daily reopen), that minute would drop by about 0.046 x log(C1/C2)
+# in backwardation, a small edge for whoever knows the minute. Each New York hour's return (Exness mid, minute to
+# minute, the reopen gap counted in the hour it lands in) against the curve known before the session, 2019-2024.
+lm = np.log(m.mid.values)
+hr = pd.DataFrame({"r": np.diff(lm), "hour": ny.hour[1:], "day": (ny[1:] + pd.Timedelta(hours=6)).normalize()})
+c = eia[["RCLC1", "RCLC2"]].dropna()
+c = c[(c > 5).all(axis=1)]
+s_known = np.log(c.RCLC1 / c.RCLC2).shift(1)
+hr["s"] = s_known.reindex(hr.day).values
+hr = hr[np.isfinite(hr.s) & ~((hr.day >= SKIP[0]) & (hr.day < SKIP[1]))]
+by = hr.groupby(["day", "hour"]).r.sum().unstack()
+sd = hr.groupby("day").s.first()
+days = by.index[by.index.isin(td)]
+to = pd.Series([td.get_loc(n) - td.get_loc(d) for d, n in zip(days, LTD[LTD.searchsorted(days)])], index=days)
+groups = {"all_days": by.index, "inside_the_slide_4_to_22_days_before": to.index[(to >= 4) & (to <= 22)],
+          "last_0_to_2_days_no_slide": to.index[to <= 2]}
+inside = groups["inside_the_slide_4_to_22_days_before"]
+groups["inside_2019_2021"], groups["inside_2022_2024"] = inside[inside < "2022-01-01"], inside[inside >= "2022-01-01"]
+
+
+def slope(y):
+    y = y.dropna()
+    if len(y) < 30:
+        return None
+    x = sd.reindex(y.index)
+    b, a = np.polyfit(x, y, 1)
+    se = np.sqrt((y - a - b * x).var() / ((len(x) - 1) * x.var()))
+    return dict(slope=r3(b), t=r3(b / se), n=int(len(y)))
+
+
+slopes = {f"{h:02d}": {g: slope(by[h].reindex(ix)) for g, ix in groups.items()} for h in by.columns}
+day_tot = hr.groupby("day").r.sum()
+res["5_when_the_weight_moves"] = dict(
+    days=int(len(sd)), by_new_york_hour=slopes,
+    whole_session_slope=r3(np.polyfit(sd.reindex(day_tot.index), day_tot, 1)[0]),
+    expected_if_in_one_step="about -0.046 in one hour, on the days inside the slide only, and about 0 in the other hours",
+    reading="no hour shows it. The largest, 04:00 New York (-0.05, t -2.6), is mostly on the last days before expiry, "
+            "when the weight does not move (-0.15 there), weaker inside the slide (-0.04, t -1.8) and of opposite sign "
+            "inside the slide in 2019-21 and 2022-24; a rule of the price feed would not flip. Noise among 24 hours. The "
+            "weight slides through the day, not in one step, so there is nothing to catch at the reopen or at any other "
+            "minute (a minute-by-minute scan of the same data agrees: the largest single-minute slope is -0.018, with "
+            "positive ones as large)")
 os.makedirs(os.path.dirname(os.path.abspath(OUTJ)), exist_ok=True)
 json.dump(res, open(OUTJ, "w"), indent=1, default=str)
 print(json.dumps(res, indent=1, default=str))
