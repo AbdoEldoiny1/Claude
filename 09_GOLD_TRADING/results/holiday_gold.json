@@ -1,0 +1,1191 @@
+{
+ "1_daily_gld": {
+  "normal_days": {
+   "all": {
+    "n": 5142,
+    "mean_pct": 0.023,
+    "median_pct": 0.053,
+    "t": 1.409,
+    "winners": 0.527
+   },
+   "y2004_2014": {
+    "n": 2365,
+    "mean_pct": 0.02,
+    "median_pct": 0.056,
+    "t": 0.758,
+    "winners": 0.528
+   },
+   "y2015_2026": {
+    "n": 2777,
+    "mean_pct": 0.025,
+    "median_pct": 0.051,
+    "t": 1.272,
+    "winners": 0.525
+   }
+  },
+  "pre_holiday_all": {
+   "all": {
+    "n": 201,
+    "mean_pct": 0.173,
+    "median_pct": 0.157,
+    "t": 2.753,
+    "winners": 0.582
+   },
+   "y2004_2014": {
+    "n": 91,
+    "mean_pct": 0.172,
+    "median_pct": 0.075,
+    "t": 1.655,
+    "winners": 0.56
+   },
+   "y2015_2026": {
+    "n": 110,
+    "mean_pct": 0.174,
+    "median_pct": 0.175,
+    "t": 2.27,
+    "winners": 0.6
+   }
+  },
+  "pre_holiday_early_close": {
+   "all": {
+    "n": 24,
+    "mean_pct": 0.332,
+    "median_pct": 0.298,
+    "t": 1.912,
+    "winners": 0.75
+   },
+   "y2004_2014": {
+    "n": 12,
+    "mean_pct": 0.415,
+    "median_pct": 0.319,
+    "t": 1.604,
+    "winners": 0.75
+   },
+   "y2015_2026": {
+    "n": 12,
+    "mean_pct": 0.25,
+    "median_pct": 0.298,
+    "t": 1.036,
+    "winners": 0.75
+   }
+  },
+  "pre_holiday_full_session": {
+   "all": {
+    "n": 177,
+    "mean_pct": 0.151,
+    "median_pct": 0.102,
+    "t": 2.248,
+    "winners": 0.559
+   },
+   "y2004_2014": {
+    "n": 79,
+    "mean_pct": 0.135,
+    "median_pct": 0.072,
+    "t": 1.195,
+    "winners": 0.532
+   },
+   "y2015_2026": {
+    "n": 98,
+    "mean_pct": 0.165,
+    "median_pct": 0.16,
+    "t": 2.028,
+    "winners": 0.582
+   }
+  },
+  "post_holiday": {
+   "all": {
+    "n": 201,
+    "mean_pct": 0.259,
+    "median_pct": 0.211,
+    "t": 2.986,
+    "winners": 0.592
+   },
+   "y2004_2014": {
+    "n": 90,
+    "mean_pct": 0.342,
+    "median_pct": 0.239,
+    "t": 2.406,
+    "winners": 0.611
+   },
+   "y2015_2026": {
+    "n": 111,
+    "mean_pct": 0.192,
+    "median_pct": 0.209,
+    "t": 1.794,
+    "winners": 0.577
+   }
+  },
+  "two_day_sum": {
+   "all": {
+    "n": 201,
+    "mean_pct": 0.432,
+    "median_pct": 0.293,
+    "t": 4.043,
+    "winners": 0.617
+   }
+  },
+  "by_holiday": {
+   "Birthday of Martin Luther King, Jr.": {
+    "pre": {
+     "n": 22,
+     "mean_pct": 0.377,
+     "median_pct": 0.224,
+     "t": 1.496,
+     "winners": 0.545
+    },
+    "post": {
+     "n": 22,
+     "mean_pct": 0.512,
+     "median_pct": 0.355,
+     "t": 2.221,
+     "winners": 0.636
+    }
+   },
+   "Christmas": {
+    "pre": {
+     "n": 22,
+     "mean_pct": 0.408,
+     "median_pct": 0.357,
+     "t": 4.046,
+     "winners": 0.864
+    },
+    "post": {
+     "n": 22,
+     "mean_pct": 0.572,
+     "median_pct": 0.566,
+     "t": 3.335,
+     "winners": 0.818
+    }
+   },
+   "Good Friday": {
+    "pre": {
+     "n": 22,
+     "mean_pct": -0.047,
+     "median_pct": -0.012,
+     "t": -0.188,
+     "winners": 0.5
+    },
+    "post": {
+     "n": 22,
+     "mean_pct": 0.58,
+     "median_pct": 0.271,
+     "t": 2.71,
+     "winners": 0.682
+    }
+   },
+   "July4": {
+    "pre": {
+     "n": 22,
+     "mean_pct": 0.15,
+     "median_pct": 0.138,
+     "t": 0.643,
+     "winners": 0.545
+    },
+    "post": {
+     "n": 22,
+     "mean_pct": -0.181,
+     "median_pct": -0.018,
+     "t": -0.781,
+     "winners": 0.5
+    }
+   },
+   "Juneteenth": {
+    "pre": {
+     "n": 5,
+     "mean_pct": -0.3,
+     "median_pct": -0.382,
+     "t": -1.455,
+     "winners": 0.2
+    },
+    "post": {
+     "n": 5,
+     "mean_pct": -0.174,
+     "median_pct": -0.374,
+     "t": -0.447,
+     "winners": 0.2
+    }
+   },
+   "Labor Day": {
+    "pre": {
+     "n": 22,
+     "mean_pct": 0.293,
+     "median_pct": 0.059,
+     "t": 1.407,
+     "winners": 0.545
+    },
+    "post": {
+     "n": 22,
+     "mean_pct": 0.027,
+     "median_pct": -0.037,
+     "t": 0.09,
+     "winners": 0.5
+    }
+   },
+   "Memorial Day": {
+    "pre": {
+     "n": 22,
+     "mean_pct": 0.267,
+     "median_pct": 0.284,
+     "t": 1.922,
+     "winners": 0.727
+    },
+    "post": {
+     "n": 22,
+     "mean_pct": -0.454,
+     "median_pct": -0.301,
+     "t": -2.365,
+     "winners": 0.318
+    }
+   },
+   "NewYear": {
+    "pre": {
+     "n": 19,
+     "mean_pct": 0.18,
+     "median_pct": 0.355,
+     "t": 1.238,
+     "winners": 0.737
+    },
+    "post": {
+     "n": 19,
+     "mean_pct": 1.075,
+     "median_pct": 0.834,
+     "t": 4.014,
+     "winners": 0.842
+    }
+   },
+   "Thanksgiving Day": {
+    "pre": {
+     "n": 23,
+     "mean_pct": 0.021,
+     "median_pct": -0.096,
+     "t": 0.145,
+     "winners": 0.435
+    },
+    "post": {
+     "n": 23,
+     "mean_pct": 0.158,
+     "median_pct": 0.086,
+     "t": 0.635,
+     "winners": 0.522
+    }
+   },
+   "Washington's Birthday": {
+    "pre": {
+     "n": 22,
+     "mean_pct": 0.022,
+     "median_pct": -0.074,
+     "t": 0.12,
+     "winners": 0.455
+    },
+    "post": {
+     "n": 22,
+     "mean_pct": 0.258,
+     "median_pct": 0.25,
+     "t": 0.684,
+     "winners": 0.636
+    }
+   }
+  }
+ },
+ "2_exness_path": {
+  "holidays": 105,
+  "first": "2015-09-04",
+  "last": "2026-11-25",
+  "pre_holiday_full_sessions_excess": {
+   "18:30": {
+    "event_pct": 0.012,
+    "normal_pct": 0.01,
+    "cumulative_excess_pct": 0.002
+   },
+   "19:00": {
+    "event_pct": 0.007,
+    "normal_pct": -0.001,
+    "cumulative_excess_pct": 0.011
+   },
+   "19:30": {
+    "event_pct": -0.001,
+    "normal_pct": 0.005,
+    "cumulative_excess_pct": 0.005
+   },
+   "20:00": {
+    "event_pct": -0.012,
+    "normal_pct": 0.004,
+    "cumulative_excess_pct": -0.012
+   },
+   "20:30": {
+    "event_pct": 0.027,
+    "normal_pct": -0.003,
+    "cumulative_excess_pct": 0.018
+   },
+   "21:00": {
+    "event_pct": 0.009,
+    "normal_pct": 0.004,
+    "cumulative_excess_pct": 0.022
+   },
+   "21:30": {
+    "event_pct": 0.0,
+    "normal_pct": 0.005,
+    "cumulative_excess_pct": 0.018
+   },
+   "22:00": {
+    "event_pct": -0.01,
+    "normal_pct": -0.002,
+    "cumulative_excess_pct": 0.01
+   },
+   "22:30": {
+    "event_pct": -0.017,
+    "normal_pct": 0.005,
+    "cumulative_excess_pct": -0.012
+   },
+   "23:00": {
+    "event_pct": -0.011,
+    "normal_pct": -0.004,
+    "cumulative_excess_pct": -0.019
+   },
+   "23:30": {
+    "event_pct": 0.019,
+    "normal_pct": 0.0,
+    "cumulative_excess_pct": -0.0
+   },
+   "00:00": {
+    "event_pct": 0.003,
+    "normal_pct": -0.001,
+    "cumulative_excess_pct": 0.004
+   },
+   "00:30": {
+    "event_pct": 0.011,
+    "normal_pct": -0.001,
+    "cumulative_excess_pct": 0.016
+   },
+   "01:00": {
+    "event_pct": -0.021,
+    "normal_pct": 0.002,
+    "cumulative_excess_pct": -0.007
+   },
+   "01:30": {
+    "event_pct": 0.011,
+    "normal_pct": -0.002,
+    "cumulative_excess_pct": 0.006
+   },
+   "02:00": {
+    "event_pct": -0.002,
+    "normal_pct": -0.001,
+    "cumulative_excess_pct": 0.005
+   },
+   "02:30": {
+    "event_pct": 0.017,
+    "normal_pct": 0.001,
+    "cumulative_excess_pct": 0.021
+   },
+   "03:00": {
+    "event_pct": 0.011,
+    "normal_pct": 0.0,
+    "cumulative_excess_pct": 0.032
+   },
+   "03:30": {
+    "event_pct": 0.018,
+    "normal_pct": 0.002,
+    "cumulative_excess_pct": 0.048
+   },
+   "04:00": {
+    "event_pct": 0.011,
+    "normal_pct": 0.001,
+    "cumulative_excess_pct": 0.058
+   },
+   "04:30": {
+    "event_pct": -0.006,
+    "normal_pct": -0.002,
+    "cumulative_excess_pct": 0.054
+   },
+   "05:00": {
+    "event_pct": 0.007,
+    "normal_pct": 0.001,
+    "cumulative_excess_pct": 0.06
+   },
+   "05:30": {
+    "event_pct": -0.018,
+    "normal_pct": -0.005,
+    "cumulative_excess_pct": 0.047
+   },
+   "06:00": {
+    "event_pct": 0.002,
+    "normal_pct": 0.006,
+    "cumulative_excess_pct": 0.043
+   },
+   "06:30": {
+    "event_pct": 0.004,
+    "normal_pct": 0.002,
+    "cumulative_excess_pct": 0.044
+   },
+   "07:00": {
+    "event_pct": -0.005,
+    "normal_pct": -0.002,
+    "cumulative_excess_pct": 0.041
+   },
+   "07:30": {
+    "event_pct": 0.004,
+    "normal_pct": 0.003,
+    "cumulative_excess_pct": 0.043
+   },
+   "08:00": {
+    "event_pct": 0.002,
+    "normal_pct": -0.002,
+    "cumulative_excess_pct": 0.047
+   },
+   "08:30": {
+    "event_pct": 0.001,
+    "normal_pct": 0.002,
+    "cumulative_excess_pct": 0.046
+   },
+   "09:00": {
+    "event_pct": 0.003,
+    "normal_pct": 0.001,
+    "cumulative_excess_pct": 0.048
+   },
+   "09:30": {
+    "event_pct": 0.003,
+    "normal_pct": -0.001,
+    "cumulative_excess_pct": 0.053
+   },
+   "10:00": {
+    "event_pct": 0.004,
+    "normal_pct": -0.009,
+    "cumulative_excess_pct": 0.066
+   },
+   "10:30": {
+    "event_pct": -0.033,
+    "normal_pct": 0.0,
+    "cumulative_excess_pct": 0.032
+   },
+   "11:00": {
+    "event_pct": 0.043,
+    "normal_pct": -0.001,
+    "cumulative_excess_pct": 0.076
+   },
+   "11:30": {
+    "event_pct": 0.001,
+    "normal_pct": 0.005,
+    "cumulative_excess_pct": 0.071
+   },
+   "12:00": {
+    "event_pct": -0.003,
+    "normal_pct": -0.003,
+    "cumulative_excess_pct": 0.072
+   },
+   "12:30": {
+    "event_pct": 0.02,
+    "normal_pct": -0.005,
+    "cumulative_excess_pct": 0.098
+   },
+   "13:00": {
+    "event_pct": 0.003,
+    "normal_pct": -0.002,
+    "cumulative_excess_pct": 0.103
+   },
+   "13:30": {
+    "event_pct": 0.026,
+    "normal_pct": -0.006,
+    "cumulative_excess_pct": 0.135
+   },
+   "14:00": {
+    "event_pct": -0.019,
+    "normal_pct": 0.007,
+    "cumulative_excess_pct": 0.11
+   },
+   "14:30": {
+    "event_pct": 0.027,
+    "normal_pct": -0.001,
+    "cumulative_excess_pct": 0.138
+   },
+   "15:00": {
+    "event_pct": -0.018,
+    "normal_pct": 0.002,
+    "cumulative_excess_pct": 0.118
+   },
+   "15:30": {
+    "event_pct": -0.005,
+    "normal_pct": -0.001,
+    "cumulative_excess_pct": 0.114
+   },
+   "16:00": {
+    "event_pct": 0.012,
+    "normal_pct": -0.0,
+    "cumulative_excess_pct": 0.127
+   },
+   "16:30": {
+    "event_pct": 0.005,
+    "normal_pct": 0.0,
+    "cumulative_excess_pct": 0.131
+   },
+   "16:59": {
+    "event_pct": 0.023,
+    "normal_pct": 0.004,
+    "cumulative_excess_pct": 0.151
+   }
+  },
+  "post_holiday_sessions_excess": {
+   "18:30": {
+    "event_pct": 0.016,
+    "normal_pct": 0.01,
+    "cumulative_excess_pct": 0.006
+   },
+   "19:00": {
+    "event_pct": 0.012,
+    "normal_pct": -0.001,
+    "cumulative_excess_pct": 0.02
+   },
+   "19:30": {
+    "event_pct": -0.005,
+    "normal_pct": 0.005,
+    "cumulative_excess_pct": 0.01
+   },
+   "20:00": {
+    "event_pct": -0.009,
+    "normal_pct": 0.004,
+    "cumulative_excess_pct": -0.003
+   },
+   "20:30": {
+    "event_pct": 0.018,
+    "normal_pct": -0.003,
+    "cumulative_excess_pct": 0.018
+   },
+   "21:00": {
+    "event_pct": 0.037,
+    "normal_pct": 0.004,
+    "cumulative_excess_pct": 0.051
+   },
+   "21:30": {
+    "event_pct": 0.036,
+    "normal_pct": 0.005,
+    "cumulative_excess_pct": 0.083
+   },
+   "22:00": {
+    "event_pct": 0.005,
+    "normal_pct": -0.002,
+    "cumulative_excess_pct": 0.09
+   },
+   "22:30": {
+    "event_pct": 0.001,
+    "normal_pct": 0.005,
+    "cumulative_excess_pct": 0.085
+   },
+   "23:00": {
+    "event_pct": -0.009,
+    "normal_pct": -0.004,
+    "cumulative_excess_pct": 0.081
+   },
+   "23:30": {
+    "event_pct": 0.002,
+    "normal_pct": 0.0,
+    "cumulative_excess_pct": 0.082
+   },
+   "00:00": {
+    "event_pct": 0.002,
+    "normal_pct": -0.001,
+    "cumulative_excess_pct": 0.085
+   },
+   "00:30": {
+    "event_pct": -0.007,
+    "normal_pct": -0.001,
+    "cumulative_excess_pct": 0.08
+   },
+   "01:00": {
+    "event_pct": 0.008,
+    "normal_pct": 0.002,
+    "cumulative_excess_pct": 0.085
+   },
+   "01:30": {
+    "event_pct": 0.011,
+    "normal_pct": -0.002,
+    "cumulative_excess_pct": 0.098
+   },
+   "02:00": {
+    "event_pct": 0.0,
+    "normal_pct": -0.001,
+    "cumulative_excess_pct": 0.1
+   },
+   "02:30": {
+    "event_pct": -0.011,
+    "normal_pct": 0.001,
+    "cumulative_excess_pct": 0.088
+   },
+   "03:00": {
+    "event_pct": 0.009,
+    "normal_pct": 0.0,
+    "cumulative_excess_pct": 0.097
+   },
+   "03:30": {
+    "event_pct": 0.021,
+    "normal_pct": 0.002,
+    "cumulative_excess_pct": 0.116
+   },
+   "04:00": {
+    "event_pct": -0.021,
+    "normal_pct": 0.001,
+    "cumulative_excess_pct": 0.094
+   },
+   "04:30": {
+    "event_pct": -0.005,
+    "normal_pct": -0.002,
+    "cumulative_excess_pct": 0.092
+   },
+   "05:00": {
+    "event_pct": 0.006,
+    "normal_pct": 0.001,
+    "cumulative_excess_pct": 0.097
+   },
+   "05:30": {
+    "event_pct": -0.004,
+    "normal_pct": -0.005,
+    "cumulative_excess_pct": 0.097
+   },
+   "06:00": {
+    "event_pct": -0.014,
+    "normal_pct": 0.006,
+    "cumulative_excess_pct": 0.077
+   },
+   "06:30": {
+    "event_pct": 0.006,
+    "normal_pct": 0.002,
+    "cumulative_excess_pct": 0.081
+   },
+   "07:00": {
+    "event_pct": -0.011,
+    "normal_pct": -0.002,
+    "cumulative_excess_pct": 0.072
+   },
+   "07:30": {
+    "event_pct": 0.001,
+    "normal_pct": 0.003,
+    "cumulative_excess_pct": 0.07
+   },
+   "08:00": {
+    "event_pct": -0.005,
+    "normal_pct": -0.002,
+    "cumulative_excess_pct": 0.067
+   },
+   "08:30": {
+    "event_pct": -0.015,
+    "normal_pct": 0.002,
+    "cumulative_excess_pct": 0.05
+   },
+   "09:00": {
+    "event_pct": -0.012,
+    "normal_pct": 0.001,
+    "cumulative_excess_pct": 0.037
+   },
+   "09:30": {
+    "event_pct": 0.033,
+    "normal_pct": -0.001,
+    "cumulative_excess_pct": 0.072
+   },
+   "10:00": {
+    "event_pct": -0.031,
+    "normal_pct": -0.009,
+    "cumulative_excess_pct": 0.05
+   },
+   "10:30": {
+    "event_pct": 0.007,
+    "normal_pct": 0.0,
+    "cumulative_excess_pct": 0.057
+   },
+   "11:00": {
+    "event_pct": 0.033,
+    "normal_pct": -0.001,
+    "cumulative_excess_pct": 0.091
+   },
+   "11:30": {
+    "event_pct": 0.007,
+    "normal_pct": 0.005,
+    "cumulative_excess_pct": 0.092
+   },
+   "12:00": {
+    "event_pct": -0.003,
+    "normal_pct": -0.003,
+    "cumulative_excess_pct": 0.092
+   },
+   "12:30": {
+    "event_pct": -0.011,
+    "normal_pct": -0.005,
+    "cumulative_excess_pct": 0.086
+   },
+   "13:00": {
+    "event_pct": 0.011,
+    "normal_pct": -0.002,
+    "cumulative_excess_pct": 0.1
+   },
+   "13:30": {
+    "event_pct": 0.012,
+    "normal_pct": -0.006,
+    "cumulative_excess_pct": 0.118
+   },
+   "14:00": {
+    "event_pct": -0.005,
+    "normal_pct": 0.007,
+    "cumulative_excess_pct": 0.106
+   },
+   "14:30": {
+    "event_pct": -0.006,
+    "normal_pct": -0.001,
+    "cumulative_excess_pct": 0.101
+   },
+   "15:00": {
+    "event_pct": -0.002,
+    "normal_pct": 0.002,
+    "cumulative_excess_pct": 0.098
+   },
+   "15:30": {
+    "event_pct": 0.004,
+    "normal_pct": -0.001,
+    "cumulative_excess_pct": 0.103
+   },
+   "16:00": {
+    "event_pct": 0.006,
+    "normal_pct": -0.0,
+    "cumulative_excess_pct": 0.108
+   },
+   "16:30": {
+    "event_pct": -0.003,
+    "normal_pct": 0.0,
+    "cumulative_excess_pct": 0.106
+   },
+   "16:59": {
+    "event_pct": 0.005,
+    "normal_pct": 0.004,
+    "cumulative_excess_pct": 0.107
+   }
+  },
+  "holiday_gap_close_to_next_open": {
+   "holidays": {
+    "n": 105,
+    "mean_pct": 0.076,
+    "median_pct": 0.096,
+    "t": 1.632,
+    "winners": 0.619
+   },
+   "normal_overnight_break": {
+    "n": 2029,
+    "mean_pct": 0.013,
+    "median_pct": 0.006,
+    "t": 7.911,
+    "winners": 0.602
+   },
+   "shuffle_p": 0.0
+  }
+ },
+ "3_trades_after_spread": {
+  "pre_whole_18:00_to_16:59": {
+   "holidays": {
+    "n": 87,
+    "mean_pct": 0.16,
+    "median_pct": 0.103,
+    "t": 1.808,
+    "winners": 0.586
+   },
+   "y2015_2020": {
+    "n": 37,
+    "mean_pct": 0.106,
+    "median_pct": 0.102,
+    "t": 0.876,
+    "winners": 0.622
+   },
+   "y2021_2026": {
+    "n": 50,
+    "mean_pct": 0.2,
+    "median_pct": 0.181,
+    "t": 1.588,
+    "winners": 0.56
+   },
+   "control_normal": {
+    "n": 2503,
+    "mean_pct": -0.013,
+    "median_pct": 0.017,
+    "t": -0.658,
+    "winners": 0.507
+   },
+   "gap_shuffle_p": 0.114
+  },
+  "pre_19:00_to_16:59": {
+   "holidays": {
+    "n": 88,
+    "mean_pct": 0.113,
+    "median_pct": 0.098,
+    "t": 1.283,
+    "winners": 0.58
+   },
+   "y2015_2020": {
+    "n": 37,
+    "mean_pct": 0.091,
+    "median_pct": 0.09,
+    "t": 0.765,
+    "winners": 0.622
+   },
+   "y2021_2026": {
+    "n": 51,
+    "mean_pct": 0.129,
+    "median_pct": 0.106,
+    "t": 1.024,
+    "winners": 0.549
+   },
+   "control_normal": {
+    "n": 2568,
+    "mean_pct": -0.022,
+    "median_pct": 0.004,
+    "t": -1.101,
+    "winners": 0.503
+   },
+   "gap_shuffle_p": 0.223
+  },
+  "pre_asia_18:00_to_03:00": {
+   "holidays": {
+    "n": 104,
+    "mean_pct": 0.076,
+    "median_pct": 0.084,
+    "t": 2.003,
+    "winners": 0.596
+   },
+   "y2015_2020": {
+    "n": 49,
+    "mean_pct": 0.068,
+    "median_pct": 0.058,
+    "t": 1.731,
+    "winners": 0.592
+   },
+   "y2021_2026": {
+    "n": 55,
+    "mean_pct": 0.083,
+    "median_pct": 0.107,
+    "t": 1.32,
+    "winners": 0.6
+   },
+   "control_normal": {
+    "n": 2604,
+    "mean_pct": -0.001,
+    "median_pct": -0.011,
+    "t": -0.091,
+    "winners": 0.488
+   },
+   "gap_shuffle_p": 0.124
+  },
+  "pre_19:00_to_03:00": {
+   "holidays": {
+    "n": 105,
+    "mean_pct": 0.016,
+    "median_pct": 0.067,
+    "t": 0.316,
+    "winners": 0.571
+   },
+   "y2015_2020": {
+    "n": 49,
+    "mean_pct": 0.055,
+    "median_pct": 0.061,
+    "t": 1.446,
+    "winners": 0.592
+   },
+   "y2021_2026": {
+    "n": 56,
+    "mean_pct": -0.018,
+    "median_pct": 0.073,
+    "t": -0.212,
+    "winners": 0.554
+   },
+   "control_normal": {
+    "n": 2676,
+    "mean_pct": -0.007,
+    "median_pct": -0.017,
+    "t": -0.69,
+    "winners": 0.478
+   },
+   "gap_shuffle_p": 0.642
+  },
+  "pre_03:00_to_16:59": {
+   "holidays": {
+    "n": 88,
+    "mean_pct": 0.093,
+    "median_pct": 0.102,
+    "t": 1.179,
+    "winners": 0.557
+   },
+   "y2015_2020": {
+    "n": 37,
+    "mean_pct": 0.032,
+    "median_pct": 0.099,
+    "t": 0.299,
+    "winners": 0.595
+   },
+   "y2021_2026": {
+    "n": 51,
+    "mean_pct": 0.137,
+    "median_pct": 0.132,
+    "t": 1.225,
+    "winners": 0.529
+   },
+   "control_normal": {
+    "n": 2587,
+    "mean_pct": -0.031,
+    "median_pct": -0.022,
+    "t": -1.8,
+    "winners": 0.486
+   },
+   "gap_shuffle_p": 0.182
+  },
+  "pre_08:00_to_13:30": {
+   "holidays": {
+    "n": 91,
+    "mean_pct": 0.051,
+    "median_pct": 0.023,
+    "t": 0.878,
+    "winners": 0.516
+   },
+   "y2015_2020": {
+    "n": 40,
+    "mean_pct": 0.009,
+    "median_pct": 0.029,
+    "t": 0.116,
+    "winners": 0.525
+   },
+   "y2021_2026": {
+    "n": 51,
+    "mean_pct": 0.084,
+    "median_pct": 0.023,
+    "t": 1.006,
+    "winners": 0.51
+   },
+   "control_normal": {
+    "n": 2644,
+    "mean_pct": -0.037,
+    "median_pct": -0.02,
+    "t": -2.757,
+    "winners": 0.48
+   },
+   "gap_shuffle_p": 0.228
+  },
+  "pre_11:00_to_14:30_oil_window": {
+   "holidays": {
+    "n": 91,
+    "mean_pct": 0.043,
+    "median_pct": -0.003,
+    "t": 0.912,
+    "winners": 0.495
+   },
+   "y2015_2020": {
+    "n": 40,
+    "mean_pct": 0.001,
+    "median_pct": 0.017,
+    "t": 0.015,
+    "winners": 0.525
+   },
+   "y2021_2026": {
+    "n": 51,
+    "mean_pct": 0.076,
+    "median_pct": -0.008,
+    "t": 0.99,
+    "winners": 0.471
+   },
+   "control_normal": {
+    "n": 2617,
+    "mean_pct": -0.023,
+    "median_pct": -0.009,
+    "t": -3.05,
+    "winners": 0.481
+   },
+   "gap_shuffle_p": 0.108
+  },
+  "pre_19:00_to_post_03:00_over_the_holiday": {
+   "holidays": {
+    "n": 105,
+    "mean_pct": 0.305,
+    "median_pct": 0.36,
+    "t": 2.864,
+    "winners": 0.667
+   },
+   "y2015_2020": {
+    "n": 49,
+    "mean_pct": 0.208,
+    "median_pct": 0.267,
+    "t": 1.366,
+    "winners": 0.653
+   },
+   "y2021_2026": {
+    "n": 56,
+    "mean_pct": 0.39,
+    "median_pct": 0.441,
+    "t": 2.615,
+    "winners": 0.679
+   },
+   "control_normal": {
+    "n": 2008,
+    "mean_pct": 0.021,
+    "median_pct": 0.023,
+    "t": 0.862,
+    "winners": 0.513
+   },
+   "gap_shuffle_p": 0.009
+  },
+  "pre_16:00_to_post_03:00_over_the_holiday": {
+   "holidays": {
+    "n": 95,
+    "mean_pct": 0.221,
+    "median_pct": 0.156,
+    "t": 3.016,
+    "winners": 0.621
+   },
+   "y2015_2020": {
+    "n": 41,
+    "mean_pct": 0.107,
+    "median_pct": 0.093,
+    "t": 1.883,
+    "winners": 0.61
+   },
+   "y2021_2026": {
+    "n": 54,
+    "mean_pct": 0.307,
+    "median_pct": 0.291,
+    "t": 2.546,
+    "winners": 0.63
+   },
+   "control_normal": {
+    "n": 2023,
+    "mean_pct": 0.023,
+    "median_pct": 0.007,
+    "t": 2.036,
+    "winners": 0.506
+   },
+   "gap_shuffle_p": 0.001
+  },
+  "post_whole_18:00_to_16:59": {
+   "holidays": {
+    "n": 78,
+    "mean_pct": -0.013,
+    "median_pct": -0.086,
+    "t": -0.118,
+    "winners": 0.474
+   },
+   "y2015_2020": {
+    "n": 30,
+    "mean_pct": 0.079,
+    "median_pct": 0.038,
+    "t": 0.511,
+    "winners": 0.533
+   },
+   "y2021_2026": {
+    "n": 48,
+    "mean_pct": -0.07,
+    "median_pct": -0.216,
+    "t": -0.462,
+    "winners": 0.438
+   },
+   "control_normal": {
+    "n": 2503,
+    "mean_pct": -0.013,
+    "median_pct": 0.017,
+    "t": -0.658,
+    "winners": 0.507
+   },
+   "gap_shuffle_p": 0.996
+  },
+  "post_19:00_to_03:00": {
+   "holidays": {
+    "n": 99,
+    "mean_pct": 0.074,
+    "median_pct": 0.025,
+    "t": 1.326,
+    "winners": 0.535
+   },
+   "y2015_2020": {
+    "n": 43,
+    "mean_pct": -0.017,
+    "median_pct": 0.023,
+    "t": -0.314,
+    "winners": 0.535
+   },
+   "y2021_2026": {
+    "n": 56,
+    "mean_pct": 0.143,
+    "median_pct": 0.077,
+    "t": 1.626,
+    "winners": 0.536
+   },
+   "control_normal": {
+    "n": 2676,
+    "mean_pct": -0.007,
+    "median_pct": -0.017,
+    "t": -0.69,
+    "winners": 0.478
+   },
+   "gap_shuffle_p": 0.112
+  }
+ },
+ "3_by_holiday_pre_19:00_to_post_03:00": {
+  "Birthday of Martin Luther King, Jr.": {
+   "n": 11,
+   "mean_pct": 0.589,
+   "median_pct": 0.619,
+   "t": 2.184,
+   "winners": 0.727
+  },
+  "Christmas": {
+   "n": 11,
+   "mean_pct": 0.65,
+   "median_pct": 0.654,
+   "t": 5.396,
+   "winners": 1.0
+  },
+  "Good Friday": {
+   "n": 11,
+   "mean_pct": 0.424,
+   "median_pct": 0.301,
+   "t": 0.906,
+   "winners": 0.727
+  },
+  "July4": {
+   "n": 11,
+   "mean_pct": 0.458,
+   "median_pct": 0.36,
+   "t": 1.146,
+   "winners": 0.727
+  },
+  "Juneteenth": {
+   "n": 5,
+   "mean_pct": -0.649,
+   "median_pct": -0.908,
+   "t": -1.416,
+   "winners": 0.2
+  },
+  "Labor Day": {
+   "n": 12,
+   "mean_pct": 0.204,
+   "median_pct": -0.034,
+   "t": 0.686,
+   "winners": 0.5
+  },
+  "Memorial Day": {
+   "n": 11,
+   "mean_pct": 0.096,
+   "median_pct": 0.14,
+   "t": 0.579,
+   "winners": 0.545
+  },
+  "NewYear": {
+   "n": 10,
+   "mean_pct": 0.775,
+   "median_pct": 0.924,
+   "t": 3.448,
+   "winners": 0.9
+  },
+  "Thanksgiving Day": {
+   "n": 12,
+   "mean_pct": 0.329,
+   "median_pct": 0.383,
+   "t": 0.9,
+   "winners": 0.667
+  },
+  "Washington's Birthday": {
+   "n": 11,
+   "mean_pct": -0.299,
+   "median_pct": -0.07,
+   "t": -0.753,
+   "winners": 0.455
+  }
+ }
+}

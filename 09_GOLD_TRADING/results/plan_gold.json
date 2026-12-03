@@ -1,0 +1,1705 @@
+{
+ "data": "Exness XAUUSDc 15:59 marks 2015-08-10 .. 2026-11-30, 105 holidays",
+ "assumption": "1 lot = 1 oz on the cent account, 0.01 lot smallest: check in MT5",
+ "price_now": 3628.679,
+ "one_step_in_usd_now": 36.287,
+ "swap_0pct_a_year": {
+  "holiday_low": {
+   "2016-02-01": {
+    "final": 56.598,
+    "max_drawdown_pct": -7.903,
+    "holiday_trades": 88,
+    "holiday_winners": 0.67,
+    "worst_holiday_trade_pct": -6.39
+   },
+   "2019-01-01": {
+    "final": 48.872,
+    "max_drawdown_pct": -3.709,
+    "holiday_trades": 65,
+    "holiday_winners": 0.692,
+    "worst_holiday_trade_pct": -2.43
+   },
+   "2021-01-01": {
+    "final": 42.977,
+    "max_drawdown_pct": -4.227,
+    "holiday_trades": 49,
+    "holiday_winners": 0.653,
+    "worst_holiday_trade_pct": -2.35
+   },
+   "2024-01-01": {
+    "final": 37.232,
+    "max_drawdown_pct": -3.924,
+    "holiday_trades": 24,
+    "holiday_winners": 0.667,
+    "worst_holiday_trade_pct": -2.68
+   },
+   "2025-01-01": {
+    "final": 33.103,
+    "max_drawdown_pct": -4.351,
+    "holiday_trades": 14,
+    "holiday_winners": 0.571,
+    "worst_holiday_trade_pct": -3.11
+   }
+  },
+  "holiday_medium": {
+   "2016-02-01": {
+    "final": 68.895,
+    "max_drawdown_pct": -14.15,
+    "holiday_trades": 88,
+    "holiday_winners": 0.67,
+    "worst_holiday_trade_pct": -11.19
+   },
+   "2019-01-01": {
+    "final": 63.791,
+    "max_drawdown_pct": -7.156,
+    "holiday_trades": 66,
+    "holiday_winners": 0.697,
+    "worst_holiday_trade_pct": -4.03
+   },
+   "2021-01-01": {
+    "final": 51.166,
+    "max_drawdown_pct": -7.038,
+    "holiday_trades": 50,
+    "holiday_winners": 0.66,
+    "worst_holiday_trade_pct": -3.97
+   },
+   "2024-01-01": {
+    "final": 42.405,
+    "max_drawdown_pct": -7.63,
+    "holiday_trades": 25,
+    "holiday_winners": 0.68,
+    "worst_holiday_trade_pct": -4.84
+   },
+   "2025-01-01": {
+    "final": 34.081,
+    "max_drawdown_pct": -7.012,
+    "holiday_trades": 16,
+    "holiday_winners": 0.562,
+    "worst_holiday_trade_pct": -4.62
+   }
+  },
+  "holiday_high": {
+   "2016-02-01": {
+    "final": 148.263,
+    "max_drawdown_pct": -27.271,
+    "holiday_trades": 88,
+    "holiday_winners": 0.67,
+    "worst_holiday_trade_pct": -22.38
+   },
+   "2019-01-01": {
+    "final": 125.043,
+    "max_drawdown_pct": -14.04,
+    "holiday_trades": 66,
+    "holiday_winners": 0.697,
+    "worst_holiday_trade_pct": -8.54
+   },
+   "2021-01-01": {
+    "final": 84.925,
+    "max_drawdown_pct": -14.398,
+    "holiday_trades": 50,
+    "holiday_winners": 0.66,
+    "worst_holiday_trade_pct": -8.94
+   },
+   "2024-01-01": {
+    "final": 55.386,
+    "max_drawdown_pct": -14.176,
+    "holiday_trades": 25,
+    "holiday_winners": 0.68,
+    "worst_holiday_trade_pct": -8.67
+   },
+   "2025-01-01": {
+    "final": 34.992,
+    "max_drawdown_pct": -14.671,
+    "holiday_trades": 16,
+    "holiday_winners": 0.562,
+    "worst_holiday_trade_pct": -9.21
+   }
+  },
+  "trend_low": {
+   "2016-02-01": {
+    "final": 90.531,
+    "max_drawdown_pct": -28.368,
+    "holiday_trades": 0,
+    "holiday_winners": null,
+    "worst_holiday_trade_pct": null
+   },
+   "2019-01-01": {
+    "final": 90.469,
+    "max_drawdown_pct": -28.402,
+    "holiday_trades": 0,
+    "holiday_winners": null,
+    "worst_holiday_trade_pct": null
+   },
+   "2021-01-01": {
+    "final": 57.144,
+    "max_drawdown_pct": -24.215,
+    "holiday_trades": 0,
+    "holiday_winners": null,
+    "worst_holiday_trade_pct": null
+   },
+   "2024-01-01": {
+    "final": 63.058,
+    "max_drawdown_pct": -21.799,
+    "holiday_trades": 0,
+    "holiday_winners": null,
+    "worst_holiday_trade_pct": null
+   },
+   "2025-01-01": {
+    "final": 41.523,
+    "max_drawdown_pct": -30.929,
+    "holiday_trades": 0,
+    "holiday_winners": null,
+    "worst_holiday_trade_pct": null
+   }
+  },
+  "trend_medium": {
+   "2016-02-01": {
+    "final": 167.281,
+    "max_drawdown_pct": -42.94,
+    "holiday_trades": 0,
+    "holiday_winners": null,
+    "worst_holiday_trade_pct": null
+   },
+   "2019-01-01": {
+    "final": 165.486,
+    "max_drawdown_pct": -43.016,
+    "holiday_trades": 0,
+    "holiday_winners": null,
+    "worst_holiday_trade_pct": null
+   },
+   "2021-01-01": {
+    "final": 87.068,
+    "max_drawdown_pct": -33.881,
+    "holiday_trades": 0,
+    "holiday_winners": null,
+    "worst_holiday_trade_pct": null
+   },
+   "2024-01-01": {
+    "final": 115.104,
+    "max_drawdown_pct": -29.365,
+    "holiday_trades": 0,
+    "holiday_winners": null,
+    "worst_holiday_trade_pct": null
+   },
+   "2025-01-01": {
+    "final": 69.915,
+    "max_drawdown_pct": -30.966,
+    "holiday_trades": 0,
+    "holiday_winners": null,
+    "worst_holiday_trade_pct": null
+   }
+  },
+  "trend_high": {
+   "2016-02-01": {
+    "final": 425.756,
+    "max_drawdown_pct": -67.578,
+    "holiday_trades": 0,
+    "holiday_winners": null,
+    "worst_holiday_trade_pct": null
+   },
+   "2019-01-01": {
+    "final": 425.224,
+    "max_drawdown_pct": -67.575,
+    "holiday_trades": 0,
+    "holiday_winners": null,
+    "worst_holiday_trade_pct": null
+   },
+   "2021-01-01": {
+    "final": 150.511,
+    "max_drawdown_pct": -58.458,
+    "holiday_trades": 0,
+    "holiday_winners": null,
+    "worst_holiday_trade_pct": null
+   },
+   "2024-01-01": {
+    "final": 273.149,
+    "max_drawdown_pct": -53.533,
+    "holiday_trades": 0,
+    "holiday_winners": null,
+    "worst_holiday_trade_pct": null
+   },
+   "2025-01-01": {
+    "final": 112.606,
+    "max_drawdown_pct": -53.121,
+    "holiday_trades": 0,
+    "holiday_winners": null,
+    "worst_holiday_trade_pct": null
+   }
+  },
+  "holiday+trend_low": {
+   "2016-02-01": {
+    "final": 177.828,
+    "max_drawdown_pct": -20.838,
+    "holiday_trades": 88,
+    "holiday_winners": 0.67,
+    "worst_holiday_trade_pct": -6.11
+   },
+   "2019-01-01": {
+    "final": 147.94,
+    "max_drawdown_pct": -20.179,
+    "holiday_trades": 66,
+    "holiday_winners": 0.697,
+    "worst_holiday_trade_pct": -2.43
+   },
+   "2021-01-01": {
+    "final": 82.227,
+    "max_drawdown_pct": -17.969,
+    "holiday_trades": 50,
+    "holiday_winners": 0.66,
+    "worst_holiday_trade_pct": -2.45
+   },
+   "2024-01-01": {
+    "final": 82.465,
+    "max_drawdown_pct": -17.351,
+    "holiday_trades": 25,
+    "holiday_winners": 0.68,
+    "worst_holiday_trade_pct": -2.47
+   },
+   "2025-01-01": {
+    "final": 42.833,
+    "max_drawdown_pct": -32.131,
+    "holiday_trades": 16,
+    "holiday_winners": 0.562,
+    "worst_holiday_trade_pct": -2.52
+   }
+  },
+  "holiday+trend_medium": {
+   "2016-02-01": {
+    "final": 392.97,
+    "max_drawdown_pct": -32.753,
+    "holiday_trades": 88,
+    "holiday_winners": 0.67,
+    "worst_holiday_trade_pct": -11.58
+   },
+   "2019-01-01": {
+    "final": 343.283,
+    "max_drawdown_pct": -32.922,
+    "holiday_trades": 66,
+    "holiday_winners": 0.697,
+    "worst_holiday_trade_pct": -4.41
+   },
+   "2021-01-01": {
+    "final": 145.955,
+    "max_drawdown_pct": -30.849,
+    "holiday_trades": 50,
+    "holiday_winners": 0.66,
+    "worst_holiday_trade_pct": -4.28
+   },
+   "2024-01-01": {
+    "final": 144.191,
+    "max_drawdown_pct": -31.073,
+    "holiday_trades": 25,
+    "holiday_winners": 0.68,
+    "worst_holiday_trade_pct": -4.29
+   },
+   "2025-01-01": {
+    "final": 72.484,
+    "max_drawdown_pct": -32.845,
+    "holiday_trades": 16,
+    "holiday_winners": 0.562,
+    "worst_holiday_trade_pct": -4.38
+   }
+  },
+  "holiday+trend_high": {
+   "2016-02-01": {
+    "final": 1613.744,
+    "max_drawdown_pct": -57.448,
+    "holiday_trades": 88,
+    "holiday_winners": 0.67,
+    "worst_holiday_trade_pct": -25.22
+   },
+   "2019-01-01": {
+    "final": 1406.151,
+    "max_drawdown_pct": -57.501,
+    "holiday_trades": 66,
+    "holiday_winners": 0.697,
+    "worst_holiday_trade_pct": -8.87
+   },
+   "2021-01-01": {
+    "final": 342.788,
+    "max_drawdown_pct": -57.738,
+    "holiday_trades": 50,
+    "holiday_winners": 0.66,
+    "worst_holiday_trade_pct": -8.77
+   },
+   "2024-01-01": {
+    "final": 473.9,
+    "max_drawdown_pct": -56.872,
+    "holiday_trades": 25,
+    "holiday_winners": 0.68,
+    "worst_holiday_trade_pct": -8.84
+   },
+   "2025-01-01": {
+    "final": 130.319,
+    "max_drawdown_pct": -56.554,
+    "holiday_trades": 16,
+    "holiday_winners": 0.562,
+    "worst_holiday_trade_pct": -8.49
+   }
+  },
+  "buy_and_hold_one_step": {
+   "2016-02-01": {
+    "final": 55.99,
+    "max_drawdown_pct": -25.493
+   },
+   "2019-01-01": {
+    "final": 54.456,
+    "max_drawdown_pct": -26.035
+   },
+   "2021-01-01": {
+    "final": 47.843,
+    "max_drawdown_pct": -28.662
+   },
+   "2024-01-01": {
+    "final": 46.703,
+    "max_drawdown_pct": -29.17
+   },
+   "2025-01-01": {
+    "final": 40.69,
+    "max_drawdown_pct": -32.174
+   }
+  }
+ },
+ "swap_3pct_a_year": {
+  "holiday_low": {
+   "2016-02-01": {
+    "final": 52.46,
+    "max_drawdown_pct": -8.063,
+    "holiday_trades": 87,
+    "holiday_winners": 0.667,
+    "worst_holiday_trade_pct": -6.45
+   },
+   "2019-01-01": {
+    "final": 47.275,
+    "max_drawdown_pct": -3.902,
+    "holiday_trades": 65,
+    "holiday_winners": 0.692,
+    "worst_holiday_trade_pct": -2.54
+   },
+   "2021-01-01": {
+    "final": 41.323,
+    "max_drawdown_pct": -4.405,
+    "holiday_trades": 49,
+    "holiday_winners": 0.653,
+    "worst_holiday_trade_pct": -2.46
+   },
+   "2024-01-01": {
+    "final": 36.813,
+    "max_drawdown_pct": -4.09,
+    "holiday_trades": 24,
+    "holiday_winners": 0.667,
+    "worst_holiday_trade_pct": -2.77
+   },
+   "2025-01-01": {
+    "final": 32.883,
+    "max_drawdown_pct": -4.46,
+    "holiday_trades": 14,
+    "holiday_winners": 0.571,
+    "worst_holiday_trade_pct": -3.2
+   }
+  },
+  "holiday_medium": {
+   "2016-02-01": {
+    "final": 64.525,
+    "max_drawdown_pct": -14.455,
+    "holiday_trades": 88,
+    "holiday_winners": 0.659,
+    "worst_holiday_trade_pct": -11.29
+   },
+   "2019-01-01": {
+    "final": 59.59,
+    "max_drawdown_pct": -6.984,
+    "holiday_trades": 66,
+    "holiday_winners": 0.682,
+    "worst_holiday_trade_pct": -4.32
+   },
+   "2021-01-01": {
+    "final": 49.891,
+    "max_drawdown_pct": -7.467,
+    "holiday_trades": 50,
+    "holiday_winners": 0.64,
+    "worst_holiday_trade_pct": -4.23
+   },
+   "2024-01-01": {
+    "final": 41.47,
+    "max_drawdown_pct": -6.773,
+    "holiday_trades": 25,
+    "holiday_winners": 0.64,
+    "worst_holiday_trade_pct": -3.83
+   },
+   "2025-01-01": {
+    "final": 33.697,
+    "max_drawdown_pct": -7.193,
+    "holiday_trades": 16,
+    "holiday_winners": 0.5,
+    "worst_holiday_trade_pct": -4.76
+   }
+  },
+  "holiday_high": {
+   "2016-02-01": {
+    "final": 123.151,
+    "max_drawdown_pct": -27.553,
+    "holiday_trades": 88,
+    "holiday_winners": 0.659,
+    "worst_holiday_trade_pct": -22.58
+   },
+   "2019-01-01": {
+    "final": 112.469,
+    "max_drawdown_pct": -14.174,
+    "holiday_trades": 66,
+    "holiday_winners": 0.682,
+    "worst_holiday_trade_pct": -8.69
+   },
+   "2021-01-01": {
+    "final": 75.973,
+    "max_drawdown_pct": -14.623,
+    "holiday_trades": 50,
+    "holiday_winners": 0.64,
+    "worst_holiday_trade_pct": -9.16
+   },
+   "2024-01-01": {
+    "final": 52.719,
+    "max_drawdown_pct": -14.983,
+    "holiday_trades": 25,
+    "holiday_winners": 0.64,
+    "worst_holiday_trade_pct": -9.22
+   },
+   "2025-01-01": {
+    "final": 33.799,
+    "max_drawdown_pct": -15.1,
+    "holiday_trades": 16,
+    "holiday_winners": 0.5,
+    "worst_holiday_trade_pct": -9.53
+   }
+  },
+  "trend_low": {
+   "2016-02-01": {
+    "final": 71.632,
+    "max_drawdown_pct": -31.835,
+    "holiday_trades": 0,
+    "holiday_winners": null,
+    "worst_holiday_trade_pct": null
+   },
+   "2019-01-01": {
+    "final": 79.302,
+    "max_drawdown_pct": -28.76,
+    "holiday_trades": 0,
+    "holiday_winners": null,
+    "worst_holiday_trade_pct": null
+   },
+   "2021-01-01": {
+    "final": 45.298,
+    "max_drawdown_pct": -30.275,
+    "holiday_trades": 0,
+    "holiday_winners": null,
+    "worst_holiday_trade_pct": null
+   },
+   "2024-01-01": {
+    "final": 61.169,
+    "max_drawdown_pct": -22.71,
+    "holiday_trades": 0,
+    "holiday_winners": null,
+    "worst_holiday_trade_pct": null
+   },
+   "2025-01-01": {
+    "final": 41.538,
+    "max_drawdown_pct": -29.945,
+    "holiday_trades": 0,
+    "holiday_winners": null,
+    "worst_holiday_trade_pct": null
+   }
+  },
+  "trend_medium": {
+   "2016-02-01": {
+    "final": 113.788,
+    "max_drawdown_pct": -47.136,
+    "holiday_trades": 0,
+    "holiday_winners": null,
+    "worst_holiday_trade_pct": null
+   },
+   "2019-01-01": {
+    "final": 125.364,
+    "max_drawdown_pct": -45.238,
+    "holiday_trades": 0,
+    "holiday_winners": null,
+    "worst_holiday_trade_pct": null
+   },
+   "2021-01-01": {
+    "final": 74.509,
+    "max_drawdown_pct": -38.652,
+    "holiday_trades": 0,
+    "holiday_winners": null,
+    "worst_holiday_trade_pct": null
+   },
+   "2024-01-01": {
+    "final": 102.748,
+    "max_drawdown_pct": -30.456,
+    "holiday_trades": 0,
+    "holiday_winners": null,
+    "worst_holiday_trade_pct": null
+   },
+   "2025-01-01": {
+    "final": 65.06,
+    "max_drawdown_pct": -30.888,
+    "holiday_trades": 0,
+    "holiday_winners": null,
+    "worst_holiday_trade_pct": null
+   }
+  },
+  "trend_high": {
+   "2016-02-01": {
+    "final": 171.487,
+    "max_drawdown_pct": -73.449,
+    "holiday_trades": 0,
+    "holiday_winners": null,
+    "worst_holiday_trade_pct": null
+   },
+   "2019-01-01": {
+    "final": 231.463,
+    "max_drawdown_pct": -71.739,
+    "holiday_trades": 0,
+    "holiday_winners": null,
+    "worst_holiday_trade_pct": null
+   },
+   "2021-01-01": {
+    "final": 102.438,
+    "max_drawdown_pct": -62.291,
+    "holiday_trades": 0,
+    "holiday_winners": null,
+    "worst_holiday_trade_pct": null
+   },
+   "2024-01-01": {
+    "final": 213.962,
+    "max_drawdown_pct": -55.021,
+    "holiday_trades": 0,
+    "holiday_winners": null,
+    "worst_holiday_trade_pct": null
+   },
+   "2025-01-01": {
+    "final": 98.144,
+    "max_drawdown_pct": -54.97,
+    "holiday_trades": 0,
+    "holiday_winners": null,
+    "worst_holiday_trade_pct": null
+   }
+  },
+  "holiday+trend_low": {
+   "2016-02-01": {
+    "final": 120.163,
+    "max_drawdown_pct": -22.825,
+    "holiday_trades": 88,
+    "holiday_winners": 0.659,
+    "worst_holiday_trade_pct": -6.17
+   },
+   "2019-01-01": {
+    "final": 109.725,
+    "max_drawdown_pct": -23.723,
+    "holiday_trades": 66,
+    "holiday_winners": 0.682,
+    "worst_holiday_trade_pct": -2.54
+   },
+   "2021-01-01": {
+    "final": 67.31,
+    "max_drawdown_pct": -19.846,
+    "holiday_trades": 50,
+    "holiday_winners": 0.64,
+    "worst_holiday_trade_pct": -1.96
+   },
+   "2024-01-01": {
+    "final": 80.089,
+    "max_drawdown_pct": -16.45,
+    "holiday_trades": 25,
+    "holiday_winners": 0.64,
+    "worst_holiday_trade_pct": -2.61
+   },
+   "2025-01-01": {
+    "final": 40.254,
+    "max_drawdown_pct": -34.439,
+    "holiday_trades": 15,
+    "holiday_winners": 0.533,
+    "worst_holiday_trade_pct": -2.62
+   }
+  },
+  "holiday+trend_medium": {
+   "2016-02-01": {
+    "final": 238.337,
+    "max_drawdown_pct": -37.072,
+    "holiday_trades": 88,
+    "holiday_winners": 0.659,
+    "worst_holiday_trade_pct": -11.71
+   },
+   "2019-01-01": {
+    "final": 237.975,
+    "max_drawdown_pct": -36.474,
+    "holiday_trades": 66,
+    "holiday_winners": 0.682,
+    "worst_holiday_trade_pct": -4.46
+   },
+   "2021-01-01": {
+    "final": 107.795,
+    "max_drawdown_pct": -31.813,
+    "holiday_trades": 50,
+    "holiday_winners": 0.64,
+    "worst_holiday_trade_pct": -4.31
+   },
+   "2024-01-01": {
+    "final": 126.945,
+    "max_drawdown_pct": -34.061,
+    "holiday_trades": 25,
+    "holiday_winners": 0.64,
+    "worst_holiday_trade_pct": -4.69
+   },
+   "2025-01-01": {
+    "final": 66.491,
+    "max_drawdown_pct": -33.186,
+    "holiday_trades": 16,
+    "holiday_winners": 0.5,
+    "worst_holiday_trade_pct": -4.6
+   }
+  },
+  "holiday+trend_high": {
+   "2016-02-01": {
+    "final": 659.334,
+    "max_drawdown_pct": -59.697,
+    "holiday_trades": 88,
+    "holiday_winners": 0.659,
+    "worst_holiday_trade_pct": -25.54
+   },
+   "2019-01-01": {
+    "final": 722.352,
+    "max_drawdown_pct": -60.748,
+    "holiday_trades": 66,
+    "holiday_winners": 0.682,
+    "worst_holiday_trade_pct": -9.14
+   },
+   "2021-01-01": {
+    "final": 250.508,
+    "max_drawdown_pct": -58.332,
+    "holiday_trades": 50,
+    "holiday_winners": 0.64,
+    "worst_holiday_trade_pct": -9.26
+   },
+   "2024-01-01": {
+    "final": 354.651,
+    "max_drawdown_pct": -58.682,
+    "holiday_trades": 25,
+    "holiday_winners": 0.64,
+    "worst_holiday_trade_pct": -9.07
+   },
+   "2025-01-01": {
+    "final": 102.981,
+    "max_drawdown_pct": -59.469,
+    "holiday_trades": 16,
+    "holiday_winners": 0.5,
+    "worst_holiday_trade_pct": -9.48
+   }
+  },
+  "buy_and_hold_one_step": {
+   "2016-02-01": {
+    "final": 52.318,
+    "max_drawdown_pct": -27.112
+   },
+   "2019-01-01": {
+    "final": 51.41,
+    "max_drawdown_pct": -27.505
+   },
+   "2021-01-01": {
+    "final": 44.398,
+    "max_drawdown_pct": -30.771
+   },
+   "2024-01-01": {
+    "final": 44.905,
+    "max_drawdown_pct": -30.553
+   },
+   "2025-01-01": {
+    "final": 39.166,
+    "max_drawdown_pct": -33.775
+   }
+  }
+ },
+ "swap_6pct_a_year": {
+  "holiday_low": {
+   "2016-02-01": {
+    "final": 49.793,
+    "max_drawdown_pct": -8.223,
+    "holiday_trades": 87,
+    "holiday_winners": 0.655,
+    "worst_holiday_trade_pct": -6.51
+   },
+   "2019-01-01": {
+    "final": 44.945,
+    "max_drawdown_pct": -4.175,
+    "holiday_trades": 65,
+    "holiday_winners": 0.677,
+    "worst_holiday_trade_pct": -2.65
+   },
+   "2021-01-01": {
+    "final": 40.071,
+    "max_drawdown_pct": -3.917,
+    "holiday_trades": 49,
+    "holiday_winners": 0.653,
+    "worst_holiday_trade_pct": -2.59
+   },
+   "2024-01-01": {
+    "final": 36.395,
+    "max_drawdown_pct": -4.258,
+    "holiday_trades": 24,
+    "holiday_winners": 0.667,
+    "worst_holiday_trade_pct": -2.86
+   },
+   "2025-01-01": {
+    "final": 32.663,
+    "max_drawdown_pct": -4.569,
+    "holiday_trades": 14,
+    "holiday_winners": 0.571,
+    "worst_holiday_trade_pct": -3.28
+   }
+  },
+  "holiday_medium": {
+   "2016-02-01": {
+    "final": 58.618,
+    "max_drawdown_pct": -14.548,
+    "holiday_trades": 88,
+    "holiday_winners": 0.648,
+    "worst_holiday_trade_pct": -11.39
+   },
+   "2019-01-01": {
+    "final": 56.872,
+    "max_drawdown_pct": -7.565,
+    "holiday_trades": 66,
+    "holiday_winners": 0.667,
+    "worst_holiday_trade_pct": -4.71
+   },
+   "2021-01-01": {
+    "final": 47.728,
+    "max_drawdown_pct": -7.937,
+    "holiday_trades": 50,
+    "holiday_winners": 0.64,
+    "worst_holiday_trade_pct": -4.52
+   },
+   "2024-01-01": {
+    "final": 40.716,
+    "max_drawdown_pct": -6.987,
+    "holiday_trades": 25,
+    "holiday_winners": 0.64,
+    "worst_holiday_trade_pct": -3.96
+   },
+   "2025-01-01": {
+    "final": 33.314,
+    "max_drawdown_pct": -7.375,
+    "holiday_trades": 16,
+    "holiday_winners": 0.5,
+    "worst_holiday_trade_pct": -4.9
+   }
+  },
+  "holiday_high": {
+   "2016-02-01": {
+    "final": 104.222,
+    "max_drawdown_pct": -28.077,
+    "holiday_trades": 88,
+    "holiday_winners": 0.648,
+    "worst_holiday_trade_pct": -22.79
+   },
+   "2019-01-01": {
+    "final": 98.636,
+    "max_drawdown_pct": -15.162,
+    "holiday_trades": 66,
+    "holiday_winners": 0.667,
+    "worst_holiday_trade_pct": -9.4
+   },
+   "2021-01-01": {
+    "final": 71.203,
+    "max_drawdown_pct": -15.146,
+    "holiday_trades": 50,
+    "holiday_winners": 0.64,
+    "worst_holiday_trade_pct": -9.25
+   },
+   "2024-01-01": {
+    "final": 51.212,
+    "max_drawdown_pct": -14.658,
+    "holiday_trades": 25,
+    "holiday_winners": 0.64,
+    "worst_holiday_trade_pct": -8.62
+   },
+   "2025-01-01": {
+    "final": 33.013,
+    "max_drawdown_pct": -15.536,
+    "holiday_trades": 16,
+    "holiday_winners": 0.5,
+    "worst_holiday_trade_pct": -9.85
+   }
+  },
+  "trend_low": {
+   "2016-02-01": {
+    "final": 55.065,
+    "max_drawdown_pct": -32.225,
+    "holiday_trades": 0,
+    "holiday_winners": null,
+    "worst_holiday_trade_pct": null
+   },
+   "2019-01-01": {
+    "final": 56.988,
+    "max_drawdown_pct": -35.608,
+    "holiday_trades": 0,
+    "holiday_winners": null,
+    "worst_holiday_trade_pct": null
+   },
+   "2021-01-01": {
+    "final": 40.28,
+    "max_drawdown_pct": -31.672,
+    "holiday_trades": 0,
+    "holiday_winners": null,
+    "worst_holiday_trade_pct": null
+   },
+   "2024-01-01": {
+    "final": 57.491,
+    "max_drawdown_pct": -22.403,
+    "holiday_trades": 0,
+    "holiday_winners": null,
+    "worst_holiday_trade_pct": null
+   },
+   "2025-01-01": {
+    "final": 40.667,
+    "max_drawdown_pct": -31.958,
+    "holiday_trades": 0,
+    "holiday_winners": null,
+    "worst_holiday_trade_pct": null
+   }
+  },
+  "trend_medium": {
+   "2016-02-01": {
+    "final": 71.899,
+    "max_drawdown_pct": -52.618,
+    "holiday_trades": 0,
+    "holiday_winners": null,
+    "worst_holiday_trade_pct": null
+   },
+   "2019-01-01": {
+    "final": 80.396,
+    "max_drawdown_pct": -51.369,
+    "holiday_trades": 0,
+    "holiday_winners": null,
+    "worst_holiday_trade_pct": null
+   },
+   "2021-01-01": {
+    "final": 48.989,
+    "max_drawdown_pct": -40.856,
+    "holiday_trades": 0,
+    "holiday_winners": null,
+    "worst_holiday_trade_pct": null
+   },
+   "2024-01-01": {
+    "final": 80.408,
+    "max_drawdown_pct": -34.945,
+    "holiday_trades": 0,
+    "holiday_winners": null,
+    "worst_holiday_trade_pct": null
+   },
+   "2025-01-01": {
+    "final": 62.246,
+    "max_drawdown_pct": -30.864,
+    "holiday_trades": 0,
+    "holiday_winners": null,
+    "worst_holiday_trade_pct": null
+   }
+  },
+  "trend_high": {
+   "2016-02-01": {
+    "final": 78.294,
+    "max_drawdown_pct": -76.742,
+    "holiday_trades": 0,
+    "holiday_winners": null,
+    "worst_holiday_trade_pct": null
+   },
+   "2019-01-01": {
+    "final": 121.963,
+    "max_drawdown_pct": -77.591,
+    "holiday_trades": 0,
+    "holiday_winners": null,
+    "worst_holiday_trade_pct": null
+   },
+   "2021-01-01": {
+    "final": 63.799,
+    "max_drawdown_pct": -68.553,
+    "holiday_trades": 0,
+    "holiday_winners": null,
+    "worst_holiday_trade_pct": null
+   },
+   "2024-01-01": {
+    "final": 175.64,
+    "max_drawdown_pct": -54.879,
+    "holiday_trades": 0,
+    "holiday_winners": null,
+    "worst_holiday_trade_pct": null
+   },
+   "2025-01-01": {
+    "final": 87.929,
+    "max_drawdown_pct": -57.07,
+    "holiday_trades": 0,
+    "holiday_winners": null,
+    "worst_holiday_trade_pct": null
+   }
+  },
+  "holiday+trend_low": {
+   "2016-02-01": {
+    "final": 84.485,
+    "max_drawdown_pct": -24.86,
+    "holiday_trades": 88,
+    "holiday_winners": 0.648,
+    "worst_holiday_trade_pct": -6.24
+   },
+   "2019-01-01": {
+    "final": 90.095,
+    "max_drawdown_pct": -26.309,
+    "holiday_trades": 66,
+    "holiday_winners": 0.667,
+    "worst_holiday_trade_pct": -2.66
+   },
+   "2021-01-01": {
+    "final": 58.919,
+    "max_drawdown_pct": -25.497,
+    "holiday_trades": 50,
+    "holiday_winners": 0.64,
+    "worst_holiday_trade_pct": -2.16
+   },
+   "2024-01-01": {
+    "final": 76.544,
+    "max_drawdown_pct": -17.517,
+    "holiday_trades": 25,
+    "holiday_winners": 0.64,
+    "worst_holiday_trade_pct": -2.73
+   },
+   "2025-01-01": {
+    "final": 40.325,
+    "max_drawdown_pct": -34.662,
+    "holiday_trades": 15,
+    "holiday_winners": 0.533,
+    "worst_holiday_trade_pct": -2.76
+   }
+  },
+  "holiday+trend_medium": {
+   "2016-02-01": {
+    "final": 142.305,
+    "max_drawdown_pct": -41.455,
+    "holiday_trades": 88,
+    "holiday_winners": 0.648,
+    "worst_holiday_trade_pct": -11.84
+   },
+   "2019-01-01": {
+    "final": 153.498,
+    "max_drawdown_pct": -40.424,
+    "holiday_trades": 66,
+    "holiday_winners": 0.667,
+    "worst_holiday_trade_pct": -4.66
+   },
+   "2021-01-01": {
+    "final": 82.397,
+    "max_drawdown_pct": -37.002,
+    "holiday_trades": 50,
+    "holiday_winners": 0.64,
+    "worst_holiday_trade_pct": -4.23
+   },
+   "2024-01-01": {
+    "final": 109.597,
+    "max_drawdown_pct": -35.522,
+    "holiday_trades": 25,
+    "holiday_winners": 0.64,
+    "worst_holiday_trade_pct": -4.5
+   },
+   "2025-01-01": {
+    "final": 65.057,
+    "max_drawdown_pct": -34.252,
+    "holiday_trades": 16,
+    "holiday_winners": 0.5,
+    "worst_holiday_trade_pct": -4.81
+   }
+  },
+  "holiday+trend_high": {
+   "2016-02-01": {
+    "final": 257.985,
+    "max_drawdown_pct": -64.892,
+    "holiday_trades": 88,
+    "holiday_winners": 0.648,
+    "worst_holiday_trade_pct": -25.86
+   },
+   "2019-01-01": {
+    "final": 337.535,
+    "max_drawdown_pct": -67.271,
+    "holiday_trades": 66,
+    "holiday_winners": 0.667,
+    "worst_holiday_trade_pct": -9.43
+   },
+   "2021-01-01": {
+    "final": 145.746,
+    "max_drawdown_pct": -59.588,
+    "holiday_trades": 50,
+    "holiday_winners": 0.64,
+    "worst_holiday_trade_pct": -9.53
+   },
+   "2024-01-01": {
+    "final": 268.622,
+    "max_drawdown_pct": -58.994,
+    "holiday_trades": 25,
+    "holiday_winners": 0.64,
+    "worst_holiday_trade_pct": -9.46
+   },
+   "2025-01-01": {
+    "final": 86.074,
+    "max_drawdown_pct": -60.455,
+    "holiday_trades": 16,
+    "holiday_winners": 0.5,
+    "worst_holiday_trade_pct": -9.48
+   }
+  },
+  "buy_and_hold_one_step": {
+   "2016-02-01": {
+    "final": 48.646,
+    "max_drawdown_pct": -28.894
+   },
+   "2019-01-01": {
+    "final": 48.363,
+    "max_drawdown_pct": -29.095
+   },
+   "2021-01-01": {
+    "final": 40.953,
+    "max_drawdown_pct": -33.088
+   },
+   "2024-01-01": {
+    "final": 43.107,
+    "max_drawdown_pct": -31.994
+   },
+   "2025-01-01": {
+    "final": 37.643,
+    "max_drawdown_pct": -35.424
+   }
+  }
+ },
+ "every_12_months_from_31": {
+  "holiday_medium_swap0": {
+   "stretches": 118,
+   "share_up": 0.975,
+   "median": 33.603,
+   "p10": 32.066,
+   "worst": 30.096,
+   "best": 40.146
+  },
+  "holiday_high_swap0": {
+   "stretches": 118,
+   "share_up": 0.975,
+   "median": 36.408,
+   "p10": 33.123,
+   "worst": 29.175,
+   "best": 50.987
+  },
+  "trend_medium_swap0": {
+   "stretches": 118,
+   "share_up": 0.653,
+   "median": 35.818,
+   "p10": 25.645,
+   "worst": 22.819,
+   "best": 77.641
+  },
+  "trend_high_swap0": {
+   "stretches": 118,
+   "share_up": 0.619,
+   "median": 35.753,
+   "p10": 21.439,
+   "worst": 17.399,
+   "best": 148.9
+  },
+  "holiday+trend_medium_swap0": {
+   "stretches": 118,
+   "share_up": 0.737,
+   "median": 37.606,
+   "p10": 27.594,
+   "worst": 24.914,
+   "best": 81.663
+  },
+  "holiday+trend_high_swap0": {
+   "stretches": 118,
+   "share_up": 0.712,
+   "median": 41.209,
+   "p10": 25.242,
+   "worst": 20.391,
+   "best": 172.396
+  },
+  "holiday_medium_swap3": {
+   "stretches": 118,
+   "share_up": 0.958,
+   "median": 33.294,
+   "p10": 31.8,
+   "worst": 29.718,
+   "best": 39.884
+  },
+  "holiday_high_swap3": {
+   "stretches": 118,
+   "share_up": 0.966,
+   "median": 35.8,
+   "p10": 32.593,
+   "worst": 28.672,
+   "best": 50.363
+  },
+  "trend_medium_swap3": {
+   "stretches": 118,
+   "share_up": 0.619,
+   "median": 33.617,
+   "p10": 25.076,
+   "worst": 21.683,
+   "best": 70.746
+  },
+  "trend_high_swap3": {
+   "stretches": 118,
+   "share_up": 0.576,
+   "median": 32.846,
+   "p10": 20.109,
+   "worst": 15.72,
+   "best": 135.434
+  },
+  "holiday+trend_medium_swap3": {
+   "stretches": 118,
+   "share_up": 0.703,
+   "median": 35.427,
+   "p10": 26.85,
+   "worst": 24.194,
+   "best": 76.5
+  },
+  "holiday+trend_high_swap3": {
+   "stretches": 118,
+   "share_up": 0.653,
+   "median": 37.792,
+   "p10": 23.82,
+   "worst": 19.167,
+   "best": 155.048
+  }
+ },
+ "holiday_trades_medium_no_swap": [
+  {
+   "day": "2016-02-16",
+   "oz": 0.07,
+   "pnl": -3.468,
+   "pct": -11.19
+  },
+  {
+   "day": "2016-03-28",
+   "oz": 0.07,
+   "pnl": -0.396,
+   "pct": -1.44
+  },
+  {
+   "day": "2016-05-31",
+   "oz": 0.07,
+   "pnl": -0.522,
+   "pct": -1.92
+  },
+  {
+   "day": "2016-07-05",
+   "oz": 0.04,
+   "pnl": 0.811,
+   "pct": 3.05
+  },
+  {
+   "day": "2016-09-06",
+   "oz": 0.06,
+   "pnl": 0.841,
+   "pct": 3.07
+  },
+  {
+   "day": "2016-12-27",
+   "oz": 0.08,
+   "pnl": 1.135,
+   "pct": 4.01
+  },
+  {
+   "day": "2017-01-03",
+   "oz": 0.08,
+   "pnl": -0.349,
+   "pct": -1.19
+  },
+  {
+   "day": "2017-01-17",
+   "oz": 0.07,
+   "pnl": 1.046,
+   "pct": 3.6
+  },
+  {
+   "day": "2017-02-21",
+   "oz": 0.07,
+   "pnl": -0.4,
+   "pct": -1.33
+  },
+  {
+   "day": "2017-04-17",
+   "oz": 0.07,
+   "pnl": 0.412,
+   "pct": 1.39
+  },
+  {
+   "day": "2017-05-30",
+   "oz": 0.07,
+   "pnl": 0.823,
+   "pct": 2.73
+  },
+  {
+   "day": "2017-07-05",
+   "oz": 0.07,
+   "pnl": -1.107,
+   "pct": -3.58
+  },
+  {
+   "day": "2017-12-26",
+   "oz": 0.07,
+   "pnl": 0.752,
+   "pct": 2.52
+  },
+  {
+   "day": "2018-01-02",
+   "oz": 0.07,
+   "pnl": 1.031,
+   "pct": 3.37
+  },
+  {
+   "day": "2018-01-16",
+   "oz": 0.07,
+   "pnl": 1.211,
+   "pct": 3.83
+  },
+  {
+   "day": "2018-02-20",
+   "oz": 0.07,
+   "pnl": -1.044,
+   "pct": -3.18
+  },
+  {
+   "day": "2018-04-02",
+   "oz": 0.07,
+   "pnl": 0.313,
+   "pct": 0.99
+  },
+  {
+   "day": "2018-05-29",
+   "oz": 0.07,
+   "pnl": -0.557,
+   "pct": -1.74
+  },
+  {
+   "day": "2018-07-05",
+   "oz": 0.08,
+   "pnl": 1.218,
+   "pct": 3.86
+  },
+  {
+   "day": "2018-09-04",
+   "oz": 0.08,
+   "pnl": -0.412,
+   "pct": -1.26
+  },
+  {
+   "day": "2018-12-26",
+   "oz": 0.08,
+   "pnl": 1.367,
+   "pct": 4.23
+  },
+  {
+   "day": "2019-01-02",
+   "oz": 0.08,
+   "pnl": 0.418,
+   "pct": 1.24
+  },
+  {
+   "day": "2019-01-22",
+   "oz": 0.08,
+   "pnl": -0.861,
+   "pct": -2.52
+  },
+  {
+   "day": "2019-02-19",
+   "oz": 0.08,
+   "pnl": 1.035,
+   "pct": 3.11
+  },
+  {
+   "day": "2019-04-22",
+   "oz": 0.08,
+   "pnl": 0.237,
+   "pct": 0.69
+  },
+  {
+   "day": "2019-05-28",
+   "oz": 0.08,
+   "pnl": -0.067,
+   "pct": -0.19
+  },
+  {
+   "day": "2019-07-05",
+   "oz": 0.07,
+   "pnl": 0.032,
+   "pct": 0.09
+  },
+  {
+   "day": "2019-09-03",
+   "oz": 0.07,
+   "pnl": -0.155,
+   "pct": -0.45
+  },
+  {
+   "day": "2019-12-26",
+   "oz": 0.07,
+   "pnl": 1.179,
+   "pct": 3.43
+  },
+  {
+   "day": "2020-01-02",
+   "oz": 0.07,
+   "pnl": 0.285,
+   "pct": 0.8
+  },
+  {
+   "day": "2020-01-21",
+   "oz": 0.07,
+   "pnl": 0.384,
+   "pct": 1.07
+  },
+  {
+   "day": "2020-02-18",
+   "oz": 0.07,
+   "pnl": 0.831,
+   "pct": 2.3
+  },
+  {
+   "day": "2020-04-13",
+   "oz": 0.03,
+   "pnl": 1.314,
+   "pct": 3.55
+  },
+  {
+   "day": "2020-05-26",
+   "oz": 0.07,
+   "pnl": 0.322,
+   "pct": 0.84
+  },
+  {
+   "day": "2020-07-06",
+   "oz": 0.07,
+   "pnl": 0.261,
+   "pct": 0.68
+  },
+  {
+   "day": "2020-09-08",
+   "oz": 0.03,
+   "pnl": 0.064,
+   "pct": 0.16
+  },
+  {
+   "day": "2020-12-28",
+   "oz": 0.06,
+   "pnl": 0.745,
+   "pct": 1.91
+  },
+  {
+   "day": "2021-01-04",
+   "oz": 0.06,
+   "pnl": 1.875,
+   "pct": 4.72
+  },
+  {
+   "day": "2021-01-19",
+   "oz": 0.06,
+   "pnl": -0.58,
+   "pct": -1.39
+  },
+  {
+   "day": "2021-02-16",
+   "oz": 0.07,
+   "pnl": -0.422,
+   "pct": -1.03
+  },
+  {
+   "day": "2021-04-05",
+   "oz": 0.07,
+   "pnl": 1.283,
+   "pct": 3.16
+  },
+  {
+   "day": "2021-06-01",
+   "oz": 0.07,
+   "pnl": 1.193,
+   "pct": 2.85
+  },
+  {
+   "day": "2021-07-06",
+   "oz": 0.07,
+   "pnl": 2.002,
+   "pct": 4.65
+  },
+  {
+   "day": "2021-09-07",
+   "oz": 0.07,
+   "pnl": 0.599,
+   "pct": 1.33
+  },
+  {
+   "day": "2021-12-27",
+   "oz": 0.08,
+   "pnl": 0.278,
+   "pct": 0.61
+  },
+  {
+   "day": "2022-01-18",
+   "oz": 0.08,
+   "pnl": -0.472,
+   "pct": -1.03
+  },
+  {
+   "day": "2022-02-22",
+   "oz": 0.07,
+   "pnl": 0.682,
+   "pct": 1.5
+  },
+  {
+   "day": "2022-04-18",
+   "oz": 0.07,
+   "pnl": 0.749,
+   "pct": 1.62
+  },
+  {
+   "day": "2022-05-31",
+   "oz": 0.08,
+   "pnl": 0.167,
+   "pct": 0.36
+  },
+  {
+   "day": "2022-06-21",
+   "oz": 0.08,
+   "pnl": -1.459,
+   "pct": -3.1
+  },
+  {
+   "day": "2022-07-05",
+   "oz": 0.08,
+   "pnl": 0.162,
+   "pct": 0.35
+  },
+  {
+   "day": "2022-09-06",
+   "oz": 0.08,
+   "pnl": 2.023,
+   "pct": 4.42
+  },
+  {
+   "day": "2022-12-27",
+   "oz": 0.08,
+   "pnl": 1.078,
+   "pct": 2.26
+  },
+  {
+   "day": "2023-01-03",
+   "oz": 0.08,
+   "pnl": 2.623,
+   "pct": 5.36
+  },
+  {
+   "day": "2023-01-17",
+   "oz": 0.08,
+   "pnl": 0.911,
+   "pct": 1.77
+  },
+  {
+   "day": "2023-02-21",
+   "oz": 0.09,
+   "pnl": -0.168,
+   "pct": -0.32
+  },
+  {
+   "day": "2023-04-10",
+   "oz": 0.06,
+   "pnl": -1.532,
+   "pct": -2.93
+  },
+  {
+   "day": "2023-05-30",
+   "oz": 0.08,
+   "pnl": -0.274,
+   "pct": -0.54
+  },
+  {
+   "day": "2023-06-20",
+   "oz": 0.08,
+   "pnl": -0.61,
+   "pct": -1.21
+  },
+  {
+   "day": "2023-07-05",
+   "oz": 0.08,
+   "pnl": 0.148,
+   "pct": 0.3
+  },
+  {
+   "day": "2023-09-05",
+   "oz": 0.08,
+   "pnl": -0.283,
+   "pct": -0.57
+  },
+  {
+   "day": "2023-12-26",
+   "oz": 0.07,
+   "pnl": 1.392,
+   "pct": 2.8
+  },
+  {
+   "day": "2024-01-02",
+   "oz": 0.07,
+   "pnl": 0.452,
+   "pct": 0.89
+  },
+  {
+   "day": "2024-01-16",
+   "oz": 0.08,
+   "pnl": 1.731,
+   "pct": 3.36
+  },
+  {
+   "day": "2024-02-20",
+   "oz": 0.08,
+   "pnl": 1.347,
+   "pct": 2.53
+  },
+  {
+   "day": "2024-04-01",
+   "oz": 0.07,
+   "pnl": 4.672,
+   "pct": 8.55
+  },
+  {
+   "day": "2024-05-28",
+   "oz": 0.08,
+   "pnl": 0.793,
+   "pct": 1.34
+  },
+  {
+   "day": "2024-06-20",
+   "oz": 0.06,
+   "pnl": 1.425,
+   "pct": 2.37
+  },
+  {
+   "day": "2024-07-05",
+   "oz": 0.07,
+   "pnl": 2.312,
+   "pct": 3.76
+  },
+  {
+   "day": "2024-09-03",
+   "oz": 0.08,
+   "pnl": -1.887,
+   "pct": -2.96
+  },
+  {
+   "day": "2024-12-26",
+   "oz": 0.07,
+   "pnl": 1.006,
+   "pct": 1.62
+  },
+  {
+   "day": "2025-01-02",
+   "oz": 0.07,
+   "pnl": 1.958,
+   "pct": 3.11
+  },
+  {
+   "day": "2025-01-21",
+   "oz": 0.07,
+   "pnl": 0.964,
+   "pct": 1.49
+  },
+  {
+   "day": "2025-02-18",
+   "oz": 0.07,
+   "pnl": -1.195,
+   "pct": -1.81
+  },
+  {
+   "day": "2025-04-21",
+   "oz": 0.04,
+   "pnl": 2.21,
+   "pct": 3.42
+  },
+  {
+   "day": "2025-05-27",
+   "oz": 0.04,
+   "pnl": 0.723,
+   "pct": 1.08
+  },
+  {
+   "day": "2025-06-20",
+   "oz": 0.05,
+   "pnl": -2.026,
+   "pct": -3.0
+  },
+  {
+   "day": "2025-07-07",
+   "oz": 0.06,
+   "pnl": -2.918,
+   "pct": -4.45
+  },
+  {
+   "day": "2025-09-02",
+   "oz": 0.05,
+   "pnl": 3.173,
+   "pct": 5.06
+  },
+  {
+   "day": "2025-12-26",
+   "oz": 0.04,
+   "pnl": 0.53,
+   "pct": 0.8
+  },
+  {
+   "day": "2026-01-02",
+   "oz": 0.04,
+   "pnl": 1.631,
+   "pct": 2.46
+  },
+  {
+   "day": "2026-01-20",
+   "oz": 0.03,
+   "pnl": 3.31,
+   "pct": 4.87
+  },
+  {
+   "day": "2026-02-17",
+   "oz": 0.01,
+   "pnl": 0.016,
+   "pct": 0.02
+  },
+  {
+   "day": "2026-04-06",
+   "oz": 0.02,
+   "pnl": -2.009,
+   "pct": -2.82
+  },
+  {
+   "day": "2026-05-26",
+   "oz": 0.04,
+   "pnl": -0.479,
+   "pct": -0.69
+  },
+  {
+   "day": "2026-06-22",
+   "oz": 0.03,
+   "pnl": -1.14,
+   "pct": -1.66
+  },
+  {
+   "day": "2026-07-06",
+   "oz": 0.03,
+   "pnl": 3.347,
+   "pct": 4.95
+  },
+  {
+   "day": "2026-09-08",
+   "oz": 0.03,
+   "pnl": -2.143,
+   "pct": -3.02
+  }
+ ]
+}
