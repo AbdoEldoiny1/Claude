@@ -1,0 +1,368 @@
+{
+ "WTI_futures_rolled_EIA": {
+  "period": "1986-01-03..2024-04-05",
+  "pre_exchange_holiday": {
+   "n": 333,
+   "mean_pct": 0.451,
+   "median_pct": 0.3,
+   "win": 0.622,
+   "t": 3.52,
+   "sign_p": 0.0,
+   "net_mean_pct": 0.367
+  },
+  "pre_Columbus_Day": {
+   "n": 38,
+   "mean_pct": -0.19,
+   "median_pct": 0.365,
+   "win": 0.632,
+   "t": -0.38,
+   "sign_p": 0.0717,
+   "net_mean_pct": -0.274,
+   "placebo_p": 0.7354
+  },
+  "pre_Veterans_Day": {
+   "n": 27,
+   "mean_pct": 0.708,
+   "median_pct": 0.775,
+   "win": 0.704,
+   "t": 2.21,
+   "sign_p": 0.0261,
+   "net_mean_pct": 0.624,
+   "placebo_p": 0.0822
+  },
+  "pre_bank_holiday_both": {
+   "n": 65,
+   "mean_pct": 0.183,
+   "median_pct": 0.472,
+   "win": 0.662,
+   "t": 0.57,
+   "sign_p": 0.0063,
+   "net_mean_pct": 0.099,
+   "placebo_p": 0.331
+  },
+  "closure_1_day": {
+   "n": 49,
+   "mean_pct": 0.381,
+   "median_pct": 0.27,
+   "win": 0.612,
+   "t": 0.82,
+   "sign_p": 0.0762,
+   "net_mean_pct": 0.297
+  },
+  "closure_3plus_days": {
+   "n": 284,
+   "mean_pct": 0.464,
+   "median_pct": 0.309,
+   "win": 0.623,
+   "t": 3.63,
+   "sign_p": 0.0,
+   "net_mean_pct": 0.38
+  },
+  "long_minus_short_t": 0.17
+ },
+ "WTI_tradable_splice": {
+  "period": "1986-01-03..2026-12-02",
+  "pre_exchange_holiday": {
+   "n": 358,
+   "mean_pct": 0.47,
+   "median_pct": 0.295,
+   "win": 0.617,
+   "t": 3.78,
+   "sign_p": 0.0,
+   "net_mean_pct": 0.386
+  },
+  "pre_Columbus_Day": {
+   "n": 41,
+   "mean_pct": -0.279,
+   "median_pct": 0.324,
+   "win": 0.61,
+   "t": -0.6,
+   "sign_p": 0.1055,
+   "net_mean_pct": -0.363,
+   "placebo_p": 0.8124
+  },
+  "pre_Veterans_Day": {
+   "n": 30,
+   "mean_pct": 0.56,
+   "median_pct": 0.668,
+   "win": 0.667,
+   "t": 1.83,
+   "sign_p": 0.0494,
+   "net_mean_pct": 0.476,
+   "placebo_p": 0.1254
+  },
+  "pre_bank_holiday_both": {
+   "n": 71,
+   "mean_pct": 0.075,
+   "median_pct": 0.42,
+   "win": 0.634,
+   "t": 0.25,
+   "sign_p": 0.016,
+   "net_mean_pct": -0.009,
+   "placebo_p": 0.4804
+  },
+  "closure_1_day": {
+   "n": 59,
+   "mean_pct": 0.43,
+   "median_pct": 0.27,
+   "win": 0.627,
+   "t": 1.1,
+   "sign_p": 0.0337,
+   "net_mean_pct": 0.346
+  },
+  "closure_3plus_days": {
+   "n": 299,
+   "mean_pct": 0.478,
+   "median_pct": 0.3,
+   "win": 0.615,
+   "t": 3.74,
+   "sign_p": 0.0,
+   "net_mean_pct": 0.394
+  },
+  "long_minus_short_t": 0.12
+ },
+ "USO_etf": {
+  "period": "2006-04-11..2026-12-02",
+  "pre_exchange_holiday": {
+   "n": 186,
+   "mean_pct": 0.394,
+   "median_pct": 0.35,
+   "win": 0.608,
+   "t": 2.7,
+   "sign_p": 0.0021,
+   "net_mean_pct": 0.31
+  },
+  "pre_Columbus_Day": {
+   "n": 21,
+   "mean_pct": -0.466,
+   "median_pct": -0.318,
+   "win": 0.429,
+   "t": -1.15,
+   "sign_p": 0.8083,
+   "net_mean_pct": -0.55,
+   "placebo_p": 0.8328
+  },
+  "pre_Veterans_Day": {
+   "n": 15,
+   "mean_pct": 0.185,
+   "median_pct": 0.118,
+   "win": 0.6,
+   "t": 0.39,
+   "sign_p": 0.3036,
+   "net_mean_pct": 0.101,
+   "placebo_p": 0.397
+  },
+  "pre_bank_holiday_both": {
+   "n": 36,
+   "mean_pct": -0.195,
+   "median_pct": -0.076,
+   "win": 0.5,
+   "t": -0.63,
+   "sign_p": 0.566,
+   "net_mean_pct": -0.279,
+   "placebo_p": 0.719
+  },
+  "closure_1_day": {
+   "n": 50,
+   "mean_pct": 0.53,
+   "median_pct": 0.216,
+   "win": 0.58,
+   "t": 1.62,
+   "sign_p": 0.1611,
+   "net_mean_pct": 0.446
+  },
+  "closure_3plus_days": {
+   "n": 136,
+   "mean_pct": 0.344,
+   "median_pct": 0.371,
+   "win": 0.618,
+   "t": 2.15,
+   "sign_p": 0.0038,
+   "net_mean_pct": 0.26
+  },
+  "long_minus_short_t": -0.51
+ },
+ "WTI_spot_EIA": {
+  "period": "1986-01-03..2026-12-01",
+  "pre_exchange_holiday": {
+   "n": 360,
+   "mean_pct": 0.381,
+   "median_pct": 0.324,
+   "win": 0.592,
+   "t": 2.86,
+   "sign_p": 0.0003,
+   "net_mean_pct": 0.297
+  },
+  "pre_Columbus_Day": {
+   "n": 41,
+   "mean_pct": -0.622,
+   "median_pct": 0.0,
+   "win": 0.463,
+   "t": -1.18,
+   "sign_p": 0.7336,
+   "net_mean_pct": -0.706,
+   "placebo_p": 0.9492
+  },
+  "pre_Veterans_Day": {
+   "n": 29,
+   "mean_pct": 0.283,
+   "median_pct": 0.661,
+   "win": 0.655,
+   "t": 1.03,
+   "sign_p": 0.068,
+   "net_mean_pct": 0.199,
+   "placebo_p": 0.3154
+  },
+  "pre_bank_holiday_both": {
+   "n": 70,
+   "mean_pct": -0.247,
+   "median_pct": 0.119,
+   "win": 0.543,
+   "t": -0.74,
+   "sign_p": 0.2752,
+   "net_mean_pct": -0.331,
+   "placebo_p": 0.8286
+  },
+  "closure_1_day": {
+   "n": 63,
+   "mean_pct": 0.66,
+   "median_pct": 0.357,
+   "win": 0.571,
+   "t": 1.8,
+   "sign_p": 0.1568,
+   "net_mean_pct": 0.576
+  },
+  "closure_3plus_days": {
+   "n": 293,
+   "mean_pct": 0.296,
+   "median_pct": 0.286,
+   "win": 0.59,
+   "t": 2.07,
+   "sign_p": 0.0012,
+   "net_mean_pct": 0.212
+  },
+  "long_minus_short_t": -0.92
+ },
+ "BRENT_spot_EIA": {
+  "period": "1987-05-21..2026-12-01",
+  "pre_exchange_holiday": {
+   "n": 339,
+   "mean_pct": 0.313,
+   "median_pct": 0.266,
+   "win": 0.543,
+   "t": 2.58,
+   "sign_p": 0.0641,
+   "net_mean_pct": 0.229
+  },
+  "pre_Columbus_Day": {
+   "n": 39,
+   "mean_pct": -0.333,
+   "median_pct": -0.096,
+   "win": 0.462,
+   "t": -0.81,
+   "sign_p": 0.7388,
+   "net_mean_pct": -0.417,
+   "placebo_p": 0.8372
+  },
+  "pre_Veterans_Day": {
+   "n": 28,
+   "mean_pct": -0.148,
+   "median_pct": -0.295,
+   "win": 0.393,
+   "t": -0.39,
+   "sign_p": 0.9075,
+   "net_mean_pct": -0.232,
+   "placebo_p": 0.6504
+  },
+  "pre_bank_holiday_both": {
+   "n": 67,
+   "mean_pct": -0.256,
+   "median_pct": -0.143,
+   "win": 0.433,
+   "t": -0.9,
+   "sign_p": 0.8892,
+   "net_mean_pct": -0.34,
+   "placebo_p": 0.8476
+  },
+  "closure_1_day": {
+   "n": 36,
+   "mean_pct": 1.101,
+   "median_pct": 0.704,
+   "win": 0.583,
+   "t": 2.63,
+   "sign_p": 0.2025,
+   "net_mean_pct": 1.017
+  },
+  "closure_3plus_days": {
+   "n": 150,
+   "mean_pct": 0.259,
+   "median_pct": 0.099,
+   "win": 0.527,
+   "t": 1.44,
+   "sign_p": 0.2839,
+   "net_mean_pct": 0.175
+  },
+  "long_minus_short_t": -1.85
+ },
+ "BNO_etf": {
+  "period": "2010-06-03..2026-12-02",
+  "pre_exchange_holiday": {
+   "n": 148,
+   "mean_pct": 0.392,
+   "median_pct": 0.417,
+   "win": 0.635,
+   "t": 2.82,
+   "sign_p": 0.0006,
+   "net_mean_pct": 0.308
+  },
+  "pre_Columbus_Day": {
+   "n": 17,
+   "mean_pct": -0.376,
+   "median_pct": -0.434,
+   "win": 0.353,
+   "t": -0.97,
+   "sign_p": 0.9283,
+   "net_mean_pct": -0.46,
+   "placebo_p": 0.8052
+  },
+  "pre_Veterans_Day": {
+   "n": 13,
+   "mean_pct": 0.077,
+   "median_pct": 0.687,
+   "win": 0.615,
+   "t": 0.16,
+   "sign_p": 0.2905,
+   "net_mean_pct": -0.007,
+   "placebo_p": 0.4922
+  },
+  "pre_bank_holiday_both": {
+   "n": 30,
+   "mean_pct": -0.18,
+   "median_pct": -0.077,
+   "win": 0.467,
+   "t": -0.6,
+   "sign_p": 0.7077,
+   "net_mean_pct": -0.264,
+   "placebo_p": 0.7326
+  },
+  "closure_1_day": {
+   "n": 40,
+   "mean_pct": 0.277,
+   "median_pct": 0.447,
+   "win": 0.625,
+   "t": 1.21,
+   "sign_p": 0.0769,
+   "net_mean_pct": 0.193
+  },
+  "closure_3plus_days": {
+   "n": 108,
+   "mean_pct": 0.435,
+   "median_pct": 0.416,
+   "win": 0.639,
+   "t": 2.54,
+   "sign_p": 0.0025,
+   "net_mean_pct": 0.351
+  },
+  "long_minus_short_t": 0.55
+ }
+}
