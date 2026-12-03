@@ -103,6 +103,23 @@ for start in ("2019-03-20", "2024-04-24"):
     res[f"from_{start}"] = {}
     for swap_name, sw in (("swap_free", 0.0), ("swap_0.02pct_a_day", SWAP)):
         res[f"from_{start}"][swap_name] = {risk: run(t, sw, start) for risk, t in (("low_25pct", 0.25), ("medium_50pct", 0.5), ("high_100pct", 1.0))}
+# the holiday trade alone at larger sizes: a few hours, out before the closure, so it can carry more than the carry
+# can. Same volatility rule, higher target and cap. Spring 2020 is in: Good Friday 2020 (OPEC+ meeting that day)
+# fell 8.3% in the window, when realized volatility was 140%, so the rule had cut the size.
+hol_events = hol_ret[hol_ret != 0]
+res["holiday_only_by_size"] = {}
+for target, cap in ((0.25, 3.0), (0.5, 3.0), (1.0, 3.0), (2.0, 6.0)):
+    e = np.minimum(cap, target / rv.clip(lower=1e-6)).reindex(hol_events.index)
+    row = {}
+    for start in ("2019-03-20", "2024-04-24"):
+        x = (e * hol_events).loc[start:].dropna()
+        eq = EQUITY * (1 + x).cumprod()
+        peak = np.maximum.accumulate(np.r_[EQUITY, eq.values])[1:]
+        row[f"from_{start}"] = dict(final=round(float(eq.iloc[-1]), 2), trades=int(len(x)),
+                                    worst_trade_pct=round(float(x.min() * 100), 1),
+                                    max_drawdown_pct=round(float((eq.values / peak - 1).min() * 100), 1),
+                                    typical_size_x=round(float(e.loc[start:].median()), 1))
+    res["holiday_only_by_size"][f"target_{int(target * 100)}pct_cap_{cap:g}x"] = row
 os.makedirs(os.path.dirname(os.path.abspath(OUTJ)), exist_ok=True)
 json.dump(res, open(OUTJ, "w"), indent=1)
 for start in ("2019-03-20", "2024-04-24"):
@@ -111,3 +128,5 @@ for start in ("2019-03-20", "2024-04-24"):
             print(f"{start} {swap_name:18s} {risk:13s} carry {v['carry_only']['final']:7.2f}  carry+holiday {v['carry_plus_holiday']['final']:7.2f}"
                   f"  holiday only {v['holiday_only']['final']:6.2f}  lowest {v['carry_plus_holiday']['lowest']:6.2f}"
                   f"  maxDD {v['carry_plus_holiday']['max_drawdown']:+.2f}  trades {v['holiday_trades']}")
+for k, v in res["holiday_only_by_size"].items():
+    print("holiday only", k, v)

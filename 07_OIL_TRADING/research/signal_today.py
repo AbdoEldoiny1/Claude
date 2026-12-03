@@ -2,6 +2,7 @@
 
     python3 signal_today.py                 # $31 account, medium risk
     python3 signal_today.py --equity 45 --risk high
+    python3 signal_today.py --risk low --holiday-risk high   # carry small, holiday trade bigger
     python3 signal_today.py --lot-barrels 1000    # also in lots: barrels in 1 lot = "Contract size" in MT5's
                                                   # Specification of the symbol (USOIL); --min-lot 0.01 is the step
 
@@ -119,6 +120,9 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--equity", type=float, default=31.0)
     ap.add_argument("--risk", choices=["low", "medium", "high"], default="medium")
+    ap.add_argument("--holiday-risk", choices=["low", "medium", "high"], default=None,
+                    help="size of the pre-holiday trade alone (default: as --risk). It lasts a few hours and is out "
+                         "before the closure, so it can take more risk than the carry (plan_exness.py)")
     ap.add_argument("--lot-barrels", type=float, default=0.0, help="barrels in 1 lot (MT5: Specification -> Contract size)")
     ap.add_argument("--min-lot", type=float, default=0.01, help="smallest lot and lot step (MT5: Minimal volume / Volume step)")
     a = ap.parse_args()
@@ -171,7 +175,8 @@ def main():
         print("   لو البروكر Exness: مفيش قفزة يوم التحويل، السعر بيتنقل للعقد الجديد بالتدريج كل يوم. "
               "فمكسب الـ Backwardation مش في السعر، وبييجي من الـ Swap بس (exness_price_construction.py).")
 
-    hb = exposure * a.equity / p1
+    h_target = {"low": 0.25, "medium": 0.5, "high": 1.0}[a.holiday_risk or a.risk]
+    hb = min(3.0, h_target / rv) * a.equity / p1
     print("\n🎯 صفقة ما قبل الإجازة (شراء كام ساعة في نفس اليوم، فوق صفقة الـ carry لو موجودة):")
     for entry_day, exit_day, name, h in holiday_trades(today):
         tag = "  ⬅️ النهارده!" if today in (entry_day, exit_day) else ""
