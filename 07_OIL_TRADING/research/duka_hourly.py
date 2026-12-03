@@ -1,4 +1,5 @@
-"""Polite Dukascopy download of HOURLY and DAILY candles (BID+ASK) for the WTI CFD, 2018-01 .. 2026-11.
+"""Polite Dukascopy download of HOURLY and DAILY candles (BID+ASK) for the WTI CFD, 2018-01 .. 2026-11
+(START_YEAR=2012 for earlier years, if Dukascopy has them: the years before Exness's archive are out of sample).
 
 Hourly candles come one file per month, daily candles one file per year, so the whole history is
 ~220 requests instead of ~4,700 minute files. One request every PAUSE seconds; stops at the first 429.
@@ -50,7 +51,7 @@ def fetch(S, url, cache):
 if __name__ == "__main__":
     S = requests.Session()
     jobs = []
-    for y in range(2018, 2027):
+    for y in range(int(os.environ.get("START_YEAR", "2018")), 2027):
         for side in ("BID", "ASK"):
             jobs.append((f"{INST}/{y}/{side}_candles_day_1.bi5", f"D_{y}_{side}", f"{y}-01-01", "D", side))
             for mo in range(1, 13):
