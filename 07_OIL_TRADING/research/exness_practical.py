@@ -13,7 +13,8 @@ Data: Exness USOIL minute bid/ask (exness_ticks.py -> data/exness/days).
    b) only the afternoon of P: in at 12:00 New York on P, out as in a). The intraday tests (intraday_hourly.py H5,
       intraday_targeted.py H, both written before these data were seen) put most of the rise there;
    c) the entry time on P from 09:30 to 13:00, every one shown (no picking), out as in a);
-   controls: the same windows one week earlier (P-6 -> P-5, or P-5) and on every other trading day.
+   controls: the same windows one week earlier (P-6 -> P-5, or P-5) and on every other trading day;
+   d) the move itself before the spread (mid to mid), 09:30 -> 11:00 and 11:00 -> 14:25, against every other day.
    Split 2019-2022 / 2023-2026. 2020-03-15 .. 2020-06-15 (negative prices) is left out, as everywhere.
 Spread = ask - bid of the first quote of each minute.
     python3 exness_practical.py [output.json] [data folder]   (default results/exness_practical.json, data/exness)
@@ -175,6 +176,22 @@ sec["by_holiday_overnight"] = {h: summary(g["overnight_signal_trade"].astype(flo
 both = E[["overnight_signal_trade", "P_from_12:00"]].astype(float).dropna()
 sec["afternoon_vs_overnight_same_events"] = dict(n=int(len(both)), corr=r3(both.corr().iloc[0, 1]),
                                                  overnight=summary(both.overnight_signal_trade), afternoon=summary(both["P_from_12:00"]))
+mid = (m.bo + m.ao).values / 2                                       # before the spread: is the move itself there?
+
+
+def mid_move(d, a, b):
+    i, j = at(hhmm(d, a)), at(hhmm(d, b))
+    return np.nan if i is None or j is None else float(np.log(mid[j] / mid[i]))
+
+
+normal = [P for P in E.pre_holiday_day.map(pd.Timestamp) if (P.month, P.day) not in EARLY]
+for a, b in (("09:30", "11:00"), ("11:00", "14:25")):
+    e = np.array([mid_move(P, a, b) for P in normal])
+    o = np.array([mid_move(d, a, b) for d in others])
+    e, o = e[np.isfinite(e)], o[np.isfinite(o)]
+    sec[f"mid_move_{a}_to_{b}_without_early_closes"] = dict(
+        pre_holiday=summary(e), other_days=summary(o),
+        difference_t=r3((e.mean() - o.mean()) / np.sqrt(e.var(ddof=1) / len(e) + o.var(ddof=1) / len(o))) if len(e) > 2 else None)
 sec["events"] = E.round(5).to_dict("records")
 res["5_holiday_trade_on_exness"] = sec
 

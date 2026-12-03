@@ -1,6 +1,6 @@
 {
  "data": {
-  "source": "Exness USOIL minute bid/ask (public tick history)",
+  "source": "Exness USOIL minute bid/ask (from its public tick history)",
   "first": "2019-02-18 13:29:00",
   "last": "2026-11-30 23:59:00",
   "minutes": 2689665,
@@ -1208,6 +1208,44 @@
     "median_pct": 0.196,
     "sd_pct": 0.849
    }
+  },
+  "mid_move_09:30_to_11:00_without_early_closes": {
+   "pre_holiday": {
+    "n": 62,
+    "mean_pct": -0.322,
+    "t": -2.355,
+    "winners": 0.468,
+    "median_pct": -0.051,
+    "sd_pct": 1.075
+   },
+   "other_days": {
+    "n": 1815,
+    "mean_pct": -0.012,
+    "t": -0.522,
+    "winners": 0.512,
+    "median_pct": 0.026,
+    "sd_pct": 0.974
+   },
+   "difference_t": -2.237
+  },
+  "mid_move_11:00_to_14:25_without_early_closes": {
+   "pre_holiday": {
+    "n": 61,
+    "mean_pct": 0.531,
+    "t": 3.768,
+    "winners": 0.705,
+    "median_pct": 0.401,
+    "sd_pct": 1.101
+   },
+   "other_days": {
+    "n": 1806,
+    "mean_pct": -0.026,
+    "t": -0.948,
+    "winners": 0.513,
+    "median_pct": 0.032,
+    "sd_pct": 1.177
+   },
+   "difference_t": 3.88
   },
   "events": [
    {
