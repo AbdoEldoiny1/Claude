@@ -1,10 +1,12 @@
-"""Two ways the carry rule might be sized better. Both are checks; neither changed the strategy.
+"""Three checks on how the carry rule reads and sizes its signal. None of them changed the strategy.
 
 1) Volatility estimate: the strategy sizes by the last 20 days' realized volatility of USO. OVX (the market's implied
    volatility for USO options, known at yesterday's close) looks forward instead. Same 25% target, same rule and costs.
 2) Signal strength: is a deeper backwardation worth a bigger position? Next-day return of the rolled WTI front future
    (EIA settlements; on the day contract 1 changes, the new contract against its own previous settlement) grouped by
    yesterday's log(C1/C2): contango, 0-0.5%, 0.5-1%, 1-2%, over 2%. 1986-2005 is the period the rule was chosen on.
+3) Which pair of contracts: the rule reads contract 1 vs 2. The same rule on 2 vs 3, 1 vs 3 and 3 vs 4 (a robustness
+   check; signal_today.py reads 2 vs 3 in the last 5 business days before contract 1 expires, when the CFD already holds 2).
     python3 carry_sizing_checks.py [output.json]     (default results/carry_sizing_checks.json)
 """
 import json
@@ -72,6 +74,16 @@ for a, b in (("1986-01-01", "2005-12-31"), ("2006-01-01", "2015-12-31"), ("2016-
     res["by_backwardation_depth"][f"{a[:4]}_{b[:4]}"] = {
         str(k): dict(days=int(len(g)), ann_return_pct=round(float(g.mean() * 252 * 100), 1), t=round(float(g.mean() / g.std() * np.sqrt(len(g))), 2))
         for k, g in x.groupby(pd.cut(x.s, bins, labels=lab), observed=True).ret}
+ok = eia[["RCLC1", "RCLC2", "RCLC3", "RCLC4"]].notna().all(axis=1)
+pairs = {"C1_over_C2 (used)": eia.RCLC1 > eia.RCLC2, "C2_over_C3": eia.RCLC2 > eia.RCLC3, "C1_over_C3": eia.RCLC1 > eia.RCLC3,
+         "C3_over_C4": eia.RCLC3 > eia.RCLC4}
+res["contract_pair"], base = {}, None
+for k, v in pairs.items():
+    s = v.astype(float).where(ok).reindex(r.index).ffill(limit=5).shift(1)
+    base = s if base is None else base
+    x, P = run(s, rv), slice("2006-05-01", "2024-04-05")
+    res["contract_pair"][k] = dict(sharpe_2006_2015=stats(x.loc["2006-05-01":"2015-12-31"])["sharpe"], sharpe_2016_2024=stats(x.loc["2016-01-01":"2024-04-05"])["sharpe"],
+                                   long_share=round(float(s.loc[P].mean()), 2), same_position_as_used_rule=round(float((s.loc[P] == base.loc[P]).mean()), 2))
 os.makedirs(OUT, exist_ok=True)
 json.dump(res, open(OUTJ, "w"), indent=1)
 print(json.dumps(res, indent=1))

@@ -123,5 +123,31 @@
     "t": -0.87
    }
   }
+ },
+ "contract_pair": {
+  "C1_over_C2 (used)": {
+   "sharpe_2006_2015": 0.32,
+   "sharpe_2016_2024": 0.54,
+   "long_share": 0.31,
+   "same_position_as_used_rule": 1.0
+  },
+  "C2_over_C3": {
+   "sharpe_2006_2015": 0.18,
+   "sharpe_2016_2024": 0.45,
+   "long_share": 0.37,
+   "same_position_as_used_rule": 0.93
+  },
+  "C1_over_C3": {
+   "sharpe_2006_2015": 0.23,
+   "sharpe_2016_2024": 0.5,
+   "long_share": 0.34,
+   "same_position_as_used_rule": 0.96
+  },
+  "C3_over_C4": {
+   "sharpe_2006_2015": 0.34,
+   "sharpe_2016_2024": 0.35,
+   "long_share": 0.4,
+   "same_position_as_used_rule": 0.89
+  }
  }
 }
