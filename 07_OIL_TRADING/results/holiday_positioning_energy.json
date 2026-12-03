@@ -1,0 +1,137 @@
+{
+ "gasoline_NYH": {
+  "events": 334,
+  "all": {
+   "n": 334,
+   "mean_pct": 0.417,
+   "t": 2.95
+  },
+  "more_shorts_than_usual": {
+   "n": 144,
+   "mean_pct": 0.585,
+   "t": 2.89
+  },
+  "fewer_shorts_than_usual": {
+   "n": 190,
+   "mean_pct": 0.289,
+   "t": 1.48
+  },
+  "diff_pct": 0.296,
+  "p_two_sided": 0.3029,
+  "thirds": {
+   "fewest_shorts": {
+    "n": 112,
+    "mean_pct": 0.261,
+    "t": 0.93
+   },
+   "middle": {
+    "n": 111,
+    "mean_pct": 0.582,
+    "t": 2.65
+   },
+   "most_shorts": {
+    "n": 111,
+    "mean_pct": 0.408,
+    "t": 1.76
+   }
+  },
+  "y1986_2005": {
+   "more_shorts": {
+    "n": 57,
+    "mean_pct": 0.445,
+    "t": 1.12
+   },
+   "fewer_shorts": {
+    "n": 93,
+    "mean_pct": 0.326,
+    "t": 1.18
+   }
+  },
+  "y2006_2026": {
+   "more_shorts": {
+    "n": 87,
+    "mean_pct": 0.677,
+    "t": 3.21
+   },
+   "fewer_shorts": {
+    "n": 97,
+    "mean_pct": 0.254,
+    "t": 0.91
+   }
+  }
+ },
+ "heating_oil_NYH": {
+  "events": 329,
+  "all": {
+   "n": 329,
+   "mean_pct": 0.171,
+   "t": 1.29
+  },
+  "more_shorts_than_usual": {
+   "n": 148,
+   "mean_pct": 0.139,
+   "t": 0.73
+  },
+  "fewer_shorts_than_usual": {
+   "n": 181,
+   "mean_pct": 0.198,
+   "t": 1.08
+  },
+  "diff_pct": -0.059,
+  "p_two_sided": 0.8277,
+  "thirds": {
+   "fewest_shorts": {
+    "n": 110,
+    "mean_pct": 0.15,
+    "t": 0.63
+   },
+   "middle": {
+    "n": 109,
+    "mean_pct": 0.504,
+    "t": 2.22
+   },
+   "most_shorts": {
+    "n": 110,
+    "mean_pct": -0.137,
+    "t": -0.62
+   }
+  },
+  "y1986_2005": {
+   "more_shorts": {
+    "n": 67,
+    "mean_pct": 0.332,
+    "t": 1.05
+   },
+   "fewer_shorts": {
+    "n": 74,
+    "mean_pct": 0.109,
+    "t": 0.35
+   }
+  },
+  "y2006_2026": {
+   "more_shorts": {
+    "n": 81,
+    "mean_pct": -0.021,
+    "t": -0.09
+   },
+   "fewer_shorts": {
+    "n": 107,
+    "mean_pct": 0.26,
+    "t": 1.15
+   }
+  }
+ },
+ "pooled_gasoline_and_heating_oil": {
+  "more_shorts": {
+   "n": 292,
+   "mean_pct": 0.359,
+   "t": 2.58
+  },
+  "fewer_shorts": {
+   "n": 371,
+   "mean_pct": 0.245,
+   "t": 1.82
+  },
+  "diff_pct": 0.114
+ }
+}
