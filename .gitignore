@@ -1,2 +1,3 @@
 07_OIL_TRADING/results/*.pkl
 __pycache__/
+07_OIL_TRADING/data/duka/
