@@ -5,13 +5,15 @@ shorts. If that is the mechanism (shorts bought back before the exchange closes)
 markets, each with its OWN speculator positions, using exactly the same rule (nothing re-fitted):
   - NY Harbor gasoline spot (EIA, 1986-2026) with CFTC non-commercial positions in NYMEX gasoline
     (unleaded gasoline to 2006, RBOB after);
-  - NY Harbor heating oil spot (EIA, 1986-2026) with CFTC positions in NYMEX heating oil / ULSD.
-  (Henry Hub gas spot is left out: its pre-holiday price covers delivery over the whole holiday, a different thing.)
+  - NY Harbor heating oil spot (EIA, 1986-2026) with CFTC positions in NYMEX heating oil / ULSD;
+  - natural gas front future (Yahoo NG=F, 2000-2026; the day the series switches contract, the session after the
+    last trading day, is left out) with CFTC positions in NYMEX natural gas.
+  (Henry Hub gas spot is not used: its pre-holiday price covers delivery over the whole holiday, a different thing.)
 Rule as in WTI: speculator shorts / open interest, z-score against the last 3 years (past data only), report used
 from the Saturday after its Tuesday date; split at z = 0 and in thirds. Same-year random days as context.
     python3 holiday_positioning_energy.py [output.json]     (default results/holiday_positioning_energy.json)
 Needs data/cot_legacy_energy.csv (CFTC legacy futures-only report, publicreporting.cftc.gov dataset 6dca-aqww,
-codes 111652 unleaded gasoline, 111659 RBOB, 022651 heating oil / ULSD).
+codes 111652 unleaded gasoline, 111659 RBOB, 022651 heating oil / ULSD, 023651 natural gas) and data/NGF_1d.csv.
 """
 import json
 import os
@@ -58,7 +60,20 @@ share = {c: g.set_index("report_date").sort_index().eval("nc_short / oi") for c,
 zc = {c: z3y(s) for c, s in share.items()}
 gas_z = pd.concat([zc["111652"].loc[:"2006-12-05"], zc["111659"].loc["2006-12-06":]]).dropna()   # unleaded, then RBOB
 MARKETS = {"gasoline_NYH": ("EER_EPMRU_PF4_Y35NY_DPGd.xls", gas_z), "heating_oil_NYH": ("EER_EPD2F_PF4_Y35NY_DPGd.xls",
-                                                                                         zc["022651"].dropna())}
+                                                                                         zc["022651"].dropna()),
+           "natural_gas_future": ("NGF_1d.csv", zc["023651"].dropna())}
+
+
+def ng_future():
+    """Yahoo NG=F settle-to-settle returns without the contract-switch day (checked: +1.5% average jump that day)."""
+    d = pd.read_csv(os.path.join(DATA, "NGF_1d.csv"), parse_dates=["Date"]).set_index("Date").sort_index()
+    d = d[(d.Volume > 10000) & (d.Close > 0) & ~d.index.isin(HOL)]
+    r = d.Close.pct_change().dropna()
+    bd = pd.bdate_range("1999-01-01", "2027-12-31")
+    bd = bd[~bd.isin(HOL)]
+    switch = [bd[bd.get_loc(bd[bd < pd.Timestamp(p.year, p.month, 1)][-3]) + 1] for p in pd.period_range("2000-09", "2027-01", freq="M")]
+    r = r[~r.index.isin(switch)]
+    return r[(r.index < SKIP[0]) | (r.index > SKIP[1])]
 
 
 def stats(x):
@@ -69,7 +84,7 @@ def stats(x):
 
 res, pooled = {}, []
 for name, (f, z) in MARKETS.items():
-    r = eia(f)
+    r = ng_future() if f == "NGF_1d.csv" else eia(f)
     ph = pre_holiday_days(r.index)
     pos = r.index.get_indexer(ph.index)
     ev = pd.DataFrame({"ret": r.values[pos]}, index=ph.index)
@@ -90,6 +105,7 @@ for name, (f, z) in MARKETS.items():
     pooled.append(ev.assign(market=name))
 
 P = pd.concat(pooled)
+P = P[P.market != "natural_gas_future"]
 hi, lo = P.ret[P.z >= 0], P.ret[P.z < 0]
 res["pooled_gasoline_and_heating_oil"] = dict(more_shorts=stats(hi), fewer_shorts=stats(lo), diff_pct=round(float((hi.mean() - lo.mean()) * 100), 3))
 os.makedirs(os.path.dirname(os.path.abspath(OUTJ)), exist_ok=True)

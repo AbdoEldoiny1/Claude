@@ -121,6 +121,67 @@
    }
   }
  },
+ "natural_gas_future": {
+  "events": 231,
+  "all": {
+   "n": 231,
+   "mean_pct": 0.025,
+   "t": 0.11
+  },
+  "more_shorts_than_usual": {
+   "n": 134,
+   "mean_pct": 0.047,
+   "t": 0.15
+  },
+  "fewer_shorts_than_usual": {
+   "n": 97,
+   "mean_pct": -0.004,
+   "t": -0.01
+  },
+  "diff_pct": 0.051,
+  "p_two_sided": 0.9144,
+  "thirds": {
+   "fewest_shorts": {
+    "n": 77,
+    "mean_pct": 0.131,
+    "t": 0.34
+   },
+   "middle": {
+    "n": 77,
+    "mean_pct": -0.294,
+    "t": -0.71
+   },
+   "most_shorts": {
+    "n": 77,
+    "mean_pct": 0.239,
+    "t": 0.59
+   }
+  },
+  "y1986_2005": {
+   "more_shorts": {
+    "n": 39,
+    "mean_pct": 0.106,
+    "t": 0.16
+   },
+   "fewer_shorts": {
+    "n": 7,
+    "mean_pct": -0.608,
+    "t": -0.56
+   }
+  },
+  "y2006_2026": {
+   "more_shorts": {
+    "n": 95,
+    "mean_pct": 0.022,
+    "t": 0.06
+   },
+   "fewer_shorts": {
+    "n": 90,
+    "mean_pct": 0.043,
+    "t": 0.12
+   }
+  }
+ },
  "pooled_gasoline_and_heating_oil": {
   "more_shorts": {
    "n": 292,
