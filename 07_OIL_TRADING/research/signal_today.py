@@ -2,6 +2,8 @@
 
     python3 signal_today.py                 # $31 account, medium risk
     python3 signal_today.py --equity 45 --risk high
+    python3 signal_today.py --lot-barrels 1000    # also in lots: barrels in 1 lot = "Contract size" in MT5's
+                                                  # Specification of the symbol (USOIL); --min-lot 0.01 is the step
 
 Rule (tested in carry_final.py):
   - front WTI future above the next one (backwardation)  -> be LONG
@@ -97,10 +99,28 @@ def cairo(day, hhmm="14:25"):
     return t.astimezone(CAIRO).strftime("%H:%M")
 
 
+def lots_text(barrels, a):
+    """The size in the broker's lots, if the contract size was given."""
+    if a.lot_barrels <= 0:
+        return ""
+    lots = barrels / a.lot_barrels
+    q = round(lots / a.min_lot) * a.min_lot
+    if q < a.min_lot / 2:
+        smallest = a.min_lot * a.lot_barrels
+        k = smallest / barrels
+        return (f". باللوت: {lots:.4f}، وده أصغر من أقل لوت ({a.min_lot:g} لوت = {smallest:g} برميل، يعني {k:.0f} "
+                f"{'ضعف' if k >= 10.5 else 'أضعاف'} الحجم ده). متدخلش بأقل لوت، المخاطرة هتبقى أضعاف المطلوب")
+    extra = f"، يعني أكبر من المطلوب بـ {q / lots - 1:.0%}" if q > lots * 1.25 else ""
+    dec = max(2, int(np.ceil(-np.log10(a.min_lot) - 1e-9)))       # as many decimals as the lot step has
+    return f". باللوت: {q:.{dec}f} (المظبوط {lots:.4f}{extra})"
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--equity", type=float, default=31.0)
     ap.add_argument("--risk", choices=["low", "medium", "high"], default="medium")
+    ap.add_argument("--lot-barrels", type=float, default=0.0, help="barrels in 1 lot (MT5: Specification -> Contract size)")
+    ap.add_argument("--min-lot", type=float, default=0.01, help="smallest lot and lot step (MT5: Minimal volume / Volume step)")
     a = ap.parse_args()
     today = dt.date.today()
 
@@ -141,7 +161,7 @@ def main():
     if long:
         print(f"الإشارة: 🟢 شراء (LONG). لو إنت داخل شراء، خليك.")
         print(f"الحجم لحساب {a.equity:.0f}$ (مخاطرة { {'low': 'منخفضة', 'medium': 'متوسطة', 'high': 'عالية'}[a.risk] }): "
-              f"{barrels:.2f} برميل، يعني كل 1$ حركة في البترول = {barrels:.2f}$ في حسابك")
+              f"{barrels:.2f} برميل، يعني كل 1$ حركة في البترول = {barrels:.2f}$ في حسابك{lots_text(barrels, a)}")
     else:
         print("الإشارة: ⚪ برّه (FLAT). اقفل أي شراء ومتفتحش صفقة.")
     print(f"العقد الأول ({NAMES_AR[m1-1]}) آخر تداول له حوالي {lt1}. قبلها بـ 5 أيام عمل الحساب بيتنقل للعقد اللي بعده.")
@@ -158,7 +178,7 @@ def main():
         early = (exit_day.month, exit_day.day) in {(12, 24), (7, 3)}       # early-close sessions: exit sooner
         out_t = cairo(exit_day, "13:15" if early else "14:25")
         print(f"  • {HOL_AR.get(name, name)} ({h}): يوم {exit_day} اشتري الساعة {cairo(exit_day, '11:00')} بتوقيت القاهرة "
-              f"وبيع الساعة {out_t}{' (السوق بيقفل بدري اليوم ده، والأثر فيه ضعيف)' if early else ''}. الحجم {hb:.2f} برميل.{tag}")
+              f"وبيع الساعة {out_t}{' (السوق بيقفل بدري اليوم ده، والأثر فيه ضعيف)' if early else ''}. الحجم {hb:.2f} برميل{lots_text(hb, a)}.{tag}")
 
 
 if __name__ == "__main__":
