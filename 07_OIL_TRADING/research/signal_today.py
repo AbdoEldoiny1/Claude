@@ -6,7 +6,7 @@
 Rule (tested in carry_final.py):
   - front WTI future above the next one (backwardation)  -> be LONG
   - front below or equal to the next one (contango)      -> be FLAT (no position)
-  - size: the account should swing about 50% a year (medium) or 100% (high);
+  - size: the account should swing about 25% a year (low), 50% (medium) or 100% (high);
     with oil's current volatility that gives the barrels below.
 The front contract switches to the next one 5 business days before its last trading day,
 roughly when CFD brokers roll.
@@ -98,7 +98,7 @@ def cairo(day, hhmm="14:25"):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--equity", type=float, default=31.0)
-    ap.add_argument("--risk", choices=["medium", "high"], default="medium")
+    ap.add_argument("--risk", choices=["low", "medium", "high"], default="medium")
     a = ap.parse_args()
     today = dt.date.today()
 
@@ -127,7 +127,7 @@ def main():
     rv = float(uc.pct_change().tail(20).std() * np.sqrt(252))
     ovx, _ = close("^OVX")
 
-    target = 0.5 if a.risk == "medium" else 1.0
+    target = {"low": 0.25, "medium": 0.5, "high": 1.0}[a.risk]
     exposure = min(3.0, target / rv)                    # account multiple held in oil
     barrels = exposure * a.equity / p1
     long = spread > 0
@@ -138,7 +138,7 @@ def main():
     print(f"التذبذب: آخر 20 يوم {rv:.0%} في السنة | مؤشر الخوف OVX " + (f"{ovx:.1f}" if ovx else "مش متاح"))
     if long:
         print(f"الإشارة: 🟢 شراء (LONG). لو إنت داخل شراء، خليك.")
-        print(f"الحجم لحساب {a.equity:.0f}$ (مخاطرة {'متوسطة' if a.risk == 'medium' else 'عالية'}): "
+        print(f"الحجم لحساب {a.equity:.0f}$ (مخاطرة { {'low': 'منخفضة', 'medium': 'متوسطة', 'high': 'عالية'}[a.risk] }): "
               f"{barrels:.2f} برميل، يعني كل 1$ حركة في البترول = {barrels:.2f}$ في حسابك")
     else:
         print("الإشارة: ⚪ برّه (FLAT). اقفل أي شراء ومتفتحش صفقة.")

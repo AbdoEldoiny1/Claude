@@ -1,4 +1,44 @@
 {
+ "low_25pct": {
+  "carry_only": {
+   "final": 42.03,
+   "lowest": 24.75,
+   "lowest_on": "2024-09-10",
+   "max_drawdown": -0.208,
+   "by_year": {
+    "2024": -0.115,
+    "2025": 0.054,
+    "2026": 0.453
+   }
+  },
+  "carry_plus_holiday": {
+   "final": 44.81,
+   "lowest": 24.74,
+   "lowest_on": "2024-09-10",
+   "max_drawdown": -0.208,
+   "by_year": {
+    "2024": -0.098,
+    "2025": 0.045,
+    "2026": 0.532
+   }
+  },
+  "holiday_only": {
+   "final": 33.12,
+   "lowest": 31.0,
+   "lowest_on": "2024-04-24",
+   "max_drawdown": -0.025,
+   "by_year": {
+    "2024": 0.021,
+    "2025": -0.008,
+    "2026": 0.055
+   }
+  },
+  "holiday_trades": {
+   "n": 25,
+   "winners": 0.56,
+   "avg_pct_of_account": 0.27
+  }
+ },
  "medium_50pct": {
   "carry_only": {
    "final": 47.84,

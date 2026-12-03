@@ -3,7 +3,7 @@
 Carry: long while the WTI curve is in backwardation (read once a month from Yahoo, see carry_yahoo.py; the live rule
 reads it daily), flat otherwise. Pre-holiday trade: buy at the close of the session before the last session before a
 NYMEX holiday, sell at the next close, on top of the carry position. Sizing as signal_today.py: exposure =
-min(3, target / realized vol of the last 20 days), target 50% a year (medium) or 100% (high). Costs as everywhere
+min(3, target / realized vol of the last 20 days), target 25% a year (low), 50% (medium) or 100% (high). Costs as everywhere
 here: half-spread 0.035% per unit traded, 0.02% a day held. P&L on USO (rolled futures, as a CFD whose broker adjusts
 at the roll; see roll_adjustment.py for what a broker that does not adjust costs).
     python3 plan_since_2024.py [output.json]     (default results/plan_since_2024.json; needs results/curve_monthly_yahoo.csv)
@@ -37,7 +37,7 @@ sig = sig.shift(1)
 pre = r.index.isin(pre_holiday_days(r.index).index)
 
 res = {}
-for risk, target in (("medium_50pct", 0.5), ("high_100pct", 1.0)):
+for risk, target in (("low_25pct", 0.25), ("medium_50pct", 0.5), ("high_100pct", 1.0)):
     e = np.minimum(3.0, target / rv.clip(lower=1e-6))
     pos = (sig * e).fillna(0.0)
     carry = pos * r - (pos - pos.shift(1).fillna(0.0)).abs() * HALF - pos.abs() * SWAP
