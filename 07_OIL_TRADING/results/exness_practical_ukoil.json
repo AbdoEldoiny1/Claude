@@ -1203,6 +1203,72 @@
    },
    "fridays_minus_mon_thu_t": 2.069
   },
+  "exit_grid_from_11:00_without_early_closes": {
+   "12:00": {
+    "n": 56,
+    "mean_pct": 0.059,
+    "t": 0.994,
+    "winners": 0.5,
+    "median_pct": 0.009,
+    "sd_pct": 0.445
+   },
+   "13:00": {
+    "n": 56,
+    "mean_pct": 0.194,
+    "t": 2.061,
+    "winners": 0.607,
+    "median_pct": 0.133,
+    "sd_pct": 0.705
+   },
+   "13:30": {
+    "n": 56,
+    "mean_pct": 0.266,
+    "t": 2.182,
+    "winners": 0.661,
+    "median_pct": 0.216,
+    "sd_pct": 0.913
+   },
+   "14:00": {
+    "n": 56,
+    "mean_pct": 0.35,
+    "t": 2.685,
+    "winners": 0.732,
+    "median_pct": 0.213,
+    "sd_pct": 0.976
+   },
+   "14:25": {
+    "n": 56,
+    "mean_pct": 0.482,
+    "t": 3.528,
+    "winners": 0.643,
+    "median_pct": 0.31,
+    "sd_pct": 1.022
+   },
+   "14:35": {
+    "n": 54,
+    "mean_pct": 0.493,
+    "t": 3.317,
+    "winners": 0.704,
+    "median_pct": 0.406,
+    "sd_pct": 1.092
+   },
+   "15:00": {
+    "n": 49,
+    "mean_pct": 0.495,
+    "t": 3.306,
+    "winners": 0.673,
+    "median_pct": 0.445,
+    "sd_pct": 1.048
+   },
+   "16:00": {
+    "n": 46,
+    "mean_pct": 0.446,
+    "t": 3.042,
+    "winners": 0.674,
+    "median_pct": 0.436,
+    "sd_pct": 0.994
+   }
+  },
   "events": [
    {
     "pre_holiday_day": "2020-02-14",

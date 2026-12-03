@@ -197,6 +197,10 @@ for a, b in (("09:30", "11:00"), ("11:00", "14:25")):
         difference_t=r3((e.mean() - o.mean()) / np.sqrt(e.var(ddof=1) / len(e) + o.var(ddof=1) / len(o))) if len(e) > 2 else None,
         control_fridays_not_pre_holiday=summary(f), control_monday_to_thursday=summary(w),
         fridays_minus_mon_thu_t=r3((f.mean() - w.mean()) / np.sqrt(f.var(ddof=1) / len(f) + w.var(ddof=1) / len(w))) if len(f) > 2 else None)
+# where does the rise stop? Entry fixed at 11:00, every exit (normal days). Chosen beforehand: 14:25, just before the
+# 14:30 settlement; the later ones only check that nothing is left after it.
+sec["exit_grid_from_11:00_without_early_closes"] = {x: summary([trade(hhmm(P, "11:00"), hhmm(P, x)) for P in normal])
+                                                    for x in ("12:00", "13:00", "13:30", "14:00", "14:25", "14:35", "15:00", "16:00")}
 sec["events"] = E.round(5).to_dict("records")
 res["5_holiday_trade_on_exness"] = sec
 

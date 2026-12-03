@@ -1281,6 +1281,72 @@
    },
    "fridays_minus_mon_thu_t": 1.769
   },
+  "exit_grid_from_11:00_without_early_closes": {
+   "12:00": {
+    "n": 62,
+    "mean_pct": 0.112,
+    "t": 1.646,
+    "winners": 0.532,
+    "median_pct": 0.044,
+    "sd_pct": 0.536
+   },
+   "13:00": {
+    "n": 61,
+    "mean_pct": 0.223,
+    "t": 2.228,
+    "winners": 0.623,
+    "median_pct": 0.169,
+    "sd_pct": 0.783
+   },
+   "13:30": {
+    "n": 61,
+    "mean_pct": 0.289,
+    "t": 2.285,
+    "winners": 0.672,
+    "median_pct": 0.142,
+    "sd_pct": 0.987
+   },
+   "14:00": {
+    "n": 61,
+    "mean_pct": 0.367,
+    "t": 2.714,
+    "winners": 0.721,
+    "median_pct": 0.221,
+    "sd_pct": 1.057
+   },
+   "14:25": {
+    "n": 61,
+    "mean_pct": 0.483,
+    "t": 3.43,
+    "winners": 0.689,
+    "median_pct": 0.337,
+    "sd_pct": 1.101
+   },
+   "14:35": {
+    "n": 61,
+    "mean_pct": 0.461,
+    "t": 3.147,
+    "winners": 0.672,
+    "median_pct": 0.352,
+    "sd_pct": 1.145
+   },
+   "15:00": {
+    "n": 61,
+    "mean_pct": 0.483,
+    "t": 3.507,
+    "winners": 0.705,
+    "median_pct": 0.474,
+    "sd_pct": 1.076
+   },
+   "16:00": {
+    "n": 61,
+    "mean_pct": 0.46,
+    "t": 3.298,
+    "winners": 0.689,
+    "median_pct": 0.398,
+    "sd_pct": 1.089
+   }
+  },
   "events": [
    {
     "pre_holiday_day": "2019-04-18",
