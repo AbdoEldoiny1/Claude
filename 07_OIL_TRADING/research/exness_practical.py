@@ -16,7 +16,8 @@ Data: Exness USOIL minute bid/ask (exness_ticks.py -> data/exness/days).
    controls: the same windows one week earlier (P-6 -> P-5, or P-5) and on every other trading day.
    Split 2019-2022 / 2023-2026. 2020-03-15 .. 2020-06-15 (negative prices) is left out, as everywhere.
 Spread = ask - bid of the first quote of each minute.
-    python3 exness_practical.py [output.json]     (default results/exness_practical.json)
+    python3 exness_practical.py [output.json] [data folder]   (default results/exness_practical.json, data/exness)
+    python3 exness_practical.py ../results/exness_practical_ukoil.json ../data/exness/ukoil    (Brent, same days)
 """
 import glob
 import json
@@ -31,8 +32,9 @@ sys.path.insert(0, HERE)
 from calendars import nymex_holidays, pre_holiday_days  # noqa: E402
 
 ROOT = os.path.dirname(HERE)
-SRC, RES = os.path.join(ROOT, "data", "exness"), os.path.join(ROOT, "results")
+RES = os.path.join(ROOT, "results")
 OUTJ = sys.argv[1] if len(sys.argv) > 1 else os.path.join(RES, "exness_practical.json")
+SRC = sys.argv[2] if len(sys.argv) > 2 else os.path.join(ROOT, "data", "exness")   # e.g. data/exness/ukoil
 NY, CAI = "America/New_York", "Africa/Cairo"
 r3 = lambda v: None if v is None or not np.isfinite(v) else round(float(v), 3)
 r4 = lambda v: None if v is None or not np.isfinite(v) else round(float(v), 4)
@@ -50,7 +52,9 @@ m["spr"] = m.ao - m.bo
 m["spr_pct"] = m.spr / m.mid_o * 100
 END = m.ts.iloc[-1]
 last12 = (m.ts > END - pd.Timedelta(days=365)).values
-res = {"data": dict(source="Exness USOIL minute bid/ask (public tick history)", first=str(m.ts.iloc[0]), last=str(END),
+label = open(os.path.join(SRC, "SOURCE")).read().strip().replace("hourly", "minute") if os.path.exists(os.path.join(SRC, "SOURCE")) \
+    else "Exness USOIL minute bid/ask (public tick history)"
+res = {"data": dict(source=label, first=str(m.ts.iloc[0]), last=str(END),
                     minutes=int(len(m)), last_12_months_from=str((END - pd.Timedelta(days=365)).date()))}
 hm = lambda t: t.strftime("%H:%M")
 

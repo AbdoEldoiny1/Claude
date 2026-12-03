@@ -1,4 +1,4 @@
-"""Exness USOIL (a WTI CFD) bid/ask ticks -> 1-minute and 1-hour bid/ask candles, in the Dukascopy file formats.
+"""Exness USOIL (a WTI CFD; or another symbol) bid/ask ticks -> 1-minute and 1-hour bid/ask candles, in the Dukascopy file formats.
 
 Exness publishes its tick history for free, one zip per symbol and month (ticks.ex2archive.com; CSV columns Exness,
 Symbol, Timestamp in UTC, Bid, Ask). USOIL starts in 2019. These are a retail broker's own quotes, so the spreads are
@@ -9,6 +9,7 @@ Writes, for intraday_targeted.py:  <out>/days/YYYY-MM_BID.parquet and YYYY-MM_AS
     minute bars: ts (UTC, minute start), bo/bh/bl/bc = open/high/low/close bid, bv = number of ticks (ao/... for the ask)
 and for intraday_hourly.py:       <out>/LIGHTCMDUSD_H1.parquet (hour bars from those minutes, same columns), <out>/SOURCE
     python3 -I exness_ticks.py [out_folder] [first YYYY-MM] [last YYYY-MM]    (default ../data/exness 2019-01 2026-11)
+    SYMBOL=UKOIL python3 -I exness_ticks.py ../data/exness/ukoil     (Brent; XNGUSD = natural gas; default USOIL)
 """
 import glob
 import io
@@ -25,7 +26,8 @@ OUT = sys.argv[1] if len(sys.argv) > 1 else os.path.join(os.path.dirname(HERE), 
 FIRST = sys.argv[2] if len(sys.argv) > 2 else "2019-01"
 LAST = sys.argv[3] if len(sys.argv) > 3 else "2026-11"
 PAUSE = float(os.environ.get("PAUSE", "3"))
-URL = "https://ticks.ex2archive.com/ticks/USOIL/{y}/{m:02d}/Exness_USOIL_{y}_{m:02d}.zip"
+SYMBOL = os.environ.get("SYMBOL", "USOIL")                         # also UKOIL (Brent), XNGUSD (natural gas)
+URL = "https://ticks.ex2archive.com/ticks/{s}/{y}/{m:02d}/Exness_{s}_{y}_{m:02d}.zip"
 DAYS = os.path.join(OUT, "days")
 os.makedirs(DAYS, exist_ok=True)
 
@@ -68,7 +70,7 @@ for per in pd.period_range(FIRST, LAST, freq="M"):
     fb, fa = os.path.join(DAYS, f"{tag}_BID.parquet"), os.path.join(DAYS, f"{tag}_ASK.parquet")
     if os.path.exists(fb) and os.path.exists(fa):
         continue
-    url = URL.format(y=per.year, m=per.month)
+    url = URL.format(s=SYMBOL, y=per.year, m=per.month)
     try:
         r = S.get(url, timeout=180)
     except requests.RequestException as e:
@@ -90,5 +92,5 @@ files = sorted(glob.glob(os.path.join(DAYS, "*_BID.parquet")))
 if files:
     m = pd.concat([pd.read_parquet(f).merge(pd.read_parquet(f.replace("_BID", "_ASK")), on="ts") for f in files], ignore_index=True)
     hour_bars(m.sort_values("ts")).to_parquet(os.path.join(OUT, "LIGHTCMDUSD_H1.parquet"), index=False)
-    open(os.path.join(OUT, "SOURCE"), "w").write("Exness USOIL hourly bid/ask (from its public tick history)\n")
+    open(os.path.join(OUT, "SOURCE"), "w").write(f"Exness {SYMBOL} hourly bid/ask (from its public tick history)\n")
     log("hour file:", len(m), "minutes,", m.ts.min(), "->", m.ts.max())
