@@ -1,0 +1,386 @@
+{
+ "reading_vs_real_curve_2006_2024": {
+  "months": 218,
+  "correlation": 0.948,
+  "sign_agreement": 0.849,
+  "median_abs_error_pct": 0.248,
+  "real_curve_backwardation_share": 0.27,
+  "by_size": {
+   "reading_at_least_0.2pct": {
+    "months": 185,
+    "sign_agreement": 0.914
+   },
+   "reading_at_least_0.4pct": {
+    "months": 146,
+    "sign_agreement": 0.932
+   },
+   "reading_at_least_0.6pct": {
+    "months": 107,
+    "sign_agreement": 0.991
+   },
+   "reading_at_least_1.0pct": {
+    "months": 68,
+    "sign_agreement": 0.985
+   },
+   "reading_under_0.4pct": {
+    "months": 72,
+    "sign_agreement": 0.681
+   }
+  },
+  "next_evening": {
+   "months": 184,
+   "sign_agreement": 0.837,
+   "median_abs_error_pct": 0.258,
+   "big_misses_over_1pct": 10
+  },
+  "weekend_or_holiday_after_LTD": {
+   "months": 34,
+   "sign_agreement": 0.912,
+   "median_abs_error_pct": 0.224,
+   "big_misses_over_1pct": 3
+  }
+ },
+ "periods": {
+  "check": [
+   "2006-05-01",
+   "2024-04-05"
+  ],
+  "fresh": [
+   "2024-04-24",
+   "2026-12-02"
+  ]
+ },
+ "daily_EIA (the real rule)": {
+  "check_2006_2024": {
+   "days": 4514,
+   "total_return": 1.641,
+   "ann_return": 0.0657,
+   "ann_vol": 0.1516,
+   "sharpe": 0.43,
+   "t": 1.84,
+   "maxdd": -0.445,
+   "in_market": 0.32
+  },
+  "fresh_2024_2026": null,
+  "fresh_2024_2025": null,
+  "fresh_2026": null,
+  "long_share_fresh": null
+ },
+ "monthly_EIA (real curve on the LTD, same timing as the reading)": {
+  "check_2006_2024": {
+   "days": 4514,
+   "total_return": 1.237,
+   "ann_return": 0.0553,
+   "ann_vol": 0.1436,
+   "sharpe": 0.38,
+   "t": 1.63,
+   "maxdd": -0.393,
+   "in_market": 0.27
+  },
+  "fresh_2024_2026": null,
+  "fresh_2024_2025": null,
+  "fresh_2026": null,
+  "long_share_fresh": null
+ },
+ "monthly_Yahoo (this reading)": {
+  "check_2006_2024": {
+   "days": 4514,
+   "total_return": 0.13,
+   "ann_return": 0.0207,
+   "ann_vol": 0.1658,
+   "sharpe": 0.12,
+   "t": 0.53,
+   "maxdd": -0.642,
+   "in_market": 0.34
+  },
+  "fresh_2024_2026": {
+   "days": 655,
+   "total_return": 0.356,
+   "ann_return": 0.1508,
+   "ann_vol": 0.26,
+   "sharpe": 0.58,
+   "t": 0.94,
+   "maxdd": -0.208,
+   "in_market": 0.85
+  },
+  "fresh_2024_2025": {
+   "days": 424,
+   "total_return": -0.067,
+   "ann_return": -0.0096,
+   "ann_vol": 0.252,
+   "sharpe": -0.04,
+   "t": -0.05,
+   "maxdd": -0.208,
+   "in_market": 0.81
+  },
+  "fresh_2026": {
+   "days": 231,
+   "total_return": 0.453,
+   "ann_return": 0.4453,
+   "ann_vol": 0.2737,
+   "sharpe": 1.63,
+   "t": 1.56,
+   "maxdd": -0.187,
+   "in_market": 0.91
+  },
+  "long_share_fresh": 0.84
+ },
+ "monthly_Yahoo, weekend readings not used": {
+  "check_2006_2024": {
+   "days": 4514,
+   "total_return": -0.114,
+   "ann_return": 0.0077,
+   "ann_vol": 0.1696,
+   "sharpe": 0.05,
+   "t": 0.19,
+   "maxdd": -0.711,
+   "in_market": 0.36
+  },
+  "fresh_2024_2026": {
+   "days": 655,
+   "total_return": 0.409,
+   "ann_return": 0.1668,
+   "ann_vol": 0.2644,
+   "sharpe": 0.63,
+   "t": 1.02,
+   "maxdd": -0.208,
+   "in_market": 0.91
+  },
+  "fresh_2024_2025": {
+   "days": 424,
+   "total_return": -0.077,
+   "ann_return": -0.0159,
+   "ann_vol": 0.2535,
+   "sharpe": -0.06,
+   "t": -0.08,
+   "maxdd": -0.208,
+   "in_market": 0.86
+  },
+  "fresh_2026": {
+   "days": 231,
+   "total_return": 0.527,
+   "ann_return": 0.502,
+   "ann_vol": 0.2827,
+   "sharpe": 1.78,
+   "t": 1.7,
+   "maxdd": -0.187,
+   "in_market": 1.0
+  },
+  "long_share_fresh": 0.91
+ },
+ "monthly_Yahoo, hourly same-moment reading first": {
+  "check_2006_2024": {
+   "days": 4514,
+   "total_return": 0.13,
+   "ann_return": 0.0207,
+   "ann_vol": 0.1658,
+   "sharpe": 0.12,
+   "t": 0.53,
+   "maxdd": -0.642,
+   "in_market": 0.34
+  },
+  "fresh_2024_2026": {
+   "days": 655,
+   "total_return": 0.425,
+   "ann_return": 0.1708,
+   "ann_vol": 0.2635,
+   "sharpe": 0.65,
+   "t": 1.05,
+   "maxdd": -0.208,
+   "in_market": 0.88
+  },
+  "fresh_2024_2025": {
+   "days": 424,
+   "total_return": -0.067,
+   "ann_return": -0.0096,
+   "ann_vol": 0.252,
+   "sharpe": -0.04,
+   "t": -0.05,
+   "maxdd": -0.208,
+   "in_market": 0.81
+  },
+  "fresh_2026": {
+   "days": 231,
+   "total_return": 0.527,
+   "ann_return": 0.502,
+   "ann_vol": 0.2827,
+   "sharpe": 1.78,
+   "t": 1.7,
+   "maxdd": -0.187,
+   "in_market": 1.0
+  },
+  "long_share_fresh": 0.87
+ },
+ "always_long": {
+  "check_2006_2024": {
+   "days": 4514,
+   "total_return": -0.825,
+   "ann_return": -0.06,
+   "ann_vol": 0.2722,
+   "sharpe": -0.22,
+   "t": -0.93,
+   "maxdd": -0.948,
+   "in_market": 1.0
+  },
+  "fresh_2024_2026": {
+   "days": 655,
+   "total_return": 0.259,
+   "ann_return": 0.1282,
+   "ann_vol": 0.281,
+   "sharpe": 0.46,
+   "t": 0.74,
+   "maxdd": -0.246,
+   "in_market": 1.0
+  },
+  "fresh_2024_2025": {
+   "days": 424,
+   "total_return": -0.175,
+   "ann_return": -0.0755,
+   "ann_vol": 0.2796,
+   "sharpe": -0.27,
+   "t": -0.35,
+   "maxdd": -0.246,
+   "in_market": 1.0
+  },
+  "fresh_2026": {
+   "days": 231,
+   "total_return": 0.527,
+   "ann_return": 0.502,
+   "ann_vol": 0.2827,
+   "sharpe": 1.78,
+   "t": 1.7,
+   "maxdd": -0.187,
+   "in_market": 1.0
+  },
+  "long_share_fresh": 1.0
+ },
+ "USO_buy_and_hold_1x": {
+  "check_2006_2024": {
+   "days": 4514,
+   "total_return": -0.852,
+   "ann_return": -0.0373,
+   "ann_vol": 0.3699,
+   "sharpe": -0.1,
+   "t": -0.43,
+   "maxdd": -0.982,
+   "in_market": 0.99
+  },
+  "fresh_2024_2026": {
+   "days": 655,
+   "total_return": 0.819,
+   "ann_return": 0.3087,
+   "ann_vol": 0.3968,
+   "sharpe": 0.78,
+   "t": 1.25,
+   "maxdd": -0.325,
+   "in_market": 1.0
+  },
+  "fresh_2024_2025": {
+   "days": 424,
+   "total_return": -0.135,
+   "ann_return": -0.0421,
+   "ann_vol": 0.2976,
+   "sharpe": -0.14,
+   "t": -0.18,
+   "maxdd": -0.26,
+   "in_market": 1.0
+  },
+  "fresh_2026": {
+   "days": 231,
+   "total_return": 1.103,
+   "ann_return": 0.9525,
+   "ann_vol": 0.5313,
+   "sharpe": 1.79,
+   "t": 1.72,
+   "maxdd": -0.325,
+   "in_market": 1.0
+  }
+ },
+ "misreadings_2006_2024": {
+  "months": 33,
+  "read_long_but_real_curve_contango": 22,
+  "read_flat_but_real_curve_backwardation": 11,
+  "USO_next_month_mean_pct_when_wrongly_long": -2.17,
+  "worst": {
+   "month": "2020-02",
+   "reading_pct": 0.07,
+   "real_pct": -0.19,
+   "USO_next_month_pct": -56.3
+  }
+ },
+ "dead_zone_and_march_2020": {
+  "EIA_daily (the real rule)": {
+   "long_if_over_0.0pct": {
+    "y2006_2015": 0.32,
+    "y2016_2024": 0.54,
+    "y2016_2024_without_Mar2020": 0.54,
+    "fresh_2024_2026": null
+   },
+   "long_if_over_0.25pct": {
+    "y2006_2015": 0.14,
+    "y2016_2024": 0.42,
+    "y2016_2024_without_Mar2020": 0.42,
+    "fresh_2024_2026": null
+   },
+   "long_if_over_0.5pct": {
+    "y2006_2015": -0.1,
+    "y2016_2024": 0.2,
+    "y2016_2024_without_Mar2020": 0.2,
+    "fresh_2024_2026": null
+   }
+  },
+  "EIA_monthly": {
+   "long_if_over_0.0pct": {
+    "y2006_2015": 0.26,
+    "y2016_2024": 0.5,
+    "y2016_2024_without_Mar2020": 0.5,
+    "fresh_2024_2026": null
+   },
+   "long_if_over_0.25pct": {
+    "y2006_2015": 0.13,
+    "y2016_2024": 0.46,
+    "y2016_2024_without_Mar2020": 0.46,
+    "fresh_2024_2026": null
+   },
+   "long_if_over_0.5pct": {
+    "y2006_2015": 0.03,
+    "y2016_2024": 0.34,
+    "y2016_2024_without_Mar2020": 0.34,
+    "fresh_2024_2026": null
+   }
+  },
+  "Yahoo_monthly": {
+   "long_if_over_0.0pct": {
+    "y2006_2015": 0.12,
+    "y2016_2024": 0.14,
+    "y2016_2024_without_Mar2020": 0.39,
+    "fresh_2024_2026": 0.58
+   },
+   "long_if_over_0.25pct": {
+    "y2006_2015": 0.22,
+    "y2016_2024": 0.61,
+    "y2016_2024_without_Mar2020": 0.62,
+    "fresh_2024_2026": 0.64
+   },
+   "long_if_over_0.5pct": {
+    "y2006_2015": 0.03,
+    "y2016_2024": 0.57,
+    "y2016_2024_without_Mar2020": 0.57,
+    "fresh_2024_2026": 0.52
+   }
+  }
+ },
+ "fresh_months": {
+  "months": 32,
+  "backwardation": 27,
+  "contango": 5,
+  "contango_months": [
+   "2024-11",
+   "2025-02",
+   "2025-03",
+   "2025-06",
+   "2026-03"
+  ],
+  "hourly_vs_daily_reading_sign_agreement_where_both_over_0_4": 0.86
+ }
+}
