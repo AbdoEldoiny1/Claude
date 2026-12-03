@@ -10,7 +10,8 @@
 - Spreads: 0.05% New York day, 0.08% night, 0.20% at the 18:00 reopen.
 Writes <out>/LIGHTCMDUSD_H1.parquet with ts in UTC, like duka_hourly.py, and <out>/truth_rolls.csv.
 Options (environment): ROLL_K=4 (roll that many trading days before the last trading day), ROLL_UTC=0 (roll at that
-UTC hour instead of 18:00 New York, i.e. inside a bar), NO_ROLL_GAP=1 (an adjusted CFD with no roll gaps).
+UTC hour instead of 18:00 New York, i.e. inside a bar), NO_ROLL_GAP=1 (an adjusted CFD with no roll gaps),
+PLANT_EIA=1 (after the Wednesday 10:30 report the price keeps going in the direction of the 10:00 bar: +0.15% by 14:00).
     python3 synth_hourly.py /tmp/synth && python3 intraday_hourly.py /tmp/synth /tmp/synth/out.json
 """
 import os
@@ -68,6 +69,20 @@ step = rng.normal(0, 1, len(grid)) * np.where(np.r_[False, is_open[:-1]], 0.0028
 W = np.cumsum(step)
 bridge = W - np.interp(gs, gs[np.searchsorted(gs, ss).clip(0, len(gs) - 1)], W[np.searchsorted(gs, ss).clip(0, len(gs) - 1)])
 X = base + bridge
+if os.environ.get("PLANT_EIA"):                                      # follow the EIA reaction: +0.15% by 14:00
+    from pandas.tseries.holiday import USFederalHolidayCalendar
+    fed = USFederalHolidayCalendar().holidays("2017-01-01", "2027-12-31")
+    moved = {(d - pd.Timedelta(days=d.dayofweek)).normalize() for d in fed if d.dayofweek <= 2}
+    pos = {t: i for i, t in enumerate(loc.tz_localize(None))}
+    for d in tdays[tdays.dayofweek == 2]:
+        if (d - pd.Timedelta(days=2)).normalize() in moved:
+            continue
+        ii = [pos.get(d + pd.Timedelta(hours=x)) for x in (10, 11, 12, 13, 14)]
+        if None in ii:
+            continue
+        s_ = np.sign(X[ii[1]] - X[ii[0]])
+        for i_ in ii[2:]:
+            X[i_:] += s_ * 0.0005
 
 # roll gaps
 roll_log = []

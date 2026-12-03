@@ -1,0 +1,276 @@
+{
+ "A_CLF_daily_2000_2026": {
+  "after_settle (settle P-1 -> reopen)": {
+   "pre_holiday": {
+    "n": 235,
+    "mean_pct": 0.043,
+    "median_pct": 0.0,
+    "win": 0.481,
+    "t": 1.21
+   },
+   "other_days": {
+    "n": 5976,
+    "mean_pct": 0.015,
+    "median_pct": 0.0,
+    "win": 0.488,
+    "t": 1.63
+   },
+   "placebo_p": 0.2808,
+   "y2000_2005": {
+    "n": 48,
+    "mean_pct": 0.034,
+    "median_pct": -0.031,
+    "win": 0.417,
+    "t": 0.33
+   },
+   "y2006_2015": {
+    "n": 88,
+    "mean_pct": 0.015,
+    "median_pct": -0.005,
+    "win": 0.477,
+    "t": 0.41
+   },
+   "y2016_2026": {
+    "n": 99,
+    "mean_pct": 0.073,
+    "median_pct": 0.074,
+    "win": 0.515,
+    "t": 1.2
+   }
+  },
+  "session (reopen -> settle P)": {
+   "pre_holiday": {
+    "n": 236,
+    "mean_pct": 0.547,
+    "median_pct": 0.445,
+    "win": 0.636,
+    "t": 3.68
+   },
+   "other_days": {
+    "n": 6285,
+    "mean_pct": -0.019,
+    "median_pct": 0.063,
+    "win": 0.512,
+    "t": -0.68
+   },
+   "placebo_p": 0.0001,
+   "y2000_2005": {
+    "n": 48,
+    "mean_pct": 0.909,
+    "median_pct": 1.047,
+    "win": 0.75,
+    "t": 4.25
+   },
+   "y2006_2015": {
+    "n": 89,
+    "mean_pct": 0.546,
+    "median_pct": 0.212,
+    "win": 0.596,
+    "t": 2.01
+   },
+   "y2016_2026": {
+    "n": 99,
+    "mean_pct": 0.372,
+    "median_pct": 0.41,
+    "win": 0.616,
+    "t": 1.58
+   }
+  },
+  "whole trade (settle -> settle)": {
+   "pre_holiday": {
+    "n": 235,
+    "mean_pct": 0.594,
+    "median_pct": 0.421,
+    "win": 0.647,
+    "t": 3.78
+   },
+   "other_days": {
+    "n": 5976,
+    "mean_pct": 0.003,
+    "median_pct": 0.083,
+    "win": 0.516,
+    "t": 0.1
+   },
+   "placebo_p": 0.0001,
+   "y2000_2005": {
+    "n": 48,
+    "mean_pct": 0.943,
+    "median_pct": 0.954,
+    "win": 0.75,
+    "t": 4.21
+   },
+   "y2006_2015": {
+    "n": 88,
+    "mean_pct": 0.57,
+    "median_pct": 0.267,
+    "win": 0.591,
+    "t": 2.0
+   },
+   "y2016_2026": {
+    "n": 99,
+    "mean_pct": 0.445,
+    "median_pct": 0.27,
+    "win": 0.646,
+    "t": 1.77
+   }
+  },
+  "left_out_bad_open_days": 14
+ },
+ "B_USO_daily_2006_2026": {
+  "P-1 day (open -> close of the session before)": {
+   "pre_holiday": {
+    "n": 186,
+    "mean_pct": -0.072,
+    "median_pct": 0.013,
+    "win": 0.5,
+    "t": -0.62
+   },
+   "other_days": {
+    "n": 4944,
+    "mean_pct": -0.001,
+    "median_pct": 0.047,
+    "win": 0.511,
+    "t": -0.06
+   },
+   "placebo_p": 0.7195,
+   "y2006_2015": {
+    "n": 87,
+    "mean_pct": -0.119,
+    "median_pct": -0.029,
+    "win": 0.483,
+    "t": -0.65
+   },
+   "y2016_2026": {
+    "n": 99,
+    "mean_pct": -0.031,
+    "median_pct": 0.153,
+    "win": 0.515,
+    "t": -0.21
+   }
+  },
+  "night (close P-1 -> open P)": {
+   "pre_holiday": {
+    "n": 186,
+    "mean_pct": 0.071,
+    "median_pct": 0.035,
+    "win": 0.511,
+    "t": 0.59
+   },
+   "other_days": {
+    "n": 4944,
+    "mean_pct": -0.01,
+    "median_pct": 0.035,
+    "win": 0.508,
+    "t": -0.44
+   },
+   "placebo_p": 0.251,
+   "y2006_2015": {
+    "n": 87,
+    "mean_pct": -0.022,
+    "median_pct": -0.038,
+    "win": 0.483,
+    "t": -0.14
+   },
+   "y2016_2026": {
+    "n": 99,
+    "mean_pct": 0.152,
+    "median_pct": 0.11,
+    "win": 0.535,
+    "t": 0.85
+   }
+  },
+  "P day (open -> close of P)": {
+   "pre_holiday": {
+    "n": 186,
+    "mean_pct": 0.303,
+    "median_pct": 0.178,
+    "win": 0.618,
+    "t": 2.68
+   },
+   "other_days": {
+    "n": 4945,
+    "mean_pct": -0.016,
+    "median_pct": 0.028,
+    "win": 0.506,
+    "t": -0.73
+   },
+   "placebo_p": 0.0032,
+   "y2006_2015": {
+    "n": 87,
+    "mean_pct": 0.341,
+    "median_pct": 0.108,
+    "win": 0.644,
+    "t": 1.77
+   },
+   "y2016_2026": {
+    "n": 99,
+    "mean_pct": 0.27,
+    "median_pct": 0.391,
+    "win": 0.596,
+    "t": 2.08
+   }
+  },
+  "close to close P": {
+   "pre_holiday": {
+    "n": 186,
+    "mean_pct": 0.374,
+    "median_pct": 0.35,
+    "win": 0.608,
+    "t": 2.6
+   },
+   "other_days": {
+    "n": 4944,
+    "mean_pct": -0.026,
+    "median_pct": 0.059,
+    "win": 0.51,
+    "t": -0.82
+   },
+   "placebo_p": 0.0066,
+   "y2006_2015": {
+    "n": 87,
+    "mean_pct": 0.319,
+    "median_pct": 0.229,
+    "win": 0.563,
+    "t": 1.54
+   },
+   "y2016_2026": {
+    "n": 99,
+    "mean_pct": 0.422,
+    "median_pct": 0.518,
+    "win": 0.646,
+    "t": 2.11
+   }
+  },
+  "after the holiday (close P -> next close)": {
+   "pre_holiday": {
+    "n": 186,
+    "mean_pct": -0.386,
+    "median_pct": -0.097,
+    "win": 0.462,
+    "t": -1.95
+   },
+   "other_days": {
+    "n": 4944,
+    "mean_pct": -0.001,
+    "median_pct": 0.081,
+    "win": 0.515,
+    "t": -0.03
+   },
+   "placebo_p": 0.9882,
+   "y2006_2015": {
+    "n": 87,
+    "mean_pct": -0.248,
+    "median_pct": -0.053,
+    "win": 0.483,
+    "t": -0.81
+   },
+   "y2016_2026": {
+    "n": 99,
+    "mean_pct": -0.507,
+    "median_pct": -0.24,
+    "win": 0.444,
+    "t": -1.98
+   }
+  }
+ }
+}

@@ -1,0 +1,504 @@
+{
+ "data": {
+  "source": "Yahoo CL=F hourly (preview, assumed 0.05% spread)",
+  "first": "2024-07-12 00:00:00-04:00",
+  "last": "2026-12-02 14:00:00-05:00",
+  "bars": 13576,
+  "IS_OOS_split": "2025-09-21",
+  "median_spread_usd": 0.0352,
+  "median_spread_pct": 0.05
+ },
+ "H6_roll": {
+  "yahoo_mode": "the front future switches contract after each last trading day; that session and the next one are removed from every test"
+ },
+ "H1_median_spread_pct_by_NY_hour": "assumed 0.05% (Yahoo has no bid/ask)",
+ "H2_hour_of_day": [
+  {
+   "hour": 0,
+   "IS_t": 0.3,
+   "OOS_t_IS_side": 0.41,
+   "OOS_net_t": -2.33,
+   "p_family": 1.0
+  },
+  {
+   "hour": 1,
+   "IS_t": 0.39,
+   "OOS_t_IS_side": -0.54,
+   "OOS_net_t": -1.57,
+   "p_family": 1.0
+  },
+  {
+   "hour": 2,
+   "IS_t": -0.04,
+   "OOS_t_IS_side": 1.18,
+   "OOS_net_t": -0.34,
+   "p_family": 0.825
+  },
+  {
+   "hour": 3,
+   "IS_t": -0.22,
+   "OOS_t_IS_side": 1.24,
+   "OOS_net_t": 0.26,
+   "p_family": 0.43
+  },
+  {
+   "hour": 4,
+   "IS_t": -0.74,
+   "OOS_t_IS_side": -0.66,
+   "OOS_net_t": -1.67,
+   "p_family": 1.0
+  },
+  {
+   "hour": 5,
+   "IS_t": 0.22,
+   "OOS_t_IS_side": 0.88,
+   "OOS_net_t": -0.23,
+   "p_family": 0.766
+  },
+  {
+   "hour": 6,
+   "IS_t": 0.69,
+   "OOS_t_IS_side": 0.03,
+   "OOS_net_t": -1.04,
+   "p_family": 0.995
+  },
+  {
+   "hour": 7,
+   "IS_t": 0.16,
+   "OOS_t_IS_side": -1.46,
+   "OOS_net_t": -2.52,
+   "p_family": 1.0
+  },
+  {
+   "hour": 8,
+   "IS_t": 0.81,
+   "OOS_t_IS_side": -0.16,
+   "OOS_net_t": -1.11,
+   "p_family": 0.997
+  },
+  {
+   "hour": 9,
+   "IS_t": -0.78,
+   "OOS_t_IS_side": -0.02,
+   "OOS_net_t": -0.9,
+   "p_family": 0.985
+  },
+  {
+   "hour": 10,
+   "IS_t": -1.47,
+   "OOS_t_IS_side": -1.9,
+   "OOS_net_t": -2.91,
+   "p_family": 1.0
+  },
+  {
+   "hour": 11,
+   "IS_t": 0.41,
+   "OOS_t_IS_side": 0.4,
+   "OOS_net_t": -0.52,
+   "p_family": 0.888
+  },
+  {
+   "hour": 12,
+   "IS_t": -0.59,
+   "OOS_t_IS_side": 0.0,
+   "OOS_net_t": -1.19,
+   "p_family": 0.999
+  },
+  {
+   "hour": 13,
+   "IS_t": 0.84,
+   "OOS_t_IS_side": -0.77,
+   "OOS_net_t": -2.0,
+   "p_family": 1.0
+  },
+  {
+   "hour": 14,
+   "IS_t": 1.14,
+   "OOS_t_IS_side": 0.98,
+   "OOS_net_t": -0.19,
+   "p_family": 0.75
+  },
+  {
+   "hour": 15,
+   "IS_t": 0.65,
+   "OOS_t_IS_side": 0.06,
+   "OOS_net_t": -0.93,
+   "p_family": 0.989
+  },
+  {
+   "hour": 16,
+   "IS_t": 0.49,
+   "OOS_t_IS_side": 0.72,
+   "OOS_net_t": -0.89,
+   "p_family": 0.983
+  },
+  {
+   "hour": 17,
+   "IS_t": null,
+   "OOS_t_IS_side": null,
+   "OOS_net_t": null,
+   "p_family": null
+  },
+  {
+   "hour": 18,
+   "IS_t": -2.1,
+   "OOS_t_IS_side": 0.98,
+   "OOS_net_t": -0.1,
+   "p_family": 0.685
+  },
+  {
+   "hour": 19,
+   "IS_t": -0.87,
+   "OOS_t_IS_side": 1.9,
+   "OOS_net_t": -0.11,
+   "p_family": 0.699
+  },
+  {
+   "hour": 20,
+   "IS_t": -0.01,
+   "OOS_t_IS_side": 1.88,
+   "OOS_net_t": 0.43,
+   "p_family": 0.316
+  },
+  {
+   "hour": 21,
+   "IS_t": 1.23,
+   "OOS_t_IS_side": 1.13,
+   "OOS_net_t": 0.02,
+   "p_family": 0.611
+  },
+  {
+   "hour": 22,
+   "IS_t": 1.28,
+   "OOS_t_IS_side": 0.44,
+   "OOS_net_t": -1.24,
+   "p_family": 1.0
+  },
+  {
+   "hour": 23,
+   "IS_t": -1.02,
+   "OOS_t_IS_side": -0.85,
+   "OOS_net_t": -3.47,
+   "p_family": 1.0
+  }
+ ],
+ "H2_null_best_OOS_net_t_95pct": 1.21,
+ "H3_sessions": {
+  "Asia_18_02": {
+   "IS_mean_pct": -0.0329,
+   "IS_t": -0.7,
+   "OOS_mean_pct": -0.1068,
+   "OOS_t": -1.2,
+   "median_cost_pct": 0.05
+  },
+  "London_02_08": {
+   "IS_mean_pct": -0.0026,
+   "IS_t": -0.04,
+   "OOS_mean_pct": -0.1121,
+   "OOS_t": -1.07,
+   "median_cost_pct": 0.05
+  },
+  "NY_08_12": {
+   "IS_mean_pct": -0.0675,
+   "IS_t": -0.89,
+   "OOS_mean_pct": 0.0936,
+   "OOS_t": 0.93,
+   "median_cost_pct": 0.05
+  },
+  "NY_12_17": {
+   "IS_mean_pct": 0.0589,
+   "IS_t": 1.0,
+   "OOS_mean_pct": 0.0238,
+   "OOS_t": 0.27,
+   "median_cost_pct": 0.05
+  }
+ },
+ "H4_sunday_gap": {
+  "n": 91,
+  "mean_abs_gap_pct": 1.412,
+  "follow_1h": {
+   "IS_mean_pct": -0.068,
+   "IS_t": -0.58,
+   "OOS_mean_pct": -0.284,
+   "OOS_t": -3.44
+  },
+  "fade_1h": {
+   "IS_mean_pct": -0.031,
+   "IS_t": -0.27,
+   "OOS_mean_pct": 0.184,
+   "OOS_t": 2.23
+  },
+  "follow_3h": {
+   "IS_mean_pct": -0.098,
+   "IS_t": -0.71,
+   "OOS_mean_pct": -0.454,
+   "OOS_t": -3.37
+  },
+  "fade_3h": {
+   "IS_mean_pct": -0.002,
+   "IS_t": -0.02,
+   "OOS_mean_pct": 0.354,
+   "OOS_t": 2.63
+  },
+  "follow_6h": {
+   "IS_mean_pct": -0.031,
+   "IS_t": -0.21,
+   "OOS_mean_pct": -0.137,
+   "OOS_t": -0.79
+  },
+  "fade_6h": {
+   "IS_mean_pct": -0.069,
+   "IS_t": -0.48,
+   "OOS_mean_pct": 0.037,
+   "OOS_t": 0.21
+  },
+  "follow_14h": {
+   "IS_mean_pct": 0.39,
+   "IS_t": 1.33,
+   "OOS_mean_pct": -0.429,
+   "OOS_t": -1.57
+  },
+  "fade_14h": {
+   "IS_mean_pct": -0.49,
+   "IS_t": -1.67,
+   "OOS_mean_pct": 0.329,
+   "OOS_t": 1.2
+  }
+ },
+ "H5_pre_holiday_windows_net_of_spread": {
+  "signal_trade (P-1 14:00 -> P 14:00)": {
+   "n": 20,
+   "mean_pct": 0.91,
+   "win": 0.55,
+   "t": 1.32,
+   "p_vs_other_days": 0.0642,
+   "IS_mean_pct": 0.439,
+   "OOS_mean_pct": 1.381,
+   "other_days_n": 487,
+   "other_days_mean_pct": -0.027
+  },
+  "close_to_close (P-1 17:00 -> P 17:00)": {
+   "n": 22,
+   "mean_pct": 0.771,
+   "win": 0.5,
+   "t": 1.15,
+   "p_vs_other_days": 0.0862,
+   "IS_mean_pct": 0.095,
+   "OOS_mean_pct": 1.448,
+   "other_days_n": 513,
+   "other_days_mean_pct": 0.014
+  },
+  "after_settle (P-1 14:00 -> P-1 17:00)": {
+   "n": 20,
+   "mean_pct": 0.201,
+   "win": 0.6,
+   "t": 1.45,
+   "p_vs_other_days": 0.1556,
+   "IS_mean_pct": 0.322,
+   "OOS_mean_pct": 0.081,
+   "other_days_n": 480,
+   "other_days_mean_pct": 0.01
+  },
+  "overnight (P-1 17:00 -> P 09:00)": {
+   "n": 22,
+   "mean_pct": 0.523,
+   "win": 0.45,
+   "t": 0.77,
+   "p_vs_other_days": 0.101,
+   "IS_mean_pct": -0.019,
+   "OOS_mean_pct": 1.065,
+   "other_days_n": 513,
+   "other_days_mean_pct": -0.049
+  },
+  "daytime (P 09:00 -> P 14:00)": {
+   "n": 22,
+   "mean_pct": 0.055,
+   "win": 0.55,
+   "t": 0.21,
+   "p_vs_other_days": 0.3892,
+   "IS_mean_pct": 0.008,
+   "OOS_mean_pct": 0.102,
+   "other_days_n": 514,
+   "other_days_mean_pct": -0.037
+  },
+  "last_hours (P 11:00 -> P 14:00)": {
+   "n": 22,
+   "mean_pct": 0.477,
+   "win": 0.68,
+   "t": 2.13,
+   "p_vs_other_days": 0.0228,
+   "IS_mean_pct": 0.468,
+   "OOS_mean_pct": 0.486,
+   "other_days_n": 514,
+   "other_days_mean_pct": -0.055
+  }
+ },
+ "H7_EIA_wednesday_10_30": {
+  "n": 95,
+  "median_abs_reaction_pct": 0.444,
+  "follow_11_to_12": {
+   "IS_mean_pct": 0.082,
+   "IS_t": 0.68,
+   "OOS_mean_pct": 0.189,
+   "OOS_t": 1.48,
+   "OOS_big_reactions_mean_pct": 0.081
+  },
+  "fade_11_to_12": {
+   "IS_mean_pct": -0.182,
+   "IS_t": -1.51,
+   "OOS_mean_pct": -0.289,
+   "OOS_t": -2.26,
+   "OOS_big_reactions_mean_pct": -0.181
+  },
+  "chosen_on_IS_11_to_12": {
+   "side": "follow",
+   "OOS_mean_pct": 0.189,
+   "OOS_t": 1.48
+  },
+  "follow_11_to_14": {
+   "IS_mean_pct": -0.148,
+   "IS_t": -0.55,
+   "OOS_mean_pct": 0.175,
+   "OOS_t": 1.01,
+   "OOS_big_reactions_mean_pct": 0.073
+  },
+  "fade_11_to_14": {
+   "IS_mean_pct": 0.048,
+   "IS_t": 0.18,
+   "OOS_mean_pct": -0.275,
+   "OOS_t": -1.59,
+   "OOS_big_reactions_mean_pct": -0.173
+  },
+  "chosen_on_IS_11_to_14": {
+   "side": "fade",
+   "OOS_mean_pct": -0.275,
+   "OOS_t": -1.59
+  },
+  "follow_11_to_17": {
+   "IS_mean_pct": -0.293,
+   "IS_t": -0.92,
+   "OOS_mean_pct": -0.027,
+   "OOS_t": -0.13,
+   "OOS_big_reactions_mean_pct": -0.132
+  },
+  "fade_11_to_17": {
+   "IS_mean_pct": 0.193,
+   "IS_t": 0.61,
+   "OOS_mean_pct": -0.073,
+   "OOS_t": -0.34,
+   "OOS_big_reactions_mean_pct": 0.032
+  },
+  "chosen_on_IS_11_to_17": {
+   "side": "fade",
+   "OOS_mean_pct": -0.073,
+   "OOS_t": -0.34
+  }
+ },
+ "H7_EIA_control_tue_thu": {
+  "n": 189,
+  "median_abs_reaction_pct": 0.453,
+  "follow_11_to_12": {
+   "IS_mean_pct": 0.034,
+   "IS_t": 0.62,
+   "OOS_mean_pct": -0.2,
+   "OOS_t": -2.07,
+   "OOS_big_reactions_mean_pct": -0.092
+  },
+  "fade_11_to_12": {
+   "IS_mean_pct": -0.134,
+   "IS_t": -2.41,
+   "OOS_mean_pct": 0.1,
+   "OOS_t": 1.04,
+   "OOS_big_reactions_mean_pct": -0.008
+  },
+  "chosen_on_IS_11_to_12": {
+   "side": "follow",
+   "OOS_mean_pct": -0.2,
+   "OOS_t": -2.07
+  },
+  "follow_11_to_14": {
+   "IS_mean_pct": -0.096,
+   "IS_t": -1.11,
+   "OOS_mean_pct": -0.361,
+   "OOS_t": -2.2,
+   "OOS_big_reactions_mean_pct": -0.294
+  },
+  "fade_11_to_14": {
+   "IS_mean_pct": -0.004,
+   "IS_t": -0.04,
+   "OOS_mean_pct": 0.261,
+   "OOS_t": 1.59,
+   "OOS_big_reactions_mean_pct": 0.194
+  },
+  "chosen_on_IS_11_to_14": {
+   "side": "fade",
+   "OOS_mean_pct": 0.261,
+   "OOS_t": 1.59
+  },
+  "follow_11_to_17": {
+   "IS_mean_pct": -0.054,
+   "IS_t": -0.53,
+   "OOS_mean_pct": -0.582,
+   "OOS_t": -3.21,
+   "OOS_big_reactions_mean_pct": -0.596
+  },
+  "fade_11_to_17": {
+   "IS_mean_pct": -0.046,
+   "IS_t": -0.46,
+   "OOS_mean_pct": 0.482,
+   "OOS_t": 2.66,
+   "OOS_big_reactions_mean_pct": 0.496
+  },
+  "chosen_on_IS_11_to_17": {
+   "side": "fade",
+   "OOS_mean_pct": 0.482,
+   "OOS_t": 2.66
+  }
+ },
+ "H7_API_tuesday_16_30": {
+  "n": 94,
+  "median_abs_reaction_pct": 0.154,
+  "follow_18_to_10": {
+   "IS_mean_pct": 0.207,
+   "IS_t": 1.12,
+   "OOS_mean_pct": 0.308,
+   "OOS_t": 0.71,
+   "OOS_big_reactions_mean_pct": 0.471
+  },
+  "fade_18_to_10": {
+   "IS_mean_pct": -0.307,
+   "IS_t": -1.66,
+   "OOS_mean_pct": -0.408,
+   "OOS_t": -0.94,
+   "OOS_big_reactions_mean_pct": -0.571
+  },
+  "chosen_on_IS_18_to_10": {
+   "side": "follow",
+   "OOS_mean_pct": 0.308,
+   "OOS_t": 0.71
+  }
+ },
+ "H7_API_control_mon_wed_thu": {
+  "n": 286,
+  "median_abs_reaction_pct": 0.133,
+  "follow_18_to_10": {
+   "IS_mean_pct": 0.067,
+   "IS_t": 0.45,
+   "OOS_mean_pct": -0.328,
+   "OOS_t": -1.27,
+   "OOS_big_reactions_mean_pct": -0.362
+  },
+  "fade_18_to_10": {
+   "IS_mean_pct": -0.167,
+   "IS_t": -1.11,
+   "OOS_mean_pct": 0.229,
+   "OOS_t": 0.88,
+   "OOS_big_reactions_mean_pct": 0.262
+  },
+  "chosen_on_IS_18_to_10": {
+   "side": "follow",
+   "OOS_mean_pct": -0.328,
+   "OOS_t": -1.27
+  }
+ }
+}
