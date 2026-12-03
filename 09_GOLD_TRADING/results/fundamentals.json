@@ -1,0 +1,486 @@
+{
+ "data": "GLD 2004-11-18 .. 2026-12-03",
+ "buy_and_hold": {
+  "y2006_2014": {
+   "n": 2140,
+   "ann_return_pct": 7.547,
+   "ann_vol_pct": 20.633,
+   "sharpe": 0.456,
+   "max_drawdown_pct": -40.522,
+   "time_in_market": 1.0
+  },
+  "y2015_2026": {
+   "n": 2998,
+   "ann_return_pct": 9.736,
+   "ann_vol_pct": 16.486,
+   "sharpe": 0.646,
+   "max_drawdown_pct": -34.892,
+   "time_in_market": 1.0
+  }
+ },
+ "real_yield_change_20d": {
+  "first_value": "2004-12-20",
+  "forward_5d_by_thirds": {
+   "y2006_2014": {
+    "low_mean_pct": 0.13,
+    "mid_mean_pct": 0.184,
+    "high_mean_pct": 0.118,
+    "high_minus_low_pct": -0.012,
+    "t_non_overlapping": -0.56,
+    "days": 2140
+   },
+   "y2015_2026": {
+    "low_mean_pct": 0.207,
+    "mid_mean_pct": 0.137,
+    "high_mean_pct": 0.188,
+    "high_minus_low_pct": -0.019,
+    "t_non_overlapping": -0.344,
+    "days": 2993
+   }
+  },
+  "forward_20d_by_thirds": {
+   "y2006_2014": {
+    "low_mean_pct": 0.833,
+    "mid_mean_pct": 0.742,
+    "high_mean_pct": 0.234,
+    "high_minus_low_pct": -0.599,
+    "t_non_overlapping": -1.061,
+    "days": 2140
+   },
+   "y2015_2026": {
+    "low_mean_pct": 0.783,
+    "mid_mean_pct": 0.661,
+    "high_mean_pct": 0.687,
+    "high_minus_low_pct": -0.097,
+    "t_non_overlapping": -0.382,
+    "days": 2978
+   }
+  },
+  "rule": {
+   "long_when": "below the 2006-2014 median -0.03",
+   "y2006_2014": {
+    "n": 2140,
+    "ann_return_pct": 2.305,
+    "ann_vol_pct": 14.009,
+    "sharpe": 0.233,
+    "max_drawdown_pct": -30.815,
+    "time_in_market": 0.491
+   },
+   "y2015_2026": {
+    "n": 2998,
+    "ann_return_pct": 5.176,
+    "ann_vol_pct": 10.273,
+    "sharpe": 0.543,
+    "max_drawdown_pct": -14.219,
+    "time_in_market": 0.416
+   }
+  }
+ },
+ "real_yield_vs_1y": {
+  "first_value": "2005-05-12",
+  "forward_5d_by_thirds": {
+   "y2006_2014": {
+    "low_mean_pct": 0.182,
+    "mid_mean_pct": 0.152,
+    "high_mean_pct": 0.098,
+    "high_minus_low_pct": -0.084,
+    "t_non_overlapping": -0.144,
+    "days": 2140
+   },
+   "y2015_2026": {
+    "low_mean_pct": 0.182,
+    "mid_mean_pct": 0.224,
+    "high_mean_pct": 0.126,
+    "high_minus_low_pct": -0.055,
+    "t_non_overlapping": -0.095,
+    "days": 2993
+   }
+  },
+  "forward_20d_by_thirds": {
+   "y2006_2014": {
+    "low_mean_pct": 0.712,
+    "mid_mean_pct": 0.749,
+    "high_mean_pct": 0.351,
+    "high_minus_low_pct": -0.36,
+    "t_non_overlapping": -0.701,
+    "days": 2140
+   },
+   "y2015_2026": {
+    "low_mean_pct": 0.757,
+    "mid_mean_pct": 0.688,
+    "high_mean_pct": 0.686,
+    "high_minus_low_pct": -0.071,
+    "t_non_overlapping": 0.003,
+    "days": 2978
+   }
+  },
+  "rule": {
+   "long_when": "below the 2006-2014 median -0.154",
+   "y2006_2014": {
+    "n": 2140,
+    "ann_return_pct": 7.134,
+    "ann_vol_pct": 13.486,
+    "sharpe": 0.579,
+    "max_drawdown_pct": -20.817,
+    "time_in_market": 0.5
+   },
+   "y2015_2026": {
+    "n": 2998,
+    "ann_return_pct": 3.686,
+    "ann_vol_pct": 8.856,
+    "sharpe": 0.453,
+    "max_drawdown_pct": -21.697,
+    "time_in_market": 0.287
+   }
+  }
+ },
+ "dollar_change_20d": {
+  "first_value": "2006-02-02",
+  "forward_5d_by_thirds": {
+   "y2006_2014": {
+    "low_mean_pct": 0.099,
+    "mid_mean_pct": -0.008,
+    "high_mean_pct": 0.34,
+    "high_minus_low_pct": 0.24,
+    "t_non_overlapping": 1.058,
+    "days": 2138
+   },
+   "y2015_2026": {
+    "low_mean_pct": 0.167,
+    "mid_mean_pct": 0.294,
+    "high_mean_pct": 0.071,
+    "high_minus_low_pct": -0.097,
+    "t_non_overlapping": -0.83,
+    "days": 2993
+   }
+  },
+  "forward_20d_by_thirds": {
+   "y2006_2014": {
+    "low_mean_pct": 0.975,
+    "mid_mean_pct": 0.298,
+    "high_mean_pct": 0.532,
+    "high_minus_low_pct": -0.443,
+    "t_non_overlapping": -0.752,
+    "days": 2138
+   },
+   "y2015_2026": {
+    "low_mean_pct": 0.439,
+    "mid_mean_pct": 1.149,
+    "high_mean_pct": 0.543,
+    "high_minus_low_pct": 0.103,
+    "t_non_overlapping": 1.044,
+    "days": 2978
+   }
+  },
+  "rule": {
+   "long_when": "above the 2006-2014 median -0.002",
+   "y2006_2014": {
+    "n": 2140,
+    "ann_return_pct": 5.133,
+    "ann_vol_pct": 15.943,
+    "sharpe": 0.393,
+    "max_drawdown_pct": -35.892,
+    "time_in_market": 0.5
+   },
+   "y2015_2026": {
+    "n": 2998,
+    "ann_return_pct": 2.492,
+    "ann_vol_pct": 12.24,
+    "sharpe": 0.262,
+    "max_drawdown_pct": -37.228,
+    "time_in_market": 0.56
+   }
+  }
+ },
+ "breakeven_change_20d": {
+  "first_value": "2004-12-20",
+  "forward_5d_by_thirds": {
+   "y2006_2014": {
+    "low_mean_pct": -0.194,
+    "mid_mean_pct": 0.193,
+    "high_mean_pct": 0.464,
+    "high_minus_low_pct": 0.657,
+    "t_non_overlapping": 1.994,
+    "days": 2140
+   },
+   "y2015_2026": {
+    "low_mean_pct": 0.282,
+    "mid_mean_pct": 0.202,
+    "high_mean_pct": 0.046,
+    "high_minus_low_pct": -0.236,
+    "t_non_overlapping": -1.202,
+    "days": 2993
+   }
+  },
+  "forward_20d_by_thirds": {
+   "y2006_2014": {
+    "low_mean_pct": 0.033,
+    "mid_mean_pct": 0.502,
+    "high_mean_pct": 1.344,
+    "high_minus_low_pct": 1.311,
+    "t_non_overlapping": 1.653,
+    "days": 2140
+   },
+   "y2015_2026": {
+    "low_mean_pct": 1.128,
+    "mid_mean_pct": 0.777,
+    "high_mean_pct": 0.217,
+    "high_minus_low_pct": -0.911,
+    "t_non_overlapping": -0.735,
+    "days": 2978
+   }
+  },
+  "rule": {
+   "long_when": "above the 2006-2014 median 0.0",
+   "y2006_2014": {
+    "n": 2140,
+    "ann_return_pct": 9.108,
+    "ann_vol_pct": 12.553,
+    "sharpe": 0.757,
+    "max_drawdown_pct": -17.757,
+    "time_in_market": 0.474
+   },
+   "y2015_2026": {
+    "n": 2998,
+    "ann_return_pct": 2.519,
+    "ann_vol_pct": 11.756,
+    "sharpe": 0.271,
+    "max_drawdown_pct": -28.921,
+    "time_in_market": 0.511
+   }
+  }
+ },
+ "mm_net_z3y": {
+  "first_value": "2007-06-11",
+  "forward_5d_by_thirds": {
+   "y2006_2014": {
+    "low_mean_pct": 0.195,
+    "mid_mean_pct": -0.192,
+    "high_mean_pct": 0.456,
+    "high_minus_low_pct": 0.261,
+    "t_non_overlapping": 0.612,
+    "days": 1905
+   },
+   "y2015_2026": {
+    "low_mean_pct": 0.279,
+    "mid_mean_pct": 0.121,
+    "high_mean_pct": 0.132,
+    "high_minus_low_pct": -0.146,
+    "t_non_overlapping": -0.57,
+    "days": 2993
+   }
+  },
+  "forward_20d_by_thirds": {
+   "y2006_2014": {
+    "low_mean_pct": 0.205,
+    "mid_mean_pct": 0.341,
+    "high_mean_pct": 1.415,
+    "high_minus_low_pct": 1.21,
+    "t_non_overlapping": 0.946,
+    "days": 1905
+   },
+   "y2015_2026": {
+    "low_mean_pct": 0.906,
+    "mid_mean_pct": 0.484,
+    "high_mean_pct": 0.739,
+    "high_minus_low_pct": -0.167,
+    "t_non_overlapping": 0.077,
+    "days": 2978
+   }
+  },
+  "rule": {
+   "long_when": "above the 2006-2014 median 0.041",
+   "y2006_2014": {
+    "n": 2140,
+    "ann_return_pct": 7.705,
+    "ann_vol_pct": 14.803,
+    "sharpe": 0.576,
+    "max_drawdown_pct": -26.078,
+    "time_in_market": 0.555
+   },
+   "y2015_2026": {
+    "n": 2998,
+    "ann_return_pct": 6.055,
+    "ann_vol_pct": 12.814,
+    "sharpe": 0.523,
+    "max_drawdown_pct": -25.796,
+    "time_in_market": 0.557
+   }
+  }
+ },
+ "gold_silver_z1y": {
+  "first_value": "2005-05-12",
+  "forward_5d_by_thirds": {
+   "y2006_2014": {
+    "low_mean_pct": 0.23,
+    "mid_mean_pct": -0.01,
+    "high_mean_pct": 0.213,
+    "high_minus_low_pct": -0.016,
+    "t_non_overlapping": -0.15,
+    "days": 2140
+   },
+   "y2015_2026": {
+    "low_mean_pct": 0.026,
+    "mid_mean_pct": 0.127,
+    "high_mean_pct": 0.38,
+    "high_minus_low_pct": 0.354,
+    "t_non_overlapping": 1.6,
+    "days": 2993
+   }
+  },
+  "forward_20d_by_thirds": {
+   "y2006_2014": {
+    "low_mean_pct": 0.903,
+    "mid_mean_pct": -0.535,
+    "high_mean_pct": 1.443,
+    "high_minus_low_pct": 0.54,
+    "t_non_overlapping": 0.114,
+    "days": 2140
+   },
+   "y2015_2026": {
+    "low_mean_pct": -0.176,
+    "mid_mean_pct": 0.864,
+    "high_mean_pct": 1.442,
+    "high_minus_low_pct": 1.618,
+    "t_non_overlapping": 2.013,
+    "days": 2978
+   }
+  },
+  "rule": {
+   "long_when": "below the 2006-2014 median 0.361",
+   "y2006_2014": {
+    "n": 2140,
+    "ann_return_pct": 3.397,
+    "ann_vol_pct": 12.761,
+    "sharpe": 0.326,
+    "max_drawdown_pct": -26.149,
+    "time_in_market": 0.5
+   },
+   "y2015_2026": {
+    "n": 2998,
+    "ann_return_pct": 1.817,
+    "ann_vol_pct": 12.337,
+    "sharpe": 0.208,
+    "max_drawdown_pct": -26.405,
+    "time_in_market": 0.461
+   }
+  }
+ },
+ "vix_z1y": {
+  "first_value": "2005-05-12",
+  "forward_5d_by_thirds": {
+   "y2006_2014": {
+    "low_mean_pct": 0.011,
+    "mid_mean_pct": 0.279,
+    "high_mean_pct": 0.143,
+    "high_minus_low_pct": 0.132,
+    "t_non_overlapping": 0.608,
+    "days": 2140
+   },
+   "y2015_2026": {
+    "low_mean_pct": 0.222,
+    "mid_mean_pct": 0.088,
+    "high_mean_pct": 0.223,
+    "high_minus_low_pct": 0.001,
+    "t_non_overlapping": -0.126,
+    "days": 2993
+   }
+  },
+  "forward_20d_by_thirds": {
+   "y2006_2014": {
+    "low_mean_pct": 0.404,
+    "mid_mean_pct": 0.791,
+    "high_mean_pct": 0.617,
+    "high_minus_low_pct": 0.212,
+    "t_non_overlapping": -0.782,
+    "days": 2140
+   },
+   "y2015_2026": {
+    "low_mean_pct": 0.829,
+    "mid_mean_pct": 0.249,
+    "high_mean_pct": 1.053,
+    "high_minus_low_pct": 0.225,
+    "t_non_overlapping": 1.513,
+    "days": 2978
+   }
+  },
+  "rule": {
+   "long_when": "above the 2006-2014 median -0.384",
+   "y2006_2014": {
+    "n": 2140,
+    "ann_return_pct": 3.872,
+    "ann_vol_pct": 16.628,
+    "sharpe": 0.311,
+    "max_drawdown_pct": -29.189,
+    "time_in_market": 0.5
+   },
+   "y2015_2026": {
+    "n": 2998,
+    "ann_return_pct": 6.593,
+    "ann_vol_pct": 13.045,
+    "sharpe": 0.555,
+    "max_drawdown_pct": -26.75,
+    "time_in_market": 0.534
+   }
+  }
+ },
+ "miners_vs_gold_20d": {
+  "first_value": "2006-06-21",
+  "forward_5d_by_thirds": {
+   "y2006_2014": {
+    "low_mean_pct": 0.168,
+    "mid_mean_pct": 0.191,
+    "high_mean_pct": 0.074,
+    "high_minus_low_pct": -0.094,
+    "t_non_overlapping": -0.476,
+    "days": 2140
+   },
+   "y2015_2026": {
+    "low_mean_pct": 0.289,
+    "mid_mean_pct": -0.104,
+    "high_mean_pct": 0.347,
+    "high_minus_low_pct": 0.058,
+    "t_non_overlapping": -0.008,
+    "days": 2993
+   }
+  },
+  "forward_20d_by_thirds": {
+   "y2006_2014": {
+    "low_mean_pct": 0.872,
+    "mid_mean_pct": 0.417,
+    "high_mean_pct": 0.522,
+    "high_minus_low_pct": -0.351,
+    "t_non_overlapping": -0.619,
+    "days": 2140
+   },
+   "y2015_2026": {
+    "low_mean_pct": 0.734,
+    "mid_mean_pct": 0.595,
+    "high_mean_pct": 0.802,
+    "high_minus_low_pct": 0.068,
+    "t_non_overlapping": -0.637,
+    "days": 2978
+   }
+  },
+  "rule": {
+   "long_when": "below the 2006-2014 median -0.011",
+   "y2006_2014": {
+    "n": 2140,
+    "ann_return_pct": 5.696,
+    "ann_vol_pct": 15.81,
+    "sharpe": 0.43,
+    "max_drawdown_pct": -39.562,
+    "time_in_market": 0.5
+   },
+   "y2015_2026": {
+    "n": 2998,
+    "ann_return_pct": 1.936,
+    "ann_vol_pct": 10.764,
+    "sharpe": 0.232,
+    "max_drawdown_pct": -22.476,
+    "time_in_market": 0.42
+   }
+  }
+ },
+ "reading": "Nothing here tells where gold goes next in both halves. The best-looking ones turn around: the change of breakeven inflation (gold better after it rose, t 2.0 on 5 days in 2006-2014; the other way in 2015-2026), the gold/silver ratio (nothing in 2006-2014; t 2.0 on 20 days in 2015-2026). Real yields, the dollar, managed-money positioning, VIX and the miners: |t| under 1.1 in both halves. Every rule built on them earns less than holding gold after 2014. Gold moves with real rates and the dollar on the same day; it cannot be timed with them."
+}

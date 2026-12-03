@@ -1,0 +1,961 @@
+{
+ "series": "GLD daily log returns, close to close (16:00 New York)",
+ "first": "2004-11-19",
+ "last": "2026-12-03",
+ "all_days": {
+  "all": {
+   "n": 5544,
+   "mean_pct": 0.037,
+   "median_pct": 0.057,
+   "t": 2.37,
+   "winners": 0.531
+  },
+  "y2004_2014": {
+   "n": 2546,
+   "mean_pct": 0.037,
+   "median_pct": 0.063,
+   "t": 1.451,
+   "winners": 0.532
+  },
+  "y2015_2026": {
+   "n": 2998,
+   "mean_pct": 0.037,
+   "median_pct": 0.056,
+   "t": 1.939,
+   "winners": 0.53
+  }
+ },
+ "day_of_week": {
+  "monday": {
+   "all": {
+    "n": 1039,
+    "mean_pct": 0.002,
+    "median_pct": 0.043,
+    "t": 0.06,
+    "winners": 0.517,
+    "shuffle_p_two_sided": 0.283
+   },
+   "y2004_2014": {
+    "n": 478,
+    "mean_pct": -0.022,
+    "median_pct": 0.043,
+    "t": -0.381,
+    "winners": 0.519,
+    "shuffle_p_two_sided": 0.27
+   },
+   "y2015_2026": {
+    "n": 561,
+    "mean_pct": 0.023,
+    "median_pct": 0.043,
+    "t": 0.513,
+    "winners": 0.515,
+    "shuffle_p_two_sided": 0.718
+   }
+  },
+  "tuesday": {
+   "all": {
+    "n": 1139,
+    "mean_pct": 0.012,
+    "median_pct": 0.059,
+    "t": 0.36,
+    "winners": 0.534,
+    "shuffle_p_two_sided": 0.427
+   },
+   "y2004_2014": {
+    "n": 521,
+    "mean_pct": 0.001,
+    "median_pct": 0.034,
+    "t": 0.015,
+    "winners": 0.516,
+    "shuffle_p_two_sided": 0.476
+   },
+   "y2015_2026": {
+    "n": 618,
+    "mean_pct": 0.022,
+    "median_pct": 0.093,
+    "t": 0.526,
+    "winners": 0.549,
+    "shuffle_p_two_sided": 0.7
+   }
+  },
+  "wednesday": {
+   "all": {
+    "n": 1139,
+    "mean_pct": 0.059,
+    "median_pct": 0.073,
+    "t": 1.76,
+    "winners": 0.541,
+    "shuffle_p_two_sided": 0.483
+   },
+   "y2004_2014": {
+    "n": 524,
+    "mean_pct": 0.059,
+    "median_pct": 0.078,
+    "t": 1.068,
+    "winners": 0.544,
+    "shuffle_p_two_sided": 0.658
+   },
+   "y2015_2026": {
+    "n": 615,
+    "mean_pct": 0.058,
+    "median_pct": 0.066,
+    "t": 1.466,
+    "winners": 0.538,
+    "shuffle_p_two_sided": 0.577
+   }
+  },
+  "thursday": {
+   "all": {
+    "n": 1116,
+    "mean_pct": 0.012,
+    "median_pct": 0.0,
+    "t": 0.357,
+    "winners": 0.499,
+    "shuffle_p_two_sided": 0.434
+   },
+   "y2004_2014": {
+    "n": 512,
+    "mean_pct": -0.013,
+    "median_pct": 0.012,
+    "t": -0.222,
+    "winners": 0.502,
+    "shuffle_p_two_sided": 0.328
+   },
+   "y2015_2026": {
+    "n": 604,
+    "mean_pct": 0.034,
+    "median_pct": -0.014,
+    "t": 0.826,
+    "winners": 0.497,
+    "shuffle_p_two_sided": 0.94
+   }
+  },
+  "friday": {
+   "all": {
+    "n": 1111,
+    "mean_pct": 0.097,
+    "median_pct": 0.12,
+    "t": 2.706,
+    "winners": 0.563,
+    "shuffle_p_two_sided": 0.051
+   },
+   "y2004_2014": {
+    "n": 511,
+    "mean_pct": 0.156,
+    "median_pct": 0.164,
+    "t": 2.771,
+    "winners": 0.579,
+    "shuffle_p_two_sided": 0.021
+   },
+   "y2015_2026": {
+    "n": 600,
+    "mean_pct": 0.047,
+    "median_pct": 0.078,
+    "t": 1.02,
+    "winners": 0.55,
+    "shuffle_p_two_sided": 0.8
+   }
+  }
+ },
+ "pre_holiday": {
+  "all": {
+   "n": 201,
+   "mean_pct": 0.173,
+   "median_pct": 0.157,
+   "t": 2.753,
+   "winners": 0.582,
+   "placebo_p_one_sided": 0.074,
+   "other_days_mean_pct": 0.032
+  },
+  "y2004_2014": {
+   "n": 91,
+   "mean_pct": 0.172,
+   "median_pct": 0.075,
+   "t": 1.655,
+   "winners": 0.56,
+   "placebo_p_one_sided": 0.238,
+   "other_days_mean_pct": 0.032
+  },
+  "y2015_2026": {
+   "n": 110,
+   "mean_pct": 0.174,
+   "median_pct": 0.175,
+   "t": 2.27,
+   "winners": 0.6,
+   "placebo_p_one_sided": 0.085,
+   "other_days_mean_pct": 0.032
+  }
+ },
+ "pre_holiday_by_holiday": {
+  "Birthday of Martin Luther King, Jr.": {
+   "n": 22,
+   "mean_pct": 0.377,
+   "median_pct": 0.224,
+   "t": 1.496,
+   "winners": 0.545
+  },
+  "Christmas": {
+   "n": 22,
+   "mean_pct": 0.408,
+   "median_pct": 0.357,
+   "t": 4.046,
+   "winners": 0.864
+  },
+  "Good Friday": {
+   "n": 22,
+   "mean_pct": -0.047,
+   "median_pct": -0.012,
+   "t": -0.188,
+   "winners": 0.5
+  },
+  "July4": {
+   "n": 22,
+   "mean_pct": 0.15,
+   "median_pct": 0.138,
+   "t": 0.643,
+   "winners": 0.545
+  },
+  "Juneteenth": {
+   "n": 5,
+   "mean_pct": -0.3,
+   "median_pct": -0.382,
+   "t": -1.455,
+   "winners": 0.2
+  },
+  "Labor Day": {
+   "n": 22,
+   "mean_pct": 0.293,
+   "median_pct": 0.059,
+   "t": 1.407,
+   "winners": 0.545
+  },
+  "Memorial Day": {
+   "n": 22,
+   "mean_pct": 0.267,
+   "median_pct": 0.284,
+   "t": 1.922,
+   "winners": 0.727
+  },
+  "NewYear": {
+   "n": 19,
+   "mean_pct": 0.18,
+   "median_pct": 0.355,
+   "t": 1.238,
+   "winners": 0.737
+  },
+  "Thanksgiving Day": {
+   "n": 23,
+   "mean_pct": 0.021,
+   "median_pct": -0.096,
+   "t": 0.145,
+   "winners": 0.435
+  },
+  "Washington's Birthday": {
+   "n": 22,
+   "mean_pct": 0.022,
+   "median_pct": -0.074,
+   "t": 0.12,
+   "winners": 0.455
+  }
+ },
+ "post_holiday": {
+  "all": {
+   "n": 201,
+   "mean_pct": 0.259,
+   "median_pct": 0.211,
+   "t": 2.986,
+   "winners": 0.592,
+   "placebo_p_one_sided": 0.002,
+   "other_days_mean_pct": 0.029
+  },
+  "y2004_2014": {
+   "n": 90,
+   "mean_pct": 0.342,
+   "median_pct": 0.239,
+   "t": 2.406,
+   "winners": 0.611,
+   "placebo_p_one_sided": 0.006,
+   "other_days_mean_pct": 0.026
+  },
+  "y2015_2026": {
+   "n": 111,
+   "mean_pct": 0.192,
+   "median_pct": 0.209,
+   "t": 1.794,
+   "winners": 0.577,
+   "placebo_p_one_sided": 0.055,
+   "other_days_mean_pct": 0.031
+  }
+ },
+ "turn_of_month": {
+  "last_day": {
+   "all": {
+    "n": 266,
+    "mean_pct": 0.018,
+    "median_pct": 0.078,
+    "t": 0.223,
+    "winners": 0.553,
+    "placebo_p_one_sided": 0.695,
+    "other_days_mean_pct": 0.038
+   },
+   "y2004_2014": {
+    "n": 122,
+    "mean_pct": 0.084,
+    "median_pct": 0.108,
+    "t": 0.704,
+    "winners": 0.541,
+    "placebo_p_one_sided": 0.427,
+    "other_days_mean_pct": 0.035
+   },
+   "y2015_2026": {
+    "n": 144,
+    "mean_pct": -0.037,
+    "median_pct": 0.074,
+    "t": -0.324,
+    "winners": 0.562,
+    "placebo_p_one_sided": 0.834,
+    "other_days_mean_pct": 0.041
+   }
+  },
+  "first_three_days": {
+   "all": {
+    "n": 798,
+    "mean_pct": 0.09,
+    "median_pct": 0.067,
+    "t": 2.089,
+    "winners": 0.529,
+    "placebo_p_one_sided": 0.047,
+    "other_days_mean_pct": 0.028
+   },
+   "y2004_2014": {
+    "n": 366,
+    "mean_pct": -0.002,
+    "median_pct": -0.009,
+    "t": -0.033,
+    "winners": 0.489,
+    "placebo_p_one_sided": 0.694,
+    "other_days_mean_pct": 0.044
+   },
+   "y2015_2026": {
+    "n": 432,
+    "mean_pct": 0.168,
+    "median_pct": 0.158,
+    "t": 3.22,
+    "winners": 0.562,
+    "placebo_p_one_sided": 0.001,
+    "other_days_mean_pct": 0.015
+   }
+  },
+  "window_minus1_to_plus3": {
+   "all": {
+    "n": 1063,
+    "mean_pct": 0.07,
+    "median_pct": 0.069,
+    "t": 1.827,
+    "winners": 0.534,
+    "placebo_p_one_sided": 0.124,
+    "other_days_mean_pct": 0.029
+   },
+   "y2004_2014": {
+    "n": 488,
+    "mean_pct": 0.019,
+    "median_pct": 0.019,
+    "t": 0.317,
+    "winners": 0.502,
+    "placebo_p_one_sided": 0.652,
+    "other_days_mean_pct": 0.041
+   },
+   "y2015_2026": {
+    "n": 575,
+    "mean_pct": 0.113,
+    "median_pct": 0.119,
+    "t": 2.329,
+    "winners": 0.562,
+    "placebo_p_one_sided": 0.014,
+    "other_days_mean_pct": 0.019
+   }
+  }
+ },
+ "quarter_end": {
+  "all": {
+   "n": 89,
+   "mean_pct": 0.147,
+   "median_pct": 0.157,
+   "t": 1.182,
+   "winners": 0.596,
+   "placebo_p_one_sided": 0.281,
+   "other_days_mean_pct": 0.035
+  },
+  "y2004_2014": {
+   "n": 41,
+   "mean_pct": 0.121,
+   "median_pct": 0.213,
+   "t": 0.583,
+   "winners": 0.561,
+   "placebo_p_one_sided": 0.452,
+   "other_days_mean_pct": 0.036
+  },
+  "y2015_2026": {
+   "n": 48,
+   "mean_pct": 0.17,
+   "median_pct": 0.124,
+   "t": 1.128,
+   "winners": 0.625,
+   "placebo_p_one_sided": 0.246,
+   "other_days_mean_pct": 0.035
+  }
+ },
+ "month_of_year_monthly_returns": {
+  "1": {
+   "all": {
+    "n": 22,
+    "mean_pct": 3.475,
+    "median_pct": 3.882,
+    "t": 3.218,
+    "winners": 0.682,
+    "shuffle_p_two_sided": 0.008
+   },
+   "y2004_2014": {
+    "n": 10,
+    "mean_pct": 2.979,
+    "median_pct": 2.946,
+    "t": 1.559,
+    "winners": 0.6,
+    "shuffle_p_two_sided": 0.176
+   },
+   "y2015_2026": {
+    "n": 12,
+    "mean_pct": 3.887,
+    "median_pct": 4.836,
+    "t": 3.116,
+    "winners": 0.75,
+    "shuffle_p_two_sided": 0.012
+   }
+  },
+  "2": {
+   "all": {
+    "n": 22,
+    "mean_pct": 1.206,
+    "median_pct": 1.62,
+    "t": 1.195,
+    "winners": 0.591,
+    "shuffle_p_two_sided": 0.664
+   },
+   "y2004_2014": {
+    "n": 10,
+    "mean_pct": 1.788,
+    "median_pct": 2.784,
+    "t": 1.485,
+    "winners": 0.7,
+    "shuffle_p_two_sided": 0.533
+   },
+   "y2015_2026": {
+    "n": 12,
+    "mean_pct": 0.722,
+    "median_pct": -0.078,
+    "t": 0.453,
+    "winners": 0.5,
+    "shuffle_p_two_sided": 0.97
+   }
+  },
+  "3": {
+   "all": {
+    "n": 22,
+    "mean_pct": -0.077,
+    "median_pct": -0.643,
+    "t": -0.079,
+    "winners": 0.364,
+    "shuffle_p_two_sided": 0.408
+   },
+   "y2004_2014": {
+    "n": 10,
+    "mean_pct": -1.04,
+    "median_pct": -1.225,
+    "t": -1.212,
+    "winners": 0.3,
+    "shuffle_p_two_sided": 0.266
+   },
+   "y2015_2026": {
+    "n": 12,
+    "mean_pct": 0.726,
+    "median_pct": -0.326,
+    "t": 0.445,
+    "winners": 0.417,
+    "shuffle_p_two_sided": 0.973
+   }
+  },
+  "4": {
+   "all": {
+    "n": 22,
+    "mean_pct": 1.573,
+    "median_pct": 1.044,
+    "t": 1.664,
+    "winners": 0.591,
+    "shuffle_p_two_sided": 0.429
+   },
+   "y2004_2014": {
+    "n": 10,
+    "mean_pct": 1.375,
+    "median_pct": 0.861,
+    "t": 0.737,
+    "winners": 0.6,
+    "shuffle_p_two_sided": 0.716
+   },
+   "y2015_2026": {
+    "n": 12,
+    "mean_pct": 1.738,
+    "median_pct": 1.285,
+    "t": 2.013,
+    "winners": 0.583,
+    "shuffle_p_two_sided": 0.441
+   }
+  },
+  "5": {
+   "all": {
+    "n": 22,
+    "mean_pct": -0.543,
+    "median_pct": -1.267,
+    "t": -0.631,
+    "winners": 0.364,
+    "shuffle_p_two_sided": 0.195
+   },
+   "y2004_2014": {
+    "n": 10,
+    "mean_pct": -1.185,
+    "median_pct": -2.073,
+    "t": -0.775,
+    "winners": 0.3,
+    "shuffle_p_two_sided": 0.232
+   },
+   "y2015_2026": {
+    "n": 12,
+    "mean_pct": -0.007,
+    "median_pct": -0.09,
+    "t": -0.007,
+    "winners": 0.417,
+    "shuffle_p_two_sided": 0.535
+   }
+  },
+  "6": {
+   "all": {
+    "n": 22,
+    "mean_pct": -0.849,
+    "median_pct": -1.553,
+    "t": -0.717,
+    "winners": 0.409,
+    "shuffle_p_two_sided": 0.113
+   },
+   "y2004_2014": {
+    "n": 10,
+    "mean_pct": -0.687,
+    "median_pct": 0.185,
+    "t": -0.39,
+    "winners": 0.5,
+    "shuffle_p_two_sided": 0.382
+   },
+   "y2015_2026": {
+    "n": 12,
+    "mean_pct": -0.983,
+    "median_pct": -1.553,
+    "t": -0.59,
+    "winners": 0.333,
+    "shuffle_p_two_sided": 0.164
+   }
+  },
+  "7": {
+   "all": {
+    "n": 22,
+    "mean_pct": 1.139,
+    "median_pct": 1.41,
+    "t": 1.277,
+    "winners": 0.636,
+    "shuffle_p_two_sided": 0.717
+   },
+   "y2004_2014": {
+    "n": 10,
+    "mean_pct": 1.206,
+    "median_pct": 1.586,
+    "t": 0.881,
+    "winners": 0.6,
+    "shuffle_p_two_sided": 0.79
+   },
+   "y2015_2026": {
+    "n": 12,
+    "mean_pct": 1.083,
+    "median_pct": 1.41,
+    "t": 0.882,
+    "winners": 0.667,
+    "shuffle_p_two_sided": 0.802
+   }
+  },
+  "8": {
+   "all": {
+    "n": 22,
+    "mean_pct": 1.836,
+    "median_pct": 1.224,
+    "t": 1.817,
+    "winners": 0.636,
+    "shuffle_p_two_sided": 0.293
+   },
+   "y2004_2014": {
+    "n": 10,
+    "mean_pct": 1.877,
+    "median_pct": 1.224,
+    "t": 1.066,
+    "winners": 0.8,
+    "shuffle_p_two_sided": 0.508
+   },
+   "y2015_2026": {
+    "n": 12,
+    "mean_pct": 1.802,
+    "median_pct": 0.997,
+    "t": 1.49,
+    "winners": 0.5,
+    "shuffle_p_two_sided": 0.409
+   }
+  },
+  "9": {
+   "all": {
+    "n": 22,
+    "mean_pct": -0.287,
+    "median_pct": -2.374,
+    "t": -0.225,
+    "winners": 0.409,
+    "shuffle_p_two_sided": 0.292
+   },
+   "y2004_2014": {
+    "n": 10,
+    "mean_pct": 0.862,
+    "median_pct": 4.297,
+    "t": 0.381,
+    "winners": 0.6,
+    "shuffle_p_two_sided": 0.955
+   },
+   "y2015_2026": {
+    "n": 12,
+    "mean_pct": -1.244,
+    "median_pct": -3.104,
+    "t": -0.874,
+    "winners": 0.25,
+    "shuffle_p_two_sided": 0.111
+   }
+  },
+  "10": {
+   "all": {
+    "n": 22,
+    "mean_pct": 0.3,
+    "median_pct": 1.378,
+    "t": 0.266,
+    "winners": 0.545,
+    "shuffle_p_two_sided": 0.645
+   },
+   "y2004_2014": {
+    "n": 10,
+    "mean_pct": -0.37,
+    "median_pct": 0.471,
+    "t": -0.168,
+    "winners": 0.5,
+    "shuffle_p_two_sided": 0.491
+   },
+   "y2015_2026": {
+    "n": 12,
+    "mean_pct": 0.859,
+    "median_pct": 1.783,
+    "t": 0.808,
+    "winners": 0.583,
+    "shuffle_p_two_sided": 0.943
+   }
+  },
+  "11": {
+   "all": {
+    "n": 23,
+    "mean_pct": 0.634,
+    "median_pct": 0.338,
+    "t": 0.531,
+    "winners": 0.522,
+    "shuffle_p_two_sided": 0.892
+   },
+   "y2004_2014": {
+    "n": 11,
+    "mean_pct": 3.027,
+    "median_pct": 1.654,
+    "t": 1.815,
+    "winners": 0.636,
+    "shuffle_p_two_sided": 0.144
+   },
+   "y2015_2026": {
+    "n": 12,
+    "mean_pct": -1.559,
+    "median_pct": -1.933,
+    "t": -1.042,
+    "winners": 0.417,
+    "shuffle_p_two_sided": 0.063
+   }
+  },
+  "12": {
+   "all": {
+    "n": 23,
+    "mean_pct": 0.821,
+    "median_pct": 2.084,
+    "t": 0.863,
+    "winners": 0.609,
+    "shuffle_p_two_sided": 0.959
+   },
+   "y2004_2014": {
+    "n": 11,
+    "mean_pct": -0.67,
+    "median_pct": -1.85,
+    "t": -0.381,
+    "winners": 0.455,
+    "shuffle_p_two_sided": 0.357
+   },
+   "y2015_2026": {
+    "n": 12,
+    "mean_pct": 2.188,
+    "median_pct": 2.519,
+    "t": 2.994,
+    "winners": 0.75,
+    "shuffle_p_two_sided": 0.259
+   }
+  }
+ },
+ "fomc": {
+  "day_before": {
+   "all": {
+    "n": 175,
+    "mean_pct": 0.102,
+    "median_pct": 0.096,
+    "t": 1.328,
+    "winners": 0.554,
+    "placebo_p_one_sided": 0.152,
+    "other_days_mean_pct": 0.035
+   },
+   "y2004_2014": {
+    "n": 81,
+    "mean_pct": 0.128,
+    "median_pct": 0.04,
+    "t": 1.001,
+    "winners": 0.543,
+    "placebo_p_one_sided": 0.219,
+    "other_days_mean_pct": 0.034
+   },
+   "y2015_2026": {
+    "n": 94,
+    "mean_pct": 0.079,
+    "median_pct": 0.112,
+    "t": 0.866,
+    "winners": 0.564,
+    "placebo_p_one_sided": 0.258,
+    "other_days_mean_pct": 0.035
+   }
+  },
+  "fomc_day": {
+   "all": {
+    "n": 175,
+    "mean_pct": 0.127,
+    "median_pct": 0.152,
+    "t": 1.384,
+    "winners": 0.543,
+    "placebo_p_one_sided": 0.136,
+    "other_days_mean_pct": 0.034
+   },
+   "y2004_2014": {
+    "n": 81,
+    "mean_pct": 0.04,
+    "median_pct": -0.057,
+    "t": 0.278,
+    "winners": 0.469,
+    "placebo_p_one_sided": 0.43,
+    "other_days_mean_pct": 0.037
+   },
+   "y2015_2026": {
+    "n": 94,
+    "mean_pct": 0.201,
+    "median_pct": 0.368,
+    "t": 1.735,
+    "winners": 0.606,
+    "placebo_p_one_sided": 0.057,
+    "other_days_mean_pct": 0.032
+   }
+  },
+  "day_after": {
+   "all": {
+    "n": 175,
+    "mean_pct": -0.075,
+    "median_pct": -0.064,
+    "t": -0.595,
+    "winners": 0.463,
+    "placebo_p_one_sided": 0.946,
+    "other_days_mean_pct": 0.041
+   },
+   "y2004_2014": {
+    "n": 81,
+    "mean_pct": -0.06,
+    "median_pct": -0.026,
+    "t": -0.255,
+    "winners": 0.469,
+    "placebo_p_one_sided": 0.835,
+    "other_days_mean_pct": 0.04
+   },
+   "y2015_2026": {
+    "n": 94,
+    "mean_pct": -0.088,
+    "median_pct": -0.09,
+    "t": -0.726,
+    "winners": 0.457,
+    "placebo_p_one_sided": 0.912,
+    "other_days_mean_pct": 0.041
+   }
+  }
+ },
+ "nfp_friday": {
+  "all": {
+   "n": 247,
+   "mean_pct": 0.054,
+   "median_pct": 0.112,
+   "t": 0.705,
+   "winners": 0.567,
+   "placebo_p_one_sided": 0.78,
+   "other_days_mean_pct": 0.036
+  },
+  "y2004_2014": {
+   "n": 114,
+   "mean_pct": 0.091,
+   "median_pct": 0.139,
+   "t": 0.776,
+   "winners": 0.553,
+   "placebo_p_one_sided": 0.752,
+   "other_days_mean_pct": 0.034
+  },
+  "y2015_2026": {
+   "n": 133,
+   "mean_pct": 0.023,
+   "median_pct": 0.072,
+   "t": 0.224,
+   "winners": 0.579,
+   "placebo_p_one_sided": 0.662,
+   "other_days_mean_pct": 0.038
+  }
+ },
+ "options_expiry": {
+  "expiry_day": {
+   "all": {
+    "n": 265,
+    "mean_pct": 0.017,
+    "median_pct": 0.043,
+    "t": 0.282,
+    "winners": 0.528,
+    "placebo_p_one_sided": 0.619,
+    "other_days_mean_pct": 0.038
+   },
+   "y2004_2014": {
+    "n": 122,
+    "mean_pct": 0.165,
+    "median_pct": 0.072,
+    "t": 1.8,
+    "winners": 0.574,
+    "placebo_p_one_sided": 0.165,
+    "other_days_mean_pct": 0.03
+   },
+   "y2015_2026": {
+    "n": 143,
+    "mean_pct": -0.109,
+    "median_pct": -0.06,
+    "t": -1.417,
+    "winners": 0.49,
+    "placebo_p_one_sided": 0.949,
+    "other_days_mean_pct": 0.044
+   }
+  },
+  "expiry_and_3_days_before": {
+   "all": {
+    "n": 1060,
+    "mean_pct": 0.045,
+    "median_pct": 0.069,
+    "t": 1.346,
+    "winners": 0.535,
+    "placebo_p_one_sided": 0.339,
+    "other_days_mean_pct": 0.035
+   },
+   "y2004_2014": {
+    "n": 488,
+    "mean_pct": 0.092,
+    "median_pct": 0.086,
+    "t": 1.676,
+    "winners": 0.555,
+    "placebo_p_one_sided": 0.113,
+    "other_days_mean_pct": 0.024
+   },
+   "y2015_2026": {
+    "n": 572,
+    "mean_pct": 0.005,
+    "median_pct": 0.048,
+    "t": 0.13,
+    "winners": 0.517,
+    "placebo_p_one_sided": 0.77,
+    "other_days_mean_pct": 0.044
+   }
+  }
+ },
+ "pre_first_notice": {
+  "five_days_before_active_month_fnd": {
+   "all": {
+    "n": 665,
+    "mean_pct": 0.024,
+    "median_pct": 0.039,
+    "t": 0.568,
+    "winners": 0.511,
+    "placebo_p_one_sided": 0.643,
+    "other_days_mean_pct": 0.039
+   },
+   "y2004_2014": {
+    "n": 305,
+    "mean_pct": 0.099,
+    "median_pct": 0.07,
+    "t": 1.513,
+    "winners": 0.528,
+    "placebo_p_one_sided": 0.177,
+    "other_days_mean_pct": 0.028
+   },
+   "y2015_2026": {
+    "n": 360,
+    "mean_pct": -0.04,
+    "median_pct": -0.016,
+    "t": -0.737,
+    "winners": 0.497,
+    "placebo_p_one_sided": 0.944,
+    "other_days_mean_pct": 0.047
+   }
+  },
+  "same_days_other_months": {
+   "all": {
+    "n": 660,
+    "mean_pct": 0.051,
+    "median_pct": 0.078,
+    "t": 1.328,
+    "winners": 0.544,
+    "placebo_p_one_sided": 0.337,
+    "other_days_mean_pct": 0.035
+   },
+   "y2004_2014": {
+    "n": 305,
+    "mean_pct": 0.136,
+    "median_pct": 0.144,
+    "t": 2.145,
+    "winners": 0.58,
+    "placebo_p_one_sided": 0.053,
+    "other_days_mean_pct": 0.023
+   },
+   "y2015_2026": {
+    "n": 355,
+    "mean_pct": -0.021,
+    "median_pct": 0.019,
+    "t": -0.449,
+    "winners": 0.513,
+    "placebo_p_one_sided": 0.885,
+    "other_days_mean_pct": 0.045
+   }
+  }
+ },
+ "reading": "Pre-holiday day +0.17% (other days +0.03%), the same in both halves (+0.17%, +0.17%), placebo p 0.07 overall (0.24 and 0.09 in each half alone): there, but weaker than in oil. The day after a holiday +0.26%, p 0.002, both halves, but GLD's day after a holiday also holds the holiday itself, when gold trades and the NYSE does not (holiday_gold.py sorts it out on the clock). Friday +0.16% in 2004-2014, +0.05% in 2015-2026: fading, like oil's. First three days of the month: nothing in 2004-2014 (-0.00%), +0.17% (p 0.001) in 2015-2026: only recent, fails the both-halves rule. January +3.5% a month, up in both halves (+3.0%, +3.9%; 15 of 22 years), but 12 months were tested, so its p of 0.008 is about 0.1 after the count. The autumn effect of the literature (Baur 2013: September and November strong) did not last after it was published: -1.2% and -1.6% in 2015-2026. FOMC days, employment-report Fridays, options expiry, the futures roll before first notice: nothing in both halves."
+}
